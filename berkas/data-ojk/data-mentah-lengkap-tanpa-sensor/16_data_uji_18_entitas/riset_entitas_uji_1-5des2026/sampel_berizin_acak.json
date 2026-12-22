@@ -1,0 +1,101 @@
+{
+ "sumber": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Documents/Direktori%20LPBBTI%20Maret%202026.pdf",
+ "edisi": "Direktori LPBBTI berizin OJK, edisi Maret 2026",
+ "jumlah_direktori": 95,
+ "syarat": "tanggal izin <= 1 Desember 2023 (beroperasi sekurang-kurangnya 3 tahun pada 1 Desember 2026)",
+ "jumlah_memenuhi": 95,
+ "tanggal_tak_terbaca": [],
+ "cara_acak": "Python random.Random(2361021).sample(calon, 10); benih = NIM peneliti",
+ "terpilih": [
+  {
+   "no": 1,
+   "perusahaan": "PT Pasar Dana Pinjaman",
+   "sistem": "Danamas",
+   "izin": "KEP-49/D.05/2017",
+   "tanggal": "06 Juli 2017",
+   "jenis": "Konvensional",
+   "baris": "PT Pasar Dana Pinjaman | Danamas | KEP-49/D.05/2017 | 06 Juli 2017 | Konvensional | https://p2p.danamas.co.id/ | Android"
+  },
+  {
+   "no": 23,
+   "perusahaan": "PT Mediator Komunitas Indonesia",
+   "sistem": "Crowdo",
+   "izin": "KEP-133/D.05/2019",
+   "tanggal": "13 Desember 2019",
+   "jenis": "Konvensional",
+   "baris": "PT Mediator Komunitas Indonesia | Crowdo | KEP-133/D.05/2019 | 13 Desember 2019 | Konvensional | https://crowdo.co.id/ | Android"
+  },
+  {
+   "no": 25,
+   "perusahaan": "PT JULO Teknologi Finansial",
+   "sistem": "JULO",
+   "izin": "KEP-16/D.05/2020",
+   "tanggal": "19 Mei 2020",
+   "jenis": "Konvensional",
+   "baris": "PT JULO Teknologi Finansial | JULO | KEP-16/D.05/2020 | 19 Mei 2020 | Konvensional | https://www.julo.co.id/ | Android"
+  },
+  {
+   "no": 28,
+   "perusahaan": "PT Indonusa Bara Sejahtera",
+   "sistem": "OVO Finansial",
+   "izin": "KEP-19/D.05/2020",
+   "tanggal": "19 Mei 2020",
+   "jenis": "Konvensional",
+   "baris": "PT Indonusa Bara Sejahtera | OVO Finansial | KEP-19/D.05/2020 | 19 Mei 2020 | Konvensional | https://ovofinansial.com | -"
+  },
+  {
+   "no": 35,
+   "perusahaan": "PT Indonesia Fintopia Technology",
+   "sistem": "Easycash",
+   "izin": "KEP-49/D.05/2020",
+   "tanggal": "16 Oktober 2020",
+   "jenis": "Konvensional",
+   "baris": "PT Indonesia Fintopia Technology | Easycash | KEP-49/D.05/2020 | 16 Oktober 2020 | Konvensional | https://www.easycash.id/ | Android & iOS"
+  },
+  {
+   "no": 42,
+   "perusahaan": "PT Artha Permata Makmur",
+   "sistem": "Cashcepat",
+   "izin": "KEP-12/D.05/2021",
+   "tanggal": "23 Februari 2021",
+   "jenis": "Konvensional",
+   "baris": "PT Artha Permata Makmur | Cashcepat | KEP-12/D.05/2021 | 23 Februari 2021 | Konvensional | http://cashcepat.id | Android"
+  },
+  {
+   "no": 45,
+   "perusahaan": "PT Cicil Solusi Mitra Teknologi",
+   "sistem": "cicil",
+   "izin": "KEP-20/D.05/2021",
+   "tanggal": "14 April 2021",
+   "jenis": "Konvensional",
+   "baris": "PT Cicil Solusi Mitra Teknologi | cicil | KEP-20/D.05/2021 | 14 April 2021 | Konvensional | https://www.cicil.co.id | Android"
+  },
+  {
+   "no": 55,
+   "perusahaan": "PT Duha Madani Syariah",
+   "sistem": "Duha SYARIAH",
+   "izin": "KEP-32/D.05/2021",
+   "tanggal": "21 April 2021",
+   "jenis": "Syariah",
+   "baris": "PT Duha Madani Syariah | Duha SYARIAH | KEP-32/D.05/2021 | 21 April 2021 | Syariah | www.duhasyariah.com | Android"
+  },
+  {
+   "no": 65,
+   "perusahaan": "PT Cerita Teknologi Indonesia",
+   "sistem": "Restock.ID",
+   "izin": "KEP-52/D.05/2021",
+   "tanggal": "2 Juni 2021",
+   "jenis": "Konvensional",
+   "baris": "PT Cerita Teknologi Indonesia | Restock.ID | KEP-52/D.05/2021 | 2 Juni 2021 | Konvensional | www.restock.id | -"
+  },
+  {
+   "no": 90,
+   "perusahaan": "PT Klikcair Magga Jaya",
+   "sistem": "KlikCair",
+   "izin": "KEP-103/D.05/2021",
+   "tanggal": "17 September 2021",
+   "jenis": "Konvensional",
+   "baris": "PT Klikcair Magga Jaya | KlikCair | KEP-103/D.05/2021 | 17 September 2021 | Konvensional | klikcair.com | Android"
+  }
+ ]
+}

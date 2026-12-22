@@ -1,0 +1,1360 @@
+{
+ "S004": {
+  "domain": "www.duhasyariah.com",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.duhasyariah.com/\nCall log:\n  - navigating to \"http://www.duhasyariah"
+ },
+ "S008": {
+  "domain": "klikcair.com",
+  "halaman": [
+   {
+    "url": "https://klikcair.com/",
+    "judul_tautan": "beranda",
+    "teks": "S008__live_01.txt",
+    "karakter": 7555
+   },
+   {
+    "url": "https://klikcair.com/faq?tab=warning",
+    "judul_tautan": "JALUR RESMI KLIKCAIR",
+    "teks": "S008__live_02.txt",
+    "karakter": 6048
+   },
+   {
+    "url": "https://klikcair.com/pendanaan",
+    "judul_tautan": "Pendanaan",
+    "teks": "S008__live_03.txt",
+    "karakter": 4520
+   },
+   {
+    "url": "https://klikcair.com/profil-perusahaan",
+    "judul_tautan": "Profil Perusahaan",
+    "teks": "S008__live_04.txt",
+    "karakter": 6061
+   },
+   {
+    "url": "https://klikcair.com/kinerja-perusahaan",
+    "judul_tautan": "Kinerja Perusahaan",
+    "teks": "S008__live_05.txt",
+    "karakter": 4212
+   },
+   {
+    "url": "https://klikcair.com/faq",
+    "judul_tautan": "FAQ",
+    "teks": "S008__live_06.txt",
+    "karakter": 4100
+   },
+   {
+    "url": "https://klikcair.com/career",
+    "judul_tautan": "Karir",
+    "teks": "S008__live_07.txt",
+    "karakter": 4642
+   },
+   {
+    "url": "https://blog.klikcair.com/kesalahan-finansial-usia-produktif/",
+    "judul_tautan": "",
+    "teks": "S008__live_08.txt",
+    "karakter": 8532
+   },
+   {
+    "url": "https://klikcair.com/borrow-nano",
+    "judul_tautan": "KlikNano (Pinjaman Personal)",
+    "teks": "S008__live_09.txt",
+    "karakter": 4573
+   },
+   {
+    "url": "https://klikcair.com/kebijakan-privasi/umum",
+    "judul_tautan": "Kebijakan Privasi",
+    "teks": "S008__live_10.txt",
+    "karakter": 9131
+   },
+   {
+    "url": "https://klikcair.com/syarat-ketentuan",
+    "judul_tautan": "Syarat Dan Ketentuan",
+    "teks": "S008__live_11.txt",
+    "karakter": 23177
+   },
+   {
+    "url": "https://klikcair.com/riplay",
+    "judul_tautan": "RIPLAY (Ringkasan Informasi Produk Dan Layanan)",
+    "teks": "S008__live_12.txt",
+    "karakter": 6943
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "S012": {
+  "domain": "www.rupiahcepat.co.id",
+  "halaman": [
+   {
+    "url": "https://www.rupiahcepat.co.id/",
+    "judul_tautan": "beranda",
+    "teks": "S012__live_01.txt",
+    "karakter": 7726
+   },
+   {
+    "url": "https://www.rupiahcepat.co.id/en/privacy/index.html",
+    "judul_tautan": "Kebijakan Privasi",
+    "teks": "S012__live_02.txt",
+    "karakter": 30825
+   },
+   {
+    "url": "https://www.rupiahcepat.co.id/privacy/index.html",
+    "judul_tautan": "Kebijakan Privasi",
+    "teks": "S012__live_03.txt",
+    "karakter": 32924
+   },
+   {
+    "url": "https://www.rupiahcepat.co.id/en/term/index.html",
+    "judul_tautan": "Syarat & Ketentuan",
+    "teks": "S012__live_04.txt",
+    "karakter": 29645
+   },
+   {
+    "url": "https://www.rupiahcepat.co.id/term/index.html",
+    "judul_tautan": "Syarat & Ketentuan",
+    "teks": "S012__live_05.txt",
+    "karakter": 31623
+   },
+   {
+    "url": "https://www.rupiahcepat.co.id/antiFraud/index.html",
+    "judul_tautan": "Pengaduan Penipuan",
+    "teks": "S012__live_06.txt",
+    "karakter": 6200
+   },
+   {
+    "url": "https://www.rupiahcepat.co.id/en/riplay/index.html",
+    "judul_tautan": "Ringkasan Informasi Produk dan Layanan",
+    "teks": "S012__live_07.txt",
+    "karakter": 10962
+   },
+   {
+    "url": "https://www.rupiahcepat.co.id/riplay/index.html",
+    "judul_tautan": "Ringkasan Informasi Produk dan Layanan",
+    "teks": "S012__live_08.txt",
+    "karakter": 11426
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "S016": {
+  "domain": "www.ivoji.id",
+  "halaman": [
+   {
+    "url": "https://www.ivoji.id/",
+    "judul_tautan": "beranda",
+    "teks": "S016__live_01.txt",
+    "karakter": 3244
+   },
+   {
+    "url": "https://www.ivoji.id/perusahaan",
+    "judul_tautan": "",
+    "teks": "S016__live_02.txt",
+    "karakter": 5295
+   },
+   {
+    "url": "https://www.ivoji.id/financial",
+    "judul_tautan": "",
+    "teks": "S016__live_03.txt",
+    "karakter": 2827
+   },
+   {
+    "url": "https://www.ivoji.id/pendanaan",
+    "judul_tautan": "PENDANAAN",
+    "teks": "S016__live_04.txt",
+    "karakter": 3309
+   },
+   {
+    "url": "https://www.ivoji.id/pinjaman",
+    "judul_tautan": "RIPLAY",
+    "teks": "S016__live_05.txt",
+    "karakter": 4139
+   },
+   {
+    "url": "https://www.ivoji.id/services/faq",
+    "judul_tautan": "FAQ",
+    "teks": "S016__live_06.txt",
+    "karakter": 3313
+   },
+   {
+    "url": "https://www.ivoji.id/kontak",
+    "judul_tautan": "KONTAK KAMI",
+    "teks": "S016__live_07.txt",
+    "karakter": 2774
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://www.ivoji.id/download/pdf/laporan_keuangan_ivoji_2025.pdf",
+    "judul_tautan": "Laporan Keuangan 2025",
+    "pdf": "dokumen_resmi/S016/live_01_laporan_keuangan_ivoji_2025.pdf",
+    "teks": "S016__live_pdf_01.txt",
+    "halaman": 1,
+    "karakter": 1158
+   },
+   {
+    "url": "https://www.ivoji.id/download/pdf/laporan_keuangan_ivoji_2024.pdf",
+    "judul_tautan": "Laporan Keuangan 2024",
+    "pdf": "dokumen_resmi/S016/live_02_laporan_keuangan_ivoji_2024.pdf",
+    "teks": "S016__live_pdf_02.txt",
+    "halaman": 1,
+    "karakter": 1176
+   },
+   {
+    "url": "https://www.ivoji.id/download/pdf/laporan_keuangan_ivoji_2023.pdf",
+    "judul_tautan": "Laporan Keuangan 2023",
+    "pdf": "dokumen_resmi/S016/live_03_laporan_keuangan_ivoji_2023.pdf",
+    "teks": "S016__live_pdf_03.txt",
+    "halaman": 1,
+    "karakter": 1156
+   },
+   {
+    "url": "https://www.ivoji.id/download/pdf/laporan_keuangan_ivoji_2022.pdf",
+    "judul_tautan": "",
+    "pdf": "dokumen_resmi/S016/live_04_laporan_keuangan_ivoji_2022.pdf",
+    "teks": "S016__live_pdf_04.txt",
+    "halaman": 1,
+    "karakter": 1088
+   },
+   {
+    "url": "https://www.ivoji.id/download/pdf/laporan_keuangan_ivoji_2021.pdf",
+    "judul_tautan": "",
+    "pdf": "dokumen_resmi/S016/live_05_laporan_keuangan_ivoji_2021.pdf",
+    "teks": "S016__live_pdf_05.txt",
+    "halaman": 1,
+    "karakter": 1093
+   },
+   {
+    "url": "https://www.ivoji.id/download/pdf/laporan_keuangan_ivoji_2020.pdf",
+    "judul_tautan": "",
+    "pdf": "dokumen_resmi/S016/live_06_laporan_keuangan_ivoji_2020.pdf",
+    "teks": "S016__live_pdf_06.txt",
+    "halaman": 1,
+    "karakter": 1012
+   }
+  ],
+  "selesai": true
+ },
+ "S020": {
+  "domain": "www.adapundi.com",
+  "halaman": [
+   {
+    "url": "https://www.adapundi.com/",
+    "judul_tautan": "beranda",
+    "teks": "S020__live_01.txt",
+    "karakter": 7235
+   },
+   {
+    "url": "https://www.adapundi.com/loans/",
+    "judul_tautan": "Pinjaman",
+    "teks": "S020__live_02.txt",
+    "karakter": 4599
+   },
+   {
+    "url": "https://www.adapundi.com/investment/",
+    "judul_tautan": "Pendanaan",
+    "teks": "S020__live_03.txt",
+    "karakter": 3854
+   },
+   {
+    "url": "https://www.adapundi.com/about/",
+    "judul_tautan": "Informasi Perusahaan",
+    "teks": "S020__live_04.txt",
+    "karakter": 4596
+   },
+   {
+    "url": "https://www.adapundi.com/about/achievements/",
+    "judul_tautan": "Kegiatan dan Pencapaian",
+    "teks": "S020__live_05.txt",
+    "karakter": 5384
+   },
+   {
+    "url": "https://www.adapundi.com/testimonial/",
+    "judul_tautan": "Kisah Inspiratif",
+    "teks": "S020__live_06.txt",
+    "karakter": 2849
+   },
+   {
+    "url": "https://www.adapundi.com/riplay/",
+    "judul_tautan": "RIPLAY",
+    "teks": "S020__live_07.txt",
+    "karakter": 7327
+   },
+   {
+    "url": "https://www.adapundi.com/faq/",
+    "judul_tautan": "FAQ",
+    "teks": "S020__live_08.txt",
+    "karakter": 10088
+   },
+   {
+    "url": "https://www.adapundi.com/term-condition/",
+    "judul_tautan": "Syarat & Ketentuan",
+    "teks": "S020__live_09.txt",
+    "karakter": 33973
+   },
+   {
+    "url": "https://www.adapundi.com/privacy-policy/",
+    "judul_tautan": "Kebijakan Privasi",
+    "teks": "S020__live_10.txt",
+    "karakter": 38860
+   },
+   {
+    "url": "https://www.adapundi.com/whistleblowing/",
+    "judul_tautan": "Laporkan di sini",
+    "teks": "S020__live_11.txt",
+    "karakter": 1969
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://adapundi-public-prod.adapundi.com/adapundi/file/Pernyataan-Keuangan-2025.pdf",
+    "judul_tautan": "Pernyataan Keuangan 2025",
+    "pdf": "dokumen_resmi/S020/live_01_Pernyataan-Keuangan-2025.pdf",
+    "teks": "S020__live_pdf_01.txt",
+    "halaman": 9,
+    "karakter": 14265
+   },
+   {
+    "url": "https://assets.adapundi.com/adapundi/file/Pernyataan-Keuangan-2024.pdf",
+    "judul_tautan": "Pernyataan Keuangan 2024",
+    "pdf": "dokumen_resmi/S020/live_02_Pernyataan-Keuangan-2024.pdf",
+    "teks": "S020__live_pdf_02.txt",
+    "halaman": 9,
+    "karakter": 3281
+   },
+   {
+    "url": "https://assets.adapundi.com/adapundi/file/Pernyataan-Keuangan-2023.pdf",
+    "judul_tautan": "Pernyataan Keuangan 2023",
+    "pdf": "dokumen_resmi/S020/live_03_Pernyataan-Keuangan-2023.pdf",
+    "teks": "S020__live_pdf_03.txt",
+    "halaman": 9,
+    "karakter": 5801
+   },
+   {
+    "url": "https://assets.adapundi.com/adapundi/file/Pernyataan-Keuangan-2022.pdf",
+    "judul_tautan": "Pernyataan Keuangan 2022",
+    "pdf": "dokumen_resmi/S020/live_04_Pernyataan-Keuangan-2022.pdf",
+    "teks": "S020__live_pdf_04.txt",
+    "halaman": 9,
+    "karakter": 7053
+   },
+   {
+    "url": "https://assets.adapundi.com/adapundi/file/Pernyataan-Keuangan-2021.pdf",
+    "judul_tautan": "Pernyataan Keuangan 2021",
+    "pdf": "dokumen_resmi/S020/live_05_Pernyataan-Keuangan-2021.pdf",
+    "teks": "S020__live_pdf_05.txt",
+    "halaman": 8,
+    "karakter": 7
+   },
+   {
+    "url": "https://assets.adapundi.com/adapundi/file/Pernyataan-Keuangan-2020.pdf",
+    "judul_tautan": "Pernyataan Keuangan 2020",
+    "pdf": "dokumen_resmi/S020/live_06_Pernyataan-Keuangan-2020.pdf",
+    "teks": "S020__live_pdf_06.txt",
+    "halaman": 6,
+    "karakter": 12121
+   },
+   {
+    "url": "https://www.adapundi.com/_astro/RIPLAY_Adapundi.Cd3lft2x.pdf",
+    "judul_tautan": "DOWNLOAD RIPLAY",
+    "pdf": "dokumen_resmi/S020/live_07_RIPLAY_Adapundi.Cd3lft2x.pdf",
+    "teks": "S020__live_pdf_07.txt",
+    "halaman": 5,
+    "karakter": 8760
+   }
+  ],
+  "selesai": true
+ },
+ "S024": {
+  "domain": "www.klikkami.co.id",
+  "halaman": [
+   {
+    "url": "https://www.klikkami.co.id/",
+    "judul_tautan": "beranda",
+    "teks": "S024__live_01.txt",
+    "karakter": 2382
+   },
+   {
+    "url": "https://www.klikkami.co.id/about",
+    "judul_tautan": "TENTANG KAMI",
+    "teks": "S024__live_02.txt",
+    "karakter": 1177
+   },
+   {
+    "url": "https://www.klikkami.co.id/faq",
+    "judul_tautan": "FAQ",
+    "teks": "S024__live_03.txt",
+    "karakter": 2735
+   },
+   {
+    "url": "https://www.klikkami.co.id/riplay",
+    "judul_tautan": "RIPLAY",
+    "teks": "S024__live_04.txt",
+    "karakter": 772
+   },
+   {
+    "url": "https://www.klikkami.co.id/publikasi-penanganan-pengaduan",
+    "judul_tautan": "PUBLIKASI PENANGANAN PENGADUAN",
+    "teks": "S024__live_05.txt",
+    "karakter": 772
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://www.klikkami.co.id/assets/img/LapAuditHFIWeb2023.pdf",
+    "judul_tautan": "Laporan Keuangan Tahun 2023",
+    "pdf": "dokumen_resmi/S024/live_01_LapAuditHFIWeb2023.pdf",
+    "teks": "S024__live_pdf_01.txt",
+    "halaman": 6,
+    "karakter": 7575
+   },
+   {
+    "url": "https://www.klikkami.co.id/assets/img/LapAuditHFIWeb2024.pdf",
+    "judul_tautan": "Laporan Keuangan Tahun 2024",
+    "pdf": "dokumen_resmi/S024/live_02_LapAuditHFIWeb2024.pdf",
+    "teks": "S024__live_pdf_02.txt",
+    "halaman": 9,
+    "karakter": 12786
+   },
+   {
+    "url": "https://www.klikkami.co.id/assets/img/LapAuditHFIWeb2025.pdf",
+    "judul_tautan": "Laporan Keuangan Tahun 2025",
+    "pdf": "dokumen_resmi/S024/live_03_LapAuditHFIWeb2025.pdf",
+    "teks": "S024__live_pdf_03.txt",
+    "halaman": 9,
+    "karakter": 12489
+   }
+  ],
+  "selesai": true
+ },
+ "S028": {
+  "domain": "www.klikumkm.co.id",
+  "halaman": [
+   {
+    "url": "https://www.klikumkm.co.id/",
+    "judul_tautan": "beranda",
+    "teks": "S028__live_01.txt",
+    "karakter": 9080
+   },
+   {
+    "url": "https://www.klikumkm.co.id/file/lapssjk.html",
+    "judul_tautan": "Lembaga Alternatif Penyelesaian Sengketa Sektor Jasa Keuangan (LAPS SJK)",
+    "teks": "S028__live_02.txt",
+    "karakter": 1056
+   },
+   {
+    "url": "https://www.klikumkm.co.id/privacy-policy",
+    "judul_tautan": "Kebijakan Privasi",
+    "teks": "S028__live_03.txt",
+    "karakter": 17459
+   },
+   {
+    "url": "https://www.klikumkm.co.id/showProtocol?name=0",
+    "judul_tautan": "Kebijakan Syarat & Ketentuan",
+    "teks": "S028__live_04.txt",
+    "karakter": 18708
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://www.klikumkm.co.id/file/RIPLAY_KLIKUMKM.pdf",
+    "status": "gagal unduh"
+   }
+  ],
+  "selesai": true
+ },
+ "S032": {
+  "domain": "www.danain.co.id",
+  "halaman": [
+   {
+    "url": "https://www.danain.co.id/beranda",
+    "judul_tautan": "beranda",
+    "teks": "S032__live_01.txt",
+    "karakter": 6384
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "S036": {
+  "domain": "modalrakyat.id",
+  "halaman": [
+   {
+    "url": "https://www.modalrakyat.id/",
+    "judul_tautan": "beranda",
+    "teks": "S036__live_01.txt",
+    "karakter": 5279
+   },
+   {
+    "url": "https://www.modalrakyat.id/funding",
+    "judul_tautan": "Pendanaan",
+    "teks": "S036__live_02.txt",
+    "karakter": 7196
+   },
+   {
+    "url": "https://www.modalrakyat.id/borrow",
+    "judul_tautan": "Pinjaman Bisnis",
+    "teks": "S036__live_03.txt",
+    "karakter": 6695
+   },
+   {
+    "url": "https://www.modalrakyat.id/fpinjam",
+    "judul_tautan": "Fazza Pinjam",
+    "teks": "S036__live_04.txt",
+    "karakter": 6806
+   },
+   {
+    "url": "https://www.modalrakyat.id/about-us",
+    "judul_tautan": "Profil Perusahaan",
+    "teks": "S036__live_05.txt",
+    "karakter": 8121
+   },
+   {
+    "url": "https://www.modalrakyat.id/our-team",
+    "judul_tautan": "Tim Kami",
+    "teks": "S036__live_06.txt",
+    "karakter": 5818
+   },
+   {
+    "url": "https://www.modalrakyat.id/event-calendar",
+    "judul_tautan": "Kalender Kegiatan",
+    "teks": "S036__live_07.txt",
+    "karakter": 4897
+   },
+   {
+    "url": "https://www.modalrakyat.id/contact-us",
+    "judul_tautan": "Hubungi Kami",
+    "teks": "S036__live_08.txt",
+    "karakter": 4944
+   },
+   {
+    "url": "https://www.modalrakyat.id/faq",
+    "judul_tautan": "FAQ",
+    "teks": "S036__live_09.txt",
+    "karakter": 7292
+   },
+   {
+    "url": "https://www.modalrakyat.id/rekening-dana-lender",
+    "judul_tautan": "Rekening Dana Lender",
+    "teks": "S036__live_10.txt",
+    "karakter": 6591
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://static.modalrakyat.id/docs/RIPLAY.pdf",
+    "judul_tautan": "Ringkasan Informasi Pinjaman Dan Layanan",
+    "pdf": "dokumen_resmi/S036/live_01_RIPLAY.pdf",
+    "teks": "S036__live_pdf_01.txt",
+    "halaman": 5,
+    "karakter": 17099
+   },
+   {
+    "url": "https://static.modalrakyat.id/docs/complaint_report.pdf",
+    "judul_tautan": "Laporan Pengaduan Konsumen",
+    "pdf": "dokumen_resmi/S036/live_02_complaint_report.pdf",
+    "teks": "S036__live_pdf_02.txt",
+    "halaman": 1,
+    "karakter": 437
+   }
+  ],
+  "selesai": true
+ },
+ "S040": {
+  "domain": "www.indodanafintech.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_BLOCKED_BY_CLIENT at http://www.indodanafintech.id/\nCall log:\n  - navigating to \"http://www.indodana"
+ },
+ "S044": {
+  "domain": "pohondana.id",
+  "halaman": [
+   {
+    "url": "https://www.pohondana.id/",
+    "judul_tautan": "beranda",
+    "teks": "S044__live_01.txt",
+    "karakter": 6233
+   },
+   {
+    "url": "https://www.pohondana.id/about",
+    "judul_tautan": "Tentang Kami",
+    "teks": "S044__live_02.txt",
+    "karakter": 7609
+   },
+   {
+    "url": "https://www.pohondana.id/contact",
+    "judul_tautan": "Kontak Kami",
+    "teks": "S044__live_03.txt",
+    "karakter": 4533
+   },
+   {
+    "url": "https://www.pohondana.id/riplay",
+    "judul_tautan": "Ringkasan Produk dan Layanan",
+    "teks": "S044__live_04.txt",
+    "karakter": 7941
+   },
+   {
+    "url": "https://www.pohondana.id/faq",
+    "judul_tautan": "FAQ",
+    "teks": "S044__live_05.txt",
+    "karakter": 4693
+   },
+   {
+    "url": "https://app.pohondana.id/pendanaan",
+    "judul_tautan": "Peminjam",
+    "teks": "S044__live_06.txt",
+    "karakter": 2457
+   },
+   {
+    "url": "https://www.pohondana.id/complaint",
+    "judul_tautan": "Mekanisme Pengaduan",
+    "teks": "S044__live_07.txt",
+    "karakter": 8018
+   },
+   {
+    "url": "https://www.pohondana.id/tnc",
+    "judul_tautan": "Syarat & Ketentuan",
+    "teks": "S044__live_08.txt",
+    "karakter": 26729
+   },
+   {
+    "url": "https://www.pohondana.id/privacy-policy",
+    "judul_tautan": "Kebijakan Privasi",
+    "teks": "S044__live_09.txt",
+    "karakter": 11666
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "S048": {
+  "domain": "www.gandengtangan.co.id",
+  "halaman": [
+   {
+    "url": "https://www.gandengtangan.co.id/id",
+    "judul_tautan": "beranda",
+    "teks": "S048__live_01.txt",
+    "karakter": 9930
+   },
+   {
+    "url": "https://www.gandengtangan.co.id/id/jadi-borrower",
+    "judul_tautan": "Pinjaman",
+    "teks": "S048__live_02.txt",
+    "karakter": 3046
+   },
+   {
+    "url": "https://www.gandengtangan.co.id/id/jadi-pendana",
+    "judul_tautan": "Pendana Institusi",
+    "teks": "S048__live_03.txt",
+    "karakter": 4412
+   },
+   {
+    "url": "https://www.gandengtangan.co.id/id/tentang-kami",
+    "judul_tautan": "Tentang Kami",
+    "teks": "S048__live_04.txt",
+    "karakter": 5038
+   },
+   {
+    "url": "https://www.gandengtangan.co.id/id/kalender-acara",
+    "judul_tautan": "Kalender Acara",
+    "teks": "S048__live_05.txt",
+    "karakter": 829
+   },
+   {
+    "url": "https://www.gandengtangan.co.id/id/karir",
+    "judul_tautan": "Karir",
+    "teks": "S048__live_06.txt",
+    "karakter": 1918
+   },
+   {
+    "url": "https://www.gandengtangan.co.id/id/faq",
+    "judul_tautan": "FAQ",
+    "teks": "S048__live_07.txt",
+    "karakter": 4951
+   },
+   {
+    "url": "https://www.gandengtangan.co.id/id/syarat-dan-ketentuan",
+    "judul_tautan": "S&K",
+    "teks": "S048__live_08.txt",
+    "karakter": 5125
+   },
+   {
+    "url": "https://www.gandengtangan.co.id/id/kebijakan-privasi",
+    "judul_tautan": "Kebijakan Privasi",
+    "teks": "S048__live_09.txt",
+    "karakter": 15279
+   },
+   {
+    "url": "https://www.gandengtangan.co.id/id/pengaduan",
+    "judul_tautan": "Pengaduan",
+    "teks": "S048__live_10.txt",
+    "karakter": 4334
+   },
+   {
+    "url": "https://www.gandengtangan.co.id/id/kontak",
+    "judul_tautan": "Kontak",
+    "teks": "S048__live_11.txt",
+    "karakter": 1244
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://bw-mx-prod-jk.s3.ap-southeast-3.amazonaws.com/bizfund-web/RIPLAY.pdf",
+    "judul_tautan": "RIPLAY Pinjaman",
+    "pdf": "dokumen_resmi/S048/live_01_RIPLAY.pdf",
+    "teks": "S048__live_pdf_01.txt",
+    "halaman": 1,
+    "karakter": 951
+   },
+   {
+    "url": "https://gandengtangan.oss-ap-southeast-5.aliyuncs.com/documents/laporan_keuangan_2025.pdf",
+    "judul_tautan": "Laporan Keuangan 2025 Yang Telah Diaudit",
+    "pdf": "dokumen_resmi/S048/live_02_laporan_keuangan_2025.pdf",
+    "teks": "S048__live_pdf_02.txt",
+    "halaman": 12,
+    "karakter": 12488
+   }
+  ],
+  "selesai": true
+ },
+ "S052": {
+  "domain": "samakita.co.id",
+  "halaman": [
+   {
+    "url": "https://samakita.co.id/",
+    "judul_tautan": "beranda",
+    "teks": "S052__live_01.txt",
+    "karakter": 8101
+   },
+   {
+    "url": "https://samakita.co.id/about",
+    "judul_tautan": "Tentang Kami",
+    "teks": "S052__live_02.txt",
+    "karakter": 7693
+   },
+   {
+    "url": "https://samakita.co.id/lending",
+    "judul_tautan": "Pendanaan",
+    "teks": "S052__live_03.txt",
+    "karakter": 5740
+   },
+   {
+    "url": "https://samakita.co.id/loan",
+    "judul_tautan": "Ajukan Pinjaman",
+    "teks": "S052__live_04.txt",
+    "karakter": 5470
+   },
+   {
+    "url": "https://samakita.co.id/faq",
+    "judul_tautan": "FAQ",
+    "teks": "S052__live_05.txt",
+    "karakter": 4924
+   },
+   {
+    "url": "https://samakita.co.id/contact",
+    "judul_tautan": "Kontak Kami",
+    "teks": "S052__live_06.txt",
+    "karakter": 4620
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://protocol.samakita.co.id/RIPLAY.pdf",
+    "judul_tautan": "RIPLAY",
+    "pdf": "dokumen_resmi/S052/live_01_RIPLAY.pdf",
+    "teks": "S052__live_pdf_01.txt",
+    "halaman": 6,
+    "karakter": 10579
+   },
+   {
+    "url": "https://samakita.co.id/files/audit/Laporan-Audit-Samakita-2020.pdf",
+    "judul_tautan": "Lihat",
+    "pdf": "dokumen_resmi/S052/live_02_Laporan-Audit-Samakita-2020.pdf",
+    "teks": "S052__live_pdf_02.txt",
+    "halaman": 9,
+    "karakter": 9190
+   },
+   {
+    "url": "https://samakita.co.id/files/audit/Laporan-Audit-Samakita-2021.pdf",
+    "judul_tautan": "Lihat",
+    "pdf": "dokumen_resmi/S052/live_03_Laporan-Audit-Samakita-2021.pdf",
+    "teks": "S052__live_pdf_03.txt",
+    "halaman": 9,
+    "karakter": 11746
+   },
+   {
+    "url": "https://samakita.co.id/files/audit/Laporan-Audit-Samakita-2022.pdf",
+    "judul_tautan": "Lihat",
+    "pdf": "dokumen_resmi/S052/live_04_Laporan-Audit-Samakita-2022.pdf",
+    "teks": "S052__live_pdf_04.txt",
+    "halaman": 11,
+    "karakter": 13247
+   },
+   {
+    "url": "https://samakita.co.id/files/audit/Laporan-Audit-Samakita-2023.pdf",
+    "judul_tautan": "Lihat",
+    "pdf": "dokumen_resmi/S052/live_05_Laporan-Audit-Samakita-2023.pdf",
+    "teks": "S052__live_pdf_05.txt",
+    "halaman": 11,
+    "karakter": 15715
+   },
+   {
+    "url": "https://samakita.co.id/files/audit/Laporan-Audit-Samakita-2024.pdf",
+    "judul_tautan": "Lihat",
+    "pdf": "dokumen_resmi/S052/live_06_Laporan-Audit-Samakita-2024.pdf",
+    "teks": "S052__live_pdf_06.txt",
+    "halaman": 11,
+    "karakter": 12150
+   },
+   {
+    "url": "https://samakita.co.id/files/audit/Laporan-Audit-Samakita-2025.pdf",
+    "judul_tautan": "Lihat",
+    "pdf": "dokumen_resmi/S052/live_07_Laporan-Audit-Samakita-2025.pdf",
+    "teks": "S052__live_pdf_07.txt",
+    "halaman": 13,
+    "karakter": 12
+   }
+  ],
+  "selesai": true
+ },
+ "S056": {
+  "domain": "www.kreditpro.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.kreditpro.id/\nCall log:\n  - navigating to \"http://www.kreditpro.id/\""
+ },
+ "S060": {
+  "domain": "danai.id",
+  "halaman": [
+   {
+    "url": "https://www.danai.id/",
+    "judul_tautan": "beranda",
+    "teks": "S060__live_01.txt",
+    "karakter": 11943
+   },
+   {
+    "url": "https://www.danai.id/tentang-kami",
+    "judul_tautan": "Tentang Kami",
+    "teks": "S060__live_02.txt",
+    "karakter": 11473
+   },
+   {
+    "url": "https://www.danai.id/hubungi-kami",
+    "judul_tautan": "Hubungi Kami",
+    "teks": "S060__live_03.txt",
+    "karakter": 4185
+   },
+   {
+    "url": "https://www.danai.id/faq",
+    "judul_tautan": "FAQ",
+    "teks": "S060__live_04.txt",
+    "karakter": 4124
+   },
+   {
+    "url": "https://www.danai.id/pinjaman-individu",
+    "judul_tautan": "Pinjaman",
+    "teks": "S060__live_05.txt",
+    "karakter": 5489
+   },
+   {
+    "url": "https://www.danai.id/pendanaan",
+    "judul_tautan": "Pendanaan",
+    "teks": "S060__live_06.txt",
+    "karakter": 5137
+   },
+   {
+    "url": "https://www.danai.id/perusahaan-mitra",
+    "judul_tautan": "Perusahaan Mitra",
+    "teks": "S060__live_07.txt",
+    "karakter": 6013
+   },
+   {
+    "url": "https://www.danai.id/publikasi-penanganan-pengaduan",
+    "judul_tautan": "Penanganan Pengaduan",
+    "teks": "S060__live_08.txt",
+    "karakter": 6658
+   },
+   {
+    "url": "https://www.danai.id/tnc",
+    "judul_tautan": "Syarat dan Ketentuan",
+    "teks": "S060__live_09.txt",
+    "karakter": 25399
+   },
+   {
+    "url": "https://www.danai.id/pernyataan-privasi",
+    "judul_tautan": "Pernyataan Privasi",
+    "teks": "S060__live_10.txt",
+    "karakter": 8219
+   },
+   {
+    "url": "https://www.danai.id/pinjaman-usaha",
+    "judul_tautan": "Pinjaman Usaha",
+    "teks": "S060__live_11.txt",
+    "karakter": 5320
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://www.danai.id/static/media/DANAI.ID%20RIPLAY%20UMUM%20-%20Pendanaan.5ceb4f3ae45c06389533.pdf",
+    "judul_tautan": "RIPLAY Umum Danai.id - Pendanaan",
+    "pdf": "dokumen_resmi/S060/live_01_DANAI.ID_RIPLAY_UMUM_-_Pendanaan.5ceb4f3ae45c06389533.pdf",
+    "teks": "S060__live_pdf_01.txt",
+    "halaman": 14,
+    "karakter": 30196
+   }
+  ],
+  "selesai": true
+ },
+ "S064": {
+  "domain": "www.adakami.id",
+  "halaman": [
+   {
+    "url": "https://www.adakami.id/",
+    "judul_tautan": "beranda",
+    "teks": "S064__live_01.txt",
+    "karakter": 4723
+   },
+   {
+    "url": "https://www.adakami.id/antifraud/",
+    "judul_tautan": "Baca Tips Keamanan",
+    "teks": "S064__live_02.txt",
+    "karakter": 4875
+   },
+   {
+    "url": "https://www.adakami.id/about/",
+    "judul_tautan": "Tentang AdaKami",
+    "teks": "S064__live_03.txt",
+    "karakter": 20493
+   },
+   {
+    "url": "https://www.adakami.id/riplay/",
+    "judul_tautan": "RIPLAY",
+    "teks": "S064__live_04.txt",
+    "karakter": 7645
+   },
+   {
+    "url": "https://www.adakami.id/faq/",
+    "judul_tautan": "Baca Selengkapnya\n→",
+    "teks": "S064__live_05.txt",
+    "karakter": 4982
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://static.adakami.id/gfe/www/content/financial-report-2023.pdf",
+    "judul_tautan": "Laporan Posisi Keuangan 2023",
+    "pdf": "dokumen_resmi/S064/live_01_financial-report-2023.pdf",
+    "teks": "S064__live_pdf_01.txt",
+    "halaman": 1,
+    "karakter": 691
+   },
+   {
+    "url": "https://static.adakami.id/gfe/www/content/financial-report-2024.pdf",
+    "judul_tautan": "Laporan Posisi Keuangan 2024",
+    "pdf": "dokumen_resmi/S064/live_02_financial-report-2024.pdf",
+    "teks": "S064__live_pdf_02.txt",
+    "halaman": 1,
+    "karakter": 718
+   },
+   {
+    "url": "https://static.adakami.id/gfe/www/content/financial-report-2025.pdf",
+    "judul_tautan": "Laporan Posisi Keuangan 2025",
+    "pdf": "dokumen_resmi/S064/live_03_financial-report-2025.pdf",
+    "teks": "S064__live_pdf_03.txt",
+    "halaman": 1,
+    "karakter": 705
+   },
+   {
+    "url": "https://static.adakami.id/gfe/www/content/Daftar%20Piutang%20Tak%20Tertagih%202020%20-%20Redacted.pdf",
+    "status": "bukan PDF/terlalu besar"
+   },
+   {
+    "url": "https://static.adakami.id/gfe/www/content/Daftar%20Piutang%20Tak%20Tertagih%202021%20-%20Redacted.pdf",
+    "status": "bukan PDF/terlalu besar"
+   },
+   {
+    "url": "https://static.adakami.id/gfe/www/content/Daftar%20Piutang%20Tak%20Tertagih%202022.pdf",
+    "status": "bukan PDF/terlalu besar"
+   },
+   {
+    "url": "https://static.adakami.id/gfe/www/content/Daftar%20Piutang%20Tak%20Tertagih%202023.pdf",
+    "status": "bukan PDF/terlalu besar"
+   },
+   {
+    "url": "https://static.adakami.id/gfe/www/content/Daftar%20Piutang%20Tak%20Tertagih%202024%201.pdf",
+    "status": "bukan PDF/terlalu besar"
+   }
+  ],
+  "selesai": true
+ },
+ "S068": {
+  "domain": "minjem.com",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://minjem.com/\nCall log:\n  - navigating to \"http://minjem.com/\", waiting un"
+ },
+ "S072": {
+  "domain": "www.asetku.co.id",
+  "halaman": [
+   {
+    "url": "https://www.asetku.co.id/",
+    "judul_tautan": "beranda",
+    "teks": "S072__live_01.txt",
+    "karakter": 7155
+   },
+   {
+    "url": "https://www.asetku.co.id/termsCondition/",
+    "judul_tautan": "Syarat dan Ketentuan",
+    "teks": "S072__live_02.txt",
+    "karakter": 53623
+   },
+   {
+    "url": "https://www.asetku.co.id/privacyPolicy/",
+    "judul_tautan": "Kebijakan Privasi",
+    "teks": "S072__live_03.txt",
+    "karakter": 40101
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://static.asetku.co.id/public/read/ISO_statement260812/Certificate_ISO_27701_2019_New.pdf",
+    "judul_tautan": "ISO 27701:2019",
+    "pdf": "dokumen_resmi/S072/live_01_Certificate_ISO_27701_2019_New.pdf",
+    "teks": "S072__live_pdf_01.txt",
+    "halaman": 1,
+    "karakter": 942
+   },
+   {
+    "url": "https://static.asetku.co.id/public/read/ISO_statement260812/Certified_27001_2022_New.pdf",
+    "judul_tautan": "ISO 27001:2022",
+    "pdf": "dokumen_resmi/S072/live_02_Certified_27001_2022_New.pdf",
+    "teks": "S072__live_pdf_02.txt",
+    "halaman": 1,
+    "karakter": 848
+   },
+   {
+    "url": "https://static.asetku.co.id/public/read/ISO_statement260812/Certificate_ISO_27701_2019_New.pdf",
+    "judul_tautan": "ISO 27701:2019",
+    "pdf": "dokumen_resmi/S072/live_03_Certificate_ISO_27701_2019_New.pdf",
+    "teks": "S072__live_pdf_03.txt",
+    "halaman": 1,
+    "karakter": 942
+   },
+   {
+    "url": "https://static.asetku.co.id/public/read/ISO_statement260812/Certified_27001_2022_New.pdf",
+    "judul_tautan": "ISO 27001:2022",
+    "pdf": "dokumen_resmi/S072/live_04_Certified_27001_2022_New.pdf",
+    "teks": "S072__live_pdf_04.txt",
+    "halaman": 1,
+    "karakter": 848
+   },
+   {
+    "url": "https://www.asetku.co.id/static/ASETKU_Riplay_Loan-df78b3ac1078173015c9301b33482f3c.pdf",
+    "judul_tautan": "RIPLAY Pinjaman",
+    "pdf": "dokumen_resmi/S072/live_05_ASETKU_Riplay_Loan-df78b3ac1078173015c9301b33482f3c.pdf",
+    "teks": "S072__live_pdf_05.txt",
+    "halaman": 4,
+    "karakter": 6900
+   },
+   {
+    "url": "https://static.asetku.co.id/public/read/ISO_statement260812/Certificate_ISO_27701_2019_New.pdf",
+    "judul_tautan": "Manajemen Sistem Informasi Privasi",
+    "pdf": "dokumen_resmi/S072/live_06_Certificate_ISO_27701_2019_New.pdf",
+    "teks": "S072__live_pdf_06.txt",
+    "halaman": 1,
+    "karakter": 942
+   },
+   {
+    "url": "https://static.asetku.co.id/public/read/ISO_statement260812/Certified_27001_2022_New.pdf",
+    "judul_tautan": "Manajemen Sistem Keamanan Informasi",
+    "pdf": "dokumen_resmi/S072/live_07_Certified_27001_2022_New.pdf",
+    "teks": "S072__live_pdf_07.txt",
+    "halaman": 1,
+    "karakter": 848
+   }
+  ],
+  "selesai": true
+ },
+ "S076": {
+  "domain": "aktivaku.com",
+  "halaman": [
+   {
+    "url": "https://aktivaku.com/",
+    "judul_tautan": "beranda",
+    "teks": "S076__live_01.txt",
+    "karakter": 6582
+   },
+   {
+    "url": "https://aktivaku.com/pendanaan/",
+    "judul_tautan": "Pendanaan",
+    "teks": "S076__live_02.txt",
+    "karakter": 1791
+   },
+   {
+    "url": "https://aktivaku.com/tentang-kami/",
+    "judul_tautan": "Tentang Kami",
+    "teks": "S076__live_03.txt",
+    "karakter": 2963
+   },
+   {
+    "url": "https://aktivaku.com/riplay/",
+    "judul_tautan": "Riplay",
+    "teks": "S076__live_04.txt",
+    "karakter": 6492
+   },
+   {
+    "url": "https://aktivaku.com/artikel/",
+    "judul_tautan": "Artikel",
+    "teks": "S076__live_05.txt",
+    "karakter": 1506
+   },
+   {
+    "url": "https://aktivaku.com/kontak/",
+    "judul_tautan": "Hubungi Kami",
+    "teks": "S076__live_06.txt",
+    "karakter": 1081
+   },
+   {
+    "url": "https://aktivaku.com/aktivaswitch/",
+    "judul_tautan": "PENGALIHAN\nFASILITAS KREDIT\n\nAktivaSwitch adalah kegiatan pendanaan jangka sanga",
+    "teks": "S076__live_07.txt",
+    "karakter": 3194
+   },
+   {
+    "url": "https://aktivaku.com/aktivaflow/",
+    "judul_tautan": "PEMBIAYAAN\nPIUTANG\nUSAHA\n\nAktivaFlow adalah kegiatan pendanaan yang diberikan ke",
+    "teks": "S076__live_08.txt",
+    "karakter": 2018
+   },
+   {
+    "url": "https://aktivaku.com/aktivastart/",
+    "judul_tautan": "PEMBIAYAAN\nKONTRAK KERJA/SPK/PO\n\nAktivaStart adalah pendanaan yang dibatasi untu",
+    "teks": "S076__live_09.txt",
+    "karakter": 2237
+   },
+   {
+    "url": "https://aktivaku.com/aktivaplus/",
+    "judul_tautan": "PEMBIAYAAN\n BERBASIS ASET\n\nAktivaPlus adalah kegiatan pembiayaan multiguna untuk",
+    "teks": "S076__live_10.txt",
+    "karakter": 2094
+   },
+   {
+    "url": "https://web.aktivaku.com/",
+    "judul_tautan": "Mulai Pendanaan",
+    "teks": "S076__live_11.txt",
+    "karakter": 524
+   },
+   {
+    "url": "https://aktivaku.com/peminjaman/",
+    "judul_tautan": "Cara Mengajukan Pinjaman",
+    "teks": "S076__live_12.txt",
+    "karakter": 2488
+   },
+   {
+    "url": "https://aktivaku.com/publikasi/",
+    "judul_tautan": "Publikasi",
+    "teks": "S076__live_13.txt",
+    "karakter": 705
+   },
+   {
+    "url": "https://aktivaku.com/faq/",
+    "judul_tautan": "FAQ",
+    "teks": "S076__live_14.txt",
+    "karakter": 4489
+   },
+   {
+    "url": "https://aktivaku.com/karier/",
+    "judul_tautan": "Karir",
+    "teks": "S076__live_15.txt",
+    "karakter": 2960
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "S080": {
+  "domain": "www.batumbu.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true
+ },
+ "S084": {
+  "domain": "kawancicil.co.id",
+  "halaman": [
+   {
+    "url": "https://kawancicil.co.id/",
+    "judul_tautan": "beranda",
+    "teks": "S084__live_01.txt",
+    "karakter": 7244
+   },
+   {
+    "url": "https://kawancicil.co.id/funding",
+    "judul_tautan": "Pendanaan",
+    "teks": "S084__live_02.txt",
+    "karakter": 1856
+   },
+   {
+    "url": "https://kawancicil.co.id/loan",
+    "judul_tautan": "Pinjaman",
+    "teks": "S084__live_03.txt",
+    "karakter": 1835
+   },
+   {
+    "url": "https://kawancicil.co.id/product",
+    "judul_tautan": "Produk",
+    "teks": "S084__live_04.txt",
+    "karakter": 690
+   },
+   {
+    "url": "https://kawancicil.co.id/about-us/kancil",
+    "judul_tautan": "Tentang Kami",
+    "teks": "S084__live_05.txt",
+    "karakter": 4410
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "S088": {
+  "domain": "www.komunal.co.id",
+  "halaman": [
+   {
+    "url": "https://komunal.co.id/beranda",
+    "judul_tautan": "beranda",
+    "teks": "S088__live_01.txt",
+    "karakter": 11470
+   },
+   {
+    "url": "https://komunal.co.id/riplay",
+    "judul_tautan": "RIPLAY",
+    "teks": "S088__live_02.txt",
+    "karakter": 15637
+   },
+   {
+    "url": "https://komunal.co.id/cara-kerja",
+    "judul_tautan": "Alur Layanan",
+    "teks": "S088__live_03.txt",
+    "karakter": 11824
+   },
+   {
+    "url": "https://komunal.co.id/faq",
+    "judul_tautan": "FAQ",
+    "teks": "S088__live_04.txt",
+    "karakter": 12824
+   },
+   {
+    "url": "https://komunal.co.id/profil",
+    "judul_tautan": "",
+    "teks": "S088__live_05.txt",
+    "karakter": 7038
+   },
+   {
+    "url": "https://komunal.co.id/laporan-keuangan",
+    "judul_tautan": "",
+    "teks": "S088__live_06.txt",
+    "karakter": 6889
+   },
+   {
+    "url": "https://komunal.co.id/hubungikami",
+    "judul_tautan": "",
+    "teks": "S088__live_07.txt",
+    "karakter": 7773
+   },
+   {
+    "url": "https://komunal.co.id/layanan-pengaduan",
+    "judul_tautan": "",
+    "teks": "S088__live_08.txt",
+    "karakter": 9933
+   },
+   {
+    "url": "https://komunal.co.id/laporan-pengaduan",
+    "judul_tautan": "",
+    "teks": "S088__live_09.txt",
+    "karakter": 7892
+   },
+   {
+    "url": "https://app.komunal.co.id/signin",
+    "judul_tautan": "Ajukan Pinjaman",
+    "teks": "S088__live_10.txt",
+    "karakter": 6814
+   },
+   {
+    "url": "https://komunal.co.id/syarat",
+    "judul_tautan": "Syarat Ketentuan",
+    "teks": "S088__live_11.txt",
+    "karakter": 6747
+   },
+   {
+    "url": "https://komunal.co.id/privasi",
+    "judul_tautan": "Kebijakan Privasi",
+    "teks": "S088__live_12.txt",
+    "karakter": 6734
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://komunal.co.id/assets/files/laporan-keuangan/laporan-keuangan-2025.pdf",
+    "judul_tautan": "Unduh Laporan",
+    "pdf": "dokumen_resmi/S088/live_01_laporan-keuangan-2025.pdf",
+    "teks": "S088__live_pdf_01.txt",
+    "halaman": 16,
+    "karakter": 13382
+   },
+   {
+    "url": "https://komunal.co.id/assets/files/laporan-keuangan/laporan-keuangan-2024.pdf",
+    "judul_tautan": "2024\nPDF",
+    "pdf": "dokumen_resmi/S088/live_02_laporan-keuangan-2024.pdf",
+    "teks": "S088__live_pdf_02.txt",
+    "halaman": 13,
+    "karakter": 12964
+   },
+   {
+    "url": "https://komunal.co.id/assets/files/laporan-keuangan/laporan-keuangan-2023.pdf",
+    "judul_tautan": "2023\nPDF",
+    "pdf": "dokumen_resmi/S088/live_03_laporan-keuangan-2023.pdf",
+    "teks": "S088__live_pdf_03.txt",
+    "halaman": 10,
+    "karakter": 12595
+   },
+   {
+    "url": "https://komunal.co.id/assets/files/laporan-keuangan/laporan-keuangan-2022.pdf",
+    "judul_tautan": "2022\nPDF",
+    "pdf": "dokumen_resmi/S088/live_04_laporan-keuangan-2022.pdf",
+    "teks": "S088__live_pdf_04.txt",
+    "halaman": 10,
+    "karakter": 12874
+   },
+   {
+    "url": "https://komunal.co.id/assets/files/laporan-keuangan/laporan-keuangan-2021.pdf",
+    "judul_tautan": "2021\nPDF",
+    "pdf": "dokumen_resmi/S088/live_05_laporan-keuangan-2021.pdf",
+    "teks": "S088__live_pdf_05.txt",
+    "halaman": 8,
+    "karakter": 12381
+   },
+   {
+    "url": "https://komunal.co.id/assets/files/laporan-keuangan/laporan-keuangan-2020.pdf",
+    "judul_tautan": "2020\nPDF",
+    "pdf": "dokumen_resmi/S088/live_06_laporan-keuangan-2020.pdf",
+    "teks": "S088__live_pdf_06.txt",
+    "halaman": 8,
+    "karakter": 10889
+   },
+   {
+    "url": "https://komunal.co.id/assets/files/laporan-keuangan/laporan-keuangan-2019.pdf",
+    "judul_tautan": "2019\nPDF",
+    "pdf": "dokumen_resmi/S088/live_07_laporan-keuangan-2019.pdf",
+    "teks": "S088__live_pdf_07.txt",
+    "halaman": 8,
+    "karakter": 11068
+   }
+  ],
+  "selesai": true
+ }
+}

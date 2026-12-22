@@ -1,0 +1,17 @@
+== gabung 120
+  File "E:\Download\draf skripsi fintech ai agentic multiagent 18 nov 2026\13_penelitian_skripsi_des2026\04_data_lengkap\alat\gabung_isian.py", line 165, in <genexpr>
+    lab_n=collections.Counter(r['label'] for r in rows)
+                              ~^^^^^^^^^
+TypeError: string indices must be integers, not 'str'
+== gabung 50
+  File "E:\Download\draf skripsi fintech ai agentic multiagent 18 nov 2026\13_penelitian_skripsi_des2026\04_data_lengkap\alat\gabung_isian.py", line 165, in <genexpr>
+    lab_n=collections.Counter(r['label'] for r in rows)
+                              ~^^^^^^^^^
+TypeError: string indices must be integers, not 'str'
+== buta 120
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'E:\\Download\\draf skripsi fintech ai agentic multiagent 18 nov 2026\\13_penelitian_skripsi_des2026\\04_data_lengkap\\profil_final\\120\\isian_profil_120.json'
+== buta 50
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'E:\\Download\\draf skripsi fintech ai agentic multiagent 18 nov 2026\\13_penelitian_skripsi_des2026\\04_data_lengkap\\profil_final\\50\\isian_profil_50.json'
+== paket

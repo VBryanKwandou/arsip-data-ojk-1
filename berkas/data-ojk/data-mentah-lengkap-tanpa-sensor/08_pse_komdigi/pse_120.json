@@ -1,0 +1,5377 @@
+{
+ "S001": {
+  "ok": true,
+  "nama_pt": "PT Artha Permata Makmur",
+  "kata_kunci": "Artha Permata Makmur",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "CASHCEPAT",
+    "domain": "cashcepat.id",
+    "pse": "ARTHA PERMATA MAKMUR",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Aug 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "CASHCEPAT",
+    "domain": "cashcepat.id",
+    "pse": "ARTHA PERMATA MAKMUR",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Aug 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S001_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Artha Permata Makmur)"
+ },
+ "S002": {
+  "ok": true,
+  "nama_pt": "PT Cerita Teknologi Indonesia",
+  "kata_kunci": "Cerita Teknologi Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "RESTOCK",
+    "domain": "restock.id",
+    "pse": "CERITA TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "RESTOCK",
+    "domain": "restock.id",
+    "pse": "CERITA TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S002_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Cerita Teknologi Indonesia)"
+ },
+ "S003": {
+  "ok": true,
+  "nama_pt": "PT Cicil Solusi Mitra Teknologi",
+  "kata_kunci": "Cicil Solusi Mitra Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "APLIKASI MOBILE CICIL CICILAN KHUSUS MAHASISWA",
+    "domain": "cicil.co.id",
+    "pse": "CICIL SOLUSI MITRA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "20 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "WEBSITE CICIL.CO.ID",
+    "domain": "cicil.co.id",
+    "pse": "CICIL SOLUSI MITRA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "20 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "APLIKASI MOBILE CICIL CICILAN KHUSUS MAHASISWA",
+    "domain": "cicil.co.id",
+    "pse": "CICIL SOLUSI MITRA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "20 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "WEBSITE CICIL.CO.ID",
+    "domain": "cicil.co.id",
+    "pse": "CICIL SOLUSI MITRA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "20 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S003_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Cicil Solusi Mitra Teknologi)"
+ },
+ "S004": {
+  "ok": true,
+  "nama_pt": "PT Duha Madani Syariah",
+  "kata_kunci": "Duha Madani Syariah",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DUHA SYARIAH",
+    "domain": "duhasyariah.id",
+    "pse": "DUHA MADANI SYARIAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Feb 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DUHA SYARIAH",
+    "domain": "duhasyariah.id",
+    "pse": "DUHA MADANI SYARIAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Feb 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S004_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Duha Madani Syariah)"
+ },
+ "S005": {
+  "ok": true,
+  "nama_pt": "PT Indonesia Fintopia Technology",
+  "kata_kunci": "Indonesia Fintopia Technology",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "EASYCASH",
+    "domain": "geteasycash.asia",
+    "pse": "INDONESIA FINTOPIA TECHNOLOGY",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "14 Mar 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "EASYCASH",
+    "domain": "geteasycash.asia",
+    "pse": "INDONESIA FINTOPIA TECHNOLOGY",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "14 Mar 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S005_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Indonesia Fintopia Technology)"
+ },
+ "S006": {
+  "ok": true,
+  "nama_pt": "PT Indonusa Bara Sejahtera",
+  "kata_kunci": "Indonusa Bara Sejahtera",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "OVO FINANSIAL",
+    "domain": "ovofinansial.com",
+    "pse": "INDONUSA BARA SEJAHTERA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "04 Jul 2023"
+   },
+   {
+    "sistem_elektronik": "TARALITE",
+    "domain": "taralite.com",
+    "pse": "INDONUSA BARA SEJAHTERA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "OVO FINANSIAL",
+    "domain": "ovofinansial.com",
+    "pse": "INDONUSA BARA SEJAHTERA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "04 Jul 2023"
+   },
+   {
+    "sistem_elektronik": "TARALITE",
+    "domain": "taralite.com",
+    "pse": "INDONUSA BARA SEJAHTERA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S006_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Indonusa Bara Sejahtera)"
+ },
+ "S007": {
+  "ok": true,
+  "nama_pt": "PT JULO Teknologi Finansial",
+  "kata_kunci": "JULO Teknologi Finansial",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "JULO (APLIKASI)",
+    "domain": "",
+    "pse": "JULO TEKNOLOGI FINANSIAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "03 Sep 2024"
+   },
+   {
+    "sistem_elektronik": "JULO (WEBSITE)",
+    "domain": "julo.co.id",
+    "pse": "JULO TEKNOLOGI FINANSIAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "JULO (APLIKASI)",
+    "domain": "",
+    "pse": "JULO TEKNOLOGI FINANSIAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "03 Sep 2024"
+   },
+   {
+    "sistem_elektronik": "JULO (WEBSITE)",
+    "domain": "julo.co.id",
+    "pse": "JULO TEKNOLOGI FINANSIAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S007_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: JULO Teknologi Finansial)"
+ },
+ "S008": {
+  "ok": true,
+  "nama_pt": "PT Klikcair Magga Jaya",
+  "kata_kunci": "Klikcair Magga Jaya",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "APLIKASI KLIKCAIR",
+    "domain": "",
+    "pse": "KLIKCAIR MAGGA JAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "13 Oct 2025"
+   },
+   {
+    "sistem_elektronik": "KLIKCAIR",
+    "domain": "klikcair.com",
+    "pse": "KLIKCAIR MAGGA JAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "10 Oct 2025"
+   },
+   {
+    "sistem_elektronik": "KLIKCAIR",
+    "domain": "klikcair.com",
+    "pse": "KLIKCAIR MAGGA JAYA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "SISTEM PEMBERI PINJAMAN KLIKCAIR",
+    "domain": "lender.klikcair.com",
+    "pse": "KLIKCAIR MAGGA JAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "13 Oct 2025"
+   },
+   {
+    "sistem_elektronik": "SISTEM PEMBERI PINJAMAN KLIKCAIR",
+    "domain": "lender.klikcair.com",
+    "pse": "KLIKCAIR MAGGA JAYA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "01 Jul 2021"
+   },
+   {
+    "sistem_elektronik": "SISTEM PENERIMA PINJAMAN KLIKCAIR",
+    "domain": "borrower.klikcair.com",
+    "pse": "KLIKCAIR MAGGA JAYA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "01 Jul 2021"
+   },
+   {
+    "sistem_elektronik": "SISTEM PENERIMA PINJAMAN KLIKCAIR",
+    "domain": "borrower.klikcair.com",
+    "pse": "KLIKCAIR MAGGA JAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "10 Oct 2025"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "APLIKASI KLIKCAIR",
+    "domain": "",
+    "pse": "KLIKCAIR MAGGA JAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "13 Oct 2025"
+   },
+   {
+    "sistem_elektronik": "KLIKCAIR",
+    "domain": "klikcair.com",
+    "pse": "KLIKCAIR MAGGA JAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "10 Oct 2025"
+   },
+   {
+    "sistem_elektronik": "KLIKCAIR",
+    "domain": "klikcair.com",
+    "pse": "KLIKCAIR MAGGA JAYA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "SISTEM PEMBERI PINJAMAN KLIKCAIR",
+    "domain": "lender.klikcair.com",
+    "pse": "KLIKCAIR MAGGA JAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "13 Oct 2025"
+   },
+   {
+    "sistem_elektronik": "SISTEM PEMBERI PINJAMAN KLIKCAIR",
+    "domain": "lender.klikcair.com",
+    "pse": "KLIKCAIR MAGGA JAYA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "01 Jul 2021"
+   },
+   {
+    "sistem_elektronik": "SISTEM PENERIMA PINJAMAN KLIKCAIR",
+    "domain": "borrower.klikcair.com",
+    "pse": "KLIKCAIR MAGGA JAYA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "01 Jul 2021"
+   },
+   {
+    "sistem_elektronik": "SISTEM PENERIMA PINJAMAN KLIKCAIR",
+    "domain": "borrower.klikcair.com",
+    "pse": "KLIKCAIR MAGGA JAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "10 Oct 2025"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S008_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Klikcair Magga Jaya)"
+ },
+ "S009": {
+  "ok": true,
+  "nama_pt": "PT Mediator Komunitas Indonesia",
+  "kata_kunci": "Mediator Komunitas Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "CROWDO",
+    "domain": "crowdo.co.id",
+    "pse": "MEDIATOR KOMUNITAS INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "20 Aug 2025"
+   },
+   {
+    "sistem_elektronik": "CROWDO",
+    "domain": "crowdo.co.id",
+    "pse": "MEDIATOR KOMUNITAS INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "29 Aug 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "CROWDO",
+    "domain": "crowdo.co.id",
+    "pse": "MEDIATOR KOMUNITAS INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "20 Aug 2025"
+   },
+   {
+    "sistem_elektronik": "CROWDO",
+    "domain": "crowdo.co.id",
+    "pse": "MEDIATOR KOMUNITAS INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "29 Aug 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S009_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mediator Komunitas Indonesia)"
+ },
+ "S010": {
+  "ok": true,
+  "nama_pt": "PT Pasar Dana Pinjaman",
+  "kata_kunci": "Pasar Dana Pinjaman",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DANAMAS",
+    "domain": "danamas.co.id",
+    "pse": "PASAR DANA PINJAMAN",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "LANCAR",
+    "domain": "lancar.id",
+    "pse": "PASAR DANA PINJAMAN",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DANAMAS",
+    "domain": "danamas.co.id",
+    "pse": "PASAR DANA PINJAMAN",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "LANCAR",
+    "domain": "lancar.id",
+    "pse": "PASAR DANA PINJAMAN",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S010_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pasar Dana Pinjaman)"
+ },
+ "S011": {
+  "ok": true,
+  "nama_pt": "PT Gradana Teknoruci Indonesia",
+  "kata_kunci": "Gradana Teknoruci Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "GRADANA",
+    "domain": "gradana.co.id",
+    "pse": "GRADANA TEKNORUCI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "GRADANA",
+    "domain": "gradana.co.id",
+    "pse": "GRADANA TEKNORUCI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S011_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Gradana Teknoruci Indonesia)"
+ },
+ "S012": {
+  "ok": true,
+  "nama_pt": "PT Kredit Utama Fintech Indonesia",
+  "kata_kunci": "Kredit Utama Fintech Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "LOGIN RUPIAH CEPAT",
+    "domain": "kufi.rupiahcepatweb.com/login",
+    "pse": "KREDIT UTAMA FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "08 Nov 2021"
+   },
+   {
+    "sistem_elektronik": "LOGIN RUPIAH CEPAT",
+    "domain": "kufi-ind.rupiahcepatweb.com/login",
+    "pse": "KREDIT UTAMA FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "08 Nov 2021"
+   },
+   {
+    "sistem_elektronik": "RUPIAH CEPAT",
+    "domain": "rupiahcepat.co.id",
+    "pse": "KREDIT UTAMA FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "RUPIAHCEPAT",
+    "domain": "rupiahcepat.co.id",
+    "pse": "KREDIT UTAMA FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "12 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "SISTEM BACKEND RUPIAH CEPAT",
+    "domain": "rupiahcepatweb.com",
+    "pse": "KREDIT UTAMA FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "LOGIN RUPIAH CEPAT",
+    "domain": "kufi.rupiahcepatweb.com/login",
+    "pse": "KREDIT UTAMA FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "08 Nov 2021"
+   },
+   {
+    "sistem_elektronik": "LOGIN RUPIAH CEPAT",
+    "domain": "kufi-ind.rupiahcepatweb.com/login",
+    "pse": "KREDIT UTAMA FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "08 Nov 2021"
+   },
+   {
+    "sistem_elektronik": "RUPIAH CEPAT",
+    "domain": "rupiahcepat.co.id",
+    "pse": "KREDIT UTAMA FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "RUPIAHCEPAT",
+    "domain": "rupiahcepat.co.id",
+    "pse": "KREDIT UTAMA FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "12 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "SISTEM BACKEND RUPIAH CEPAT",
+    "domain": "rupiahcepatweb.com",
+    "pse": "KREDIT UTAMA FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S012_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kredit Utama Fintech Indonesia)"
+ },
+ "S013": {
+  "ok": true,
+  "nama_pt": "PT Piranti Alphabet Perkasa",
+  "kata_kunci": "Piranti Alphabet Perkasa",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "PAPITUPI SYARIAH",
+    "domain": "papitupisyariah.com",
+    "pse": "PIRANTI ALPHABET PERKASA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Feb 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "PAPITUPI SYARIAH",
+    "domain": "papitupisyariah.com",
+    "pse": "PIRANTI ALPHABET PERKASA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Feb 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S013_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Piranti Alphabet Perkasa)"
+ },
+ "S014": {
+  "ok": true,
+  "nama_pt": "PT Mitrausaha Indonesia Grup",
+  "kata_kunci": "Mitrausaha Indonesia Grup",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "MODALKU",
+    "domain": "modalku.co.id",
+    "pse": "MITRAUSAHA INDONESIA GRUP",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Feb 2022"
+   },
+   {
+    "sistem_elektronik": "MODALKU FOR LENDERS APPS",
+    "domain": "-",
+    "pse": "MITRAUSAHA INDONESIA GRUP",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "14 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "MODALKU",
+    "domain": "modalku.co.id",
+    "pse": "MITRAUSAHA INDONESIA GRUP",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Feb 2022"
+   },
+   {
+    "sistem_elektronik": "MODALKU FOR LENDERS APPS",
+    "domain": "-",
+    "pse": "MITRAUSAHA INDONESIA GRUP",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "14 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S014_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mitrausaha Indonesia Grup)"
+ },
+ "S015": {
+  "ok": true,
+  "nama_pt": "PT KrediFazz Digital Indonesia",
+  "kata_kunci": "KrediFazz Digital Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "KREDIFAZZ",
+    "domain": "kredifazz.id",
+    "pse": "KREDIFAZZ DIGITAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "09 Feb 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "KREDIFAZZ",
+    "domain": "kredifazz.id",
+    "pse": "KREDIFAZZ DIGITAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "09 Feb 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S015_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: KrediFazz Digital Indonesia)"
+ },
+ "S016": {
+  "ok": true,
+  "nama_pt": "PT Finansia Aira Teknologi",
+  "kata_kunci": "Finansia Aira Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "IVOJI",
+    "domain": "ivoji.id",
+    "pse": "FINANSIA AIRA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "19 Aug 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "IVOJI",
+    "domain": "ivoji.id",
+    "pse": "FINANSIA AIRA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "19 Aug 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S016_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Finansia Aira Teknologi)"
+ },
+ "S017": {
+  "ok": true,
+  "nama_pt": "PT Abadi Sejahtera Finansindo",
+  "kata_kunci": "Abadi Sejahtera Finansindo",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "SINGA",
+    "domain": "singa.id",
+    "pse": "ABADI SEJAHTERA FINANSINDO",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 Aug 2022"
+   },
+   {
+    "sistem_elektronik": "Singa Fintech",
+    "domain": "singa.id",
+    "pse": "ABADI SEJAHTERA FINANSINDO",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 Jul 2025"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "SINGA",
+    "domain": "singa.id",
+    "pse": "ABADI SEJAHTERA FINANSINDO",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 Aug 2022"
+   },
+   {
+    "sistem_elektronik": "Singa Fintech",
+    "domain": "singa.id",
+    "pse": "ABADI SEJAHTERA FINANSINDO",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 Jul 2025"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S017_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Abadi Sejahtera Finansindo)"
+ },
+ "S018": {
+  "ok": true,
+  "nama_pt": "PT Fintech Bina Bangsa",
+  "kata_kunci": "Fintech Bina Bangsa",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "PinjamPas",
+    "domain": "pipo-fintech.id",
+    "pse": "FINTECH BINA BANGSA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "21 Oct 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "PinjamPas",
+    "domain": "pipo-fintech.id",
+    "pse": "FINTECH BINA BANGSA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "21 Oct 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S018_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Fintech Bina Bangsa)"
+ },
+ "S019": {
+  "ok": true,
+  "nama_pt": "PT Indosaku Digital Teknologi",
+  "kata_kunci": "Indosaku Digital Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "INDOSAKU",
+    "domain": "indosaku.id",
+    "pse": "INDOSAKU DIGITAL TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "INDOSAKU",
+    "domain": "indosaku.id",
+    "pse": "INDOSAKU DIGITAL TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S019_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Indosaku Digital Teknologi)"
+ },
+ "S020": {
+  "ok": true,
+  "nama_pt": "PT Info Tekno Siaga",
+  "kata_kunci": "Info Tekno Siaga",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "ADAPUNDI",
+    "domain": "adapundi.com",
+    "pse": "INFO TEKNO SIAGA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Mar 2024"
+   },
+   {
+    "sistem_elektronik": "ADAPUNDI",
+    "domain": "adapundi.com",
+    "pse": "INFO TEKNO SIAGA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "11 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "ADAPUNDI",
+    "domain": "adapundi.com",
+    "pse": "INFO TEKNO SIAGA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Mar 2024"
+   },
+   {
+    "sistem_elektronik": "ADAPUNDI",
+    "domain": "adapundi.com",
+    "pse": "INFO TEKNO SIAGA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "11 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S020_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Info Tekno Siaga)"
+ },
+ "S021": {
+  "ok": true,
+  "nama_pt": "PT Esta Kapital Fintek",
+  "kata_kunci": "Esta Kapital Fintek",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "ESTA KAPITAL",
+    "domain": "estakapital.co.id",
+    "pse": "ESTA KAPITAL FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "21 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "ESTA KAPITAL",
+    "domain": "estakapital.co.id",
+    "pse": "ESTA KAPITAL FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "21 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S021_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Esta Kapital Fintek)"
+ },
+ "S022": {
+  "ok": true,
+  "nama_pt": "PT Lentera Dana Nusantara",
+  "kata_kunci": "Lentera Dana Nusantara",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "LENTERA DANA NUSANTARA",
+    "domain": "lenteradana.co.id",
+    "pse": "LENTERA DANA NUSANTARA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "11 May 2021"
+   },
+   {
+    "sistem_elektronik": "Website Lentera Dana Nusantara",
+    "domain": "lenteradana.co.id",
+    "pse": "LENTERA DANA NUSANTARA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "04 Sep 2025"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "LENTERA DANA NUSANTARA",
+    "domain": "lenteradana.co.id",
+    "pse": "LENTERA DANA NUSANTARA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "11 May 2021"
+   },
+   {
+    "sistem_elektronik": "Website Lentera Dana Nusantara",
+    "domain": "lenteradana.co.id",
+    "pse": "LENTERA DANA NUSANTARA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "04 Sep 2025"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S022_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Lentera Dana Nusantara)"
+ },
+ "S023": {
+  "ok": true,
+  "nama_pt": "PT Bursa Akselerasi Indonesia",
+  "kata_kunci": "Bursa Akselerasi Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "INDOFUND.ID",
+    "domain": "indofund.id",
+    "pse": "BURSA AKSELERASI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "06 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "INDOFUND.ID",
+    "domain": "indofund.id",
+    "pse": "BURSA AKSELERASI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "06 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S023_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Bursa Akselerasi Indonesia)"
+ },
+ "S024": {
+  "ok": true,
+  "nama_pt": "PT Harapan Fintech Indonesia",
+  "kata_kunci": "Harapan Fintech Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "KLIK KAMI",
+    "domain": "klikkami.co.id",
+    "pse": "HARAPAN FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "11 May 2021"
+   },
+   {
+    "sistem_elektronik": "Klik Kami",
+    "domain": "klikkami.co.id",
+    "pse": "HARAPAN FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "29 Apr 2025"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "KLIK KAMI",
+    "domain": "klikkami.co.id",
+    "pse": "HARAPAN FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "11 May 2021"
+   },
+   {
+    "sistem_elektronik": "Klik Kami",
+    "domain": "klikkami.co.id",
+    "pse": "HARAPAN FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "29 Apr 2025"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S024_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Harapan Fintech Indonesia)"
+ },
+ "S025": {
+  "ok": true,
+  "nama_pt": "PT Ammana Fintek Syariah",
+  "kata_kunci": "Ammana Fintek Syariah",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "AMMANA",
+    "domain": "ammana.id",
+    "pse": "AMMANA FINTEK SYARIAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "19 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "AMMANA LENDER",
+    "domain": "",
+    "pse": "AMMANA FINTEK SYARIAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Sep 2022"
+   },
+   {
+    "sistem_elektronik": "AMMANA MOBILE APPLICATION",
+    "domain": "",
+    "pse": "AMMANA FINTEK SYARIAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Sep 2022"
+   },
+   {
+    "sistem_elektronik": "AMMANA MOBILE IOS APPLICATION",
+    "domain": "",
+    "pse": "AMMANA FINTEK SYARIAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Sep 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "AMMANA",
+    "domain": "ammana.id",
+    "pse": "AMMANA FINTEK SYARIAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "19 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "AMMANA LENDER",
+    "domain": "",
+    "pse": "AMMANA FINTEK SYARIAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Sep 2022"
+   },
+   {
+    "sistem_elektronik": "AMMANA MOBILE APPLICATION",
+    "domain": "",
+    "pse": "AMMANA FINTEK SYARIAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Sep 2022"
+   },
+   {
+    "sistem_elektronik": "AMMANA MOBILE IOS APPLICATION",
+    "domain": "",
+    "pse": "AMMANA FINTEK SYARIAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Sep 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S025_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Ammana Fintek Syariah)"
+ },
+ "S026": {
+  "ok": true,
+  "nama_pt": "PT Alami Fintek Sharia",
+  "kata_kunci": "Alami Fintek Sharia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "ALAMI SHARIA",
+    "domain": "p2p.alamisharia.co.id",
+    "pse": "ALAMI FINTEK SHARIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "01 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "PLATFORM FUNDER DAN BENEFICIARY",
+    "domain": "p2p.alamisharia.co.id",
+    "pse": "ALAMI FINTEK SHARIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "WEBSITE COMPANY ALAMI SHARIA",
+    "domain": "alamisharia.co.id",
+    "pse": "ALAMI FINTEK SHARIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "ALAMI SHARIA",
+    "domain": "p2p.alamisharia.co.id",
+    "pse": "ALAMI FINTEK SHARIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "01 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "PLATFORM FUNDER DAN BENEFICIARY",
+    "domain": "p2p.alamisharia.co.id",
+    "pse": "ALAMI FINTEK SHARIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "WEBSITE COMPANY ALAMI SHARIA",
+    "domain": "alamisharia.co.id",
+    "pse": "ALAMI FINTEK SHARIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S026_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Alami Fintek Sharia)"
+ },
+ "S027": {
+  "ok": true,
+  "nama_pt": "PT Ethis Fintek Indonesia",
+  "kata_kunci": "Ethis Fintek Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "ETHIS",
+    "domain": "ethis.co.id",
+    "pse": "ETHIS FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "19 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "ETHIS.CO.ID",
+    "domain": "ethis.co.id",
+    "pse": "ETHIS FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "04 Nov 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "ETHIS",
+    "domain": "ethis.co.id",
+    "pse": "ETHIS FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "19 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "ETHIS.CO.ID",
+    "domain": "ethis.co.id",
+    "pse": "ETHIS FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "04 Nov 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S027_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Ethis Fintek Indonesia)"
+ },
+ "S028": {
+  "ok": true,
+  "nama_pt": "PT Pinjaman Kemakmuran Rakyat",
+  "kata_kunci": "Pinjaman Kemakmuran Rakyat",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "APLIKASI KLIKUMKM",
+    "domain": "",
+    "pse": "PINJAMAN KEMAKMURAN RAKYAT",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "28 Mar 2024"
+   },
+   {
+    "sistem_elektronik": "KLIKUMKM",
+    "domain": "klikumkm.co.id",
+    "pse": "PINJAMAN KEMAKMURAN RAKYAT",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "APLIKASI KLIKUMKM",
+    "domain": "",
+    "pse": "PINJAMAN KEMAKMURAN RAKYAT",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "28 Mar 2024"
+   },
+   {
+    "sistem_elektronik": "KLIKUMKM",
+    "domain": "klikumkm.co.id",
+    "pse": "PINJAMAN KEMAKMURAN RAKYAT",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S028_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pinjaman Kemakmuran Rakyat)"
+ },
+ "S029": {
+  "ok": true,
+  "nama_pt": "PT Sahabat Mikro Fintek",
+  "kata_kunci": "Sahabat Mikro Fintek",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "SAMIR",
+    "domain": "samir.co.id",
+    "pse": "SAHABAT MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "27 Oct 2025"
+   },
+   {
+    "sistem_elektronik": "SAMIR",
+    "domain": "samir.co.id",
+    "pse": "SAHABAT MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "01 Jul 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "SAMIR",
+    "domain": "samir.co.id",
+    "pse": "SAHABAT MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "27 Oct 2025"
+   },
+   {
+    "sistem_elektronik": "SAMIR",
+    "domain": "samir.co.id",
+    "pse": "SAHABAT MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "01 Jul 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S029_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Sahabat Mikro Fintek)"
+ },
+ "S030": {
+  "ok": true,
+  "nama_pt": "PT Akseleran Keuangan Inklusif Indonesia",
+  "kata_kunci": "Akseleran Keuangan Inklusif Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "AKSELERAN",
+    "domain": "akseleran.co.id",
+    "pse": "AKSELERAN KEUANGAN INKLUSIF INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "21 Jan 2022"
+   },
+   {
+    "sistem_elektronik": "AKSELERAN APPS (ANDROID & IOS)",
+    "domain": "-",
+    "pse": "AKSELERAN KEUANGAN INKLUSIF INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "AKSELERAN",
+    "domain": "akseleran.co.id",
+    "pse": "AKSELERAN KEUANGAN INKLUSIF INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "21 Jan 2022"
+   },
+   {
+    "sistem_elektronik": "AKSELERAN APPS (ANDROID & IOS)",
+    "domain": "-",
+    "pse": "AKSELERAN KEUANGAN INKLUSIF INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S030_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Akseleran Keuangan Inklusif Indonesia)"
+ },
+ "S031": {
+  "ok": true,
+  "nama_pt": "PT Plus Ultra Abadi",
+  "kata_kunci": "Plus Ultra Abadi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "UATAS",
+    "domain": "uatas.id",
+    "pse": "PLUS ULTRA ABADI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "23 Feb 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "UATAS",
+    "domain": "uatas.id",
+    "pse": "PLUS ULTRA ABADI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "23 Feb 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S031_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Plus Ultra Abadi)"
+ },
+ "S032": {
+  "ok": true,
+  "nama_pt": "PT Mulia Inovasi Digital",
+  "kata_kunci": "Mulia Inovasi Digital",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DANAIN",
+    "domain": "danain.co.id",
+    "pse": "MULIA INOVASI DIGITAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "16 Aug 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DANAIN",
+    "domain": "danain.co.id",
+    "pse": "MULIA INOVASI DIGITAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "16 Aug 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S032_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mulia Inovasi Digital)"
+ },
+ "S033": {
+  "ok": true,
+  "nama_pt": "PT Satustop Finansial Solusi",
+  "kata_kunci": "Satustop Finansial Solusi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "SANDERS ONE STOP SOLUTION",
+    "domain": "sanders.co.id",
+    "pse": "SATUSTOP FINANSIAL SOLUSI",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "07 May 2021"
+   },
+   {
+    "sistem_elektronik": "sanders",
+    "domain": "sanders.co.id",
+    "pse": "SATUSTOP FINANSIAL SOLUSI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "08 Dec 2025"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "SANDERS ONE STOP SOLUTION",
+    "domain": "sanders.co.id",
+    "pse": "SATUSTOP FINANSIAL SOLUSI",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "07 May 2021"
+   },
+   {
+    "sistem_elektronik": "sanders",
+    "domain": "sanders.co.id",
+    "pse": "SATUSTOP FINANSIAL SOLUSI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "08 Dec 2025"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S033_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Satustop Finansial Solusi)"
+ },
+ "S034": {
+  "ok": true,
+  "nama_pt": "PT Trust Teknologi Finansial",
+  "kata_kunci": "Trust Teknologi Finansial",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "Danaku",
+    "domain": "danaku.id",
+    "pse": "TRUST TEKNOLOGI FINANSIAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "28 Aug 2025"
+   },
+   {
+    "sistem_elektronik": "TRUSTIQ",
+    "domain": "trustiq.id",
+    "pse": "TRUST TEKNOLOGI FINANSIAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "Danaku",
+    "domain": "danaku.id",
+    "pse": "TRUST TEKNOLOGI FINANSIAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "28 Aug 2025"
+   },
+   {
+    "sistem_elektronik": "TRUSTIQ",
+    "domain": "trustiq.id",
+    "pse": "TRUST TEKNOLOGI FINANSIAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S034_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Trust Teknologi Finansial)"
+ },
+ "S035": {
+  "ok": true,
+  "nama_pt": "PT Lampung Berkah Finansial Teknologi",
+  "kata_kunci": "Lampung Berkah Finansial Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "LAHAN SIKAM",
+    "domain": "lahansikam.co.id",
+    "pse": "LAMPUNG BERKAH FINANSIAL TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "LAHAN SIKAM",
+    "domain": "lahansikam.co.id",
+    "pse": "LAMPUNG BERKAH FINANSIAL TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S035_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Lampung Berkah Finansial Teknologi)"
+ },
+ "S036": {
+  "ok": true,
+  "nama_pt": "PT Modal Rakyat Indonesia",
+  "kata_kunci": "Modal Rakyat Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "APLIKASI DAN SISTEM ELEKTRONIK MODAL RAKYAT",
+    "domain": "modalrakyat.id",
+    "pse": "MODAL RAKYAT INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "APLIKASI MODAL RAKYAT (ANDROID)",
+    "domain": "modalrakyat.id",
+    "pse": "MODAL RAKYAT INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "APLIKASI MODAL RAKYAT (IOS)",
+    "domain": "modalrakyat.id",
+    "pse": "MODAL RAKYAT INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "APLIKASI DAN SISTEM ELEKTRONIK MODAL RAKYAT",
+    "domain": "modalrakyat.id",
+    "pse": "MODAL RAKYAT INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "APLIKASI MODAL RAKYAT (ANDROID)",
+    "domain": "modalrakyat.id",
+    "pse": "MODAL RAKYAT INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "APLIKASI MODAL RAKYAT (IOS)",
+    "domain": "modalrakyat.id",
+    "pse": "MODAL RAKYAT INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S036_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Modal Rakyat Indonesia)"
+ },
+ "S037": {
+  "ok": true,
+  "nama_pt": "PT Amartha Mikro Fintek",
+  "kata_kunci": "Amartha Mikro Fintek",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "BP APP",
+    "domain": "",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "BP APP",
+    "domain": "",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Oct 2021"
+   },
+   {
+    "sistem_elektronik": "CORE BANKING",
+    "domain": "na (private ip)",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "Celengan",
+    "domain": "m.amartha.id",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "19 Jun 2025"
+   },
+   {
+    "sistem_elektronik": "LENDER APP",
+    "domain": "",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "MIS",
+    "domain": "amartha.id/mis/#/login",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "Sistem Elektronik Amartha Mikro Fintek",
+    "domain": "ngmis.amarthafinancial.id",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "10 Mar 2026"
+   },
+   {
+    "sistem_elektronik": "WEBSITE AMARTHA",
+    "domain": "amartha.com",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "Website Amartha Mikro Fintek",
+    "domain": "amarthafinancial.id",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "20 Jan 2026"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "BP APP",
+    "domain": "",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "BP APP",
+    "domain": "",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Oct 2021"
+   },
+   {
+    "sistem_elektronik": "CORE BANKING",
+    "domain": "na (private ip)",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "Celengan",
+    "domain": "m.amartha.id",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "19 Jun 2025"
+   },
+   {
+    "sistem_elektronik": "LENDER APP",
+    "domain": "",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "MIS",
+    "domain": "amartha.id/mis/#/login",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "Sistem Elektronik Amartha Mikro Fintek",
+    "domain": "ngmis.amarthafinancial.id",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "10 Mar 2026"
+   },
+   {
+    "sistem_elektronik": "WEBSITE AMARTHA",
+    "domain": "amartha.com",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "Website Amartha Mikro Fintek",
+    "domain": "amarthafinancial.id",
+    "pse": "AMARTHA MIKRO FINTEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "20 Jan 2026"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S037_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Amartha Mikro Fintek)"
+ },
+ "S038": {
+  "ok": true,
+  "nama_pt": "PT Inovasi Terdepan Nusantara",
+  "kata_kunci": "Inovasi Terdepan Nusantara",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "360KREDI",
+    "domain": "360kredi.id",
+    "pse": "INOVASI TERDEPAN NUSANTARA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "22 Jun 2022"
+   },
+   {
+    "sistem_elektronik": "KREDIONE",
+    "domain": "kredione.id",
+    "pse": "INOVASI TERDEPAN NUSANTARA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Nov 2024"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "360KREDI",
+    "domain": "360kredi.id",
+    "pse": "INOVASI TERDEPAN NUSANTARA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "22 Jun 2022"
+   },
+   {
+    "sistem_elektronik": "KREDIONE",
+    "domain": "kredione.id",
+    "pse": "INOVASI TERDEPAN NUSANTARA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Nov 2024"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S038_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Inovasi Terdepan Nusantara)"
+ },
+ "S039": {
+  "ok": true,
+  "nama_pt": "PT Grha Dana Bersama",
+  "kata_kunci": "Grha Dana Bersama",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "AVANTEE",
+    "domain": "avantee.co.id",
+    "pse": "GRHA DANA BERSAMA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "KlikCash",
+    "domain": "klikcash.id",
+    "pse": "GRHA DANA BERSAMA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "09 Oct 2025"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "AVANTEE",
+    "domain": "avantee.co.id",
+    "pse": "GRHA DANA BERSAMA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "KlikCash",
+    "domain": "klikcash.id",
+    "pse": "GRHA DANA BERSAMA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "09 Oct 2025"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S039_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Grha Dana Bersama)"
+ },
+ "S040": {
+  "ok": true,
+  "nama_pt": "PT Artha Dana Teknologi",
+  "kata_kunci": "Artha Dana Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "INDODANA",
+    "domain": "",
+    "pse": "ARTHA DANA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "02 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "INDODANA MERCHANT",
+    "domain": "merchant.indodana.id",
+    "pse": "ARTHA DANA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "09 Nov 2022"
+   },
+   {
+    "sistem_elektronik": "INDODANA MITRA",
+    "domain": "",
+    "pse": "ARTHA DANA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "09 Nov 2022"
+   },
+   {
+    "sistem_elektronik": "PT ARTHA DANA TEKNOLOGI (APLIKASI INDODANA FINTECH)",
+    "domain": "",
+    "pse": "ARTHA DANA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "19 Feb 2024"
+   },
+   {
+    "sistem_elektronik": "WEBSITE PT ARTHA DANA TEKNOLOGI (INDODANAFINTECH.CO.ID)",
+    "domain": "indodanafintech.co.id",
+    "pse": "ARTHA DANA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "03 Jan 2024"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "INDODANA",
+    "domain": "",
+    "pse": "ARTHA DANA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "02 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "INDODANA MERCHANT",
+    "domain": "merchant.indodana.id",
+    "pse": "ARTHA DANA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "09 Nov 2022"
+   },
+   {
+    "sistem_elektronik": "INDODANA MITRA",
+    "domain": "",
+    "pse": "ARTHA DANA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "09 Nov 2022"
+   },
+   {
+    "sistem_elektronik": "PT ARTHA DANA TEKNOLOGI (APLIKASI INDODANA FINTECH)",
+    "domain": "",
+    "pse": "ARTHA DANA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "19 Feb 2024"
+   },
+   {
+    "sistem_elektronik": "WEBSITE PT ARTHA DANA TEKNOLOGI (INDODANAFINTECH.CO.ID)",
+    "domain": "indodanafintech.co.id",
+    "pse": "ARTHA DANA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "03 Jan 2024"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S040_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Artha Dana Teknologi)"
+ },
+ "S041": {
+  "ok": true,
+  "nama_pt": "PT Uangme Fintek Indonesia",
+  "kata_kunci": "Uangme Fintek Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "APLIKASI \"UANGME\" (ANDROID)",
+    "domain": "",
+    "pse": "UANGME FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "02 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "APLIKASI \"UANGME\" (IOS)",
+    "domain": "",
+    "pse": "UANGME FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "02 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "UANGME",
+    "domain": "uangme.id",
+    "pse": "UANGME FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "22 Dec 2023"
+   },
+   {
+    "sistem_elektronik": "UANGME (ANDROID)",
+    "domain": "",
+    "pse": "UANGME FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "22 Dec 2023"
+   },
+   {
+    "sistem_elektronik": "UANGME (IOS)",
+    "domain": "",
+    "pse": "UANGME FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "22 Dec 2023"
+   },
+   {
+    "sistem_elektronik": "UANGME.ID",
+    "domain": "uangme.id",
+    "pse": "UANGME FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "APLIKASI \"UANGME\" (ANDROID)",
+    "domain": "",
+    "pse": "UANGME FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "02 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "APLIKASI \"UANGME\" (IOS)",
+    "domain": "",
+    "pse": "UANGME FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "02 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "UANGME",
+    "domain": "uangme.id",
+    "pse": "UANGME FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "22 Dec 2023"
+   },
+   {
+    "sistem_elektronik": "UANGME (ANDROID)",
+    "domain": "",
+    "pse": "UANGME FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "22 Dec 2023"
+   },
+   {
+    "sistem_elektronik": "UANGME (IOS)",
+    "domain": "",
+    "pse": "UANGME FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "22 Dec 2023"
+   },
+   {
+    "sistem_elektronik": "UANGME.ID",
+    "domain": "uangme.id",
+    "pse": "UANGME FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S041_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Uangme Fintek Indonesia)"
+ },
+ "S042": {
+  "ok": true,
+  "nama_pt": "PT Solid Fintek Indonesia",
+  "kata_kunci": "Solid Fintek Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "ADAMODAL",
+    "domain": "adamodal.co.id",
+    "pse": "SOLID FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "20 Apr 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "ADAMODAL",
+    "domain": "adamodal.co.id",
+    "pse": "SOLID FINTEK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "20 Apr 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S042_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Solid Fintek Indonesia)"
+ },
+ "S043": {
+  "ok": true,
+  "nama_pt": "PT Aman Cermat Cepat",
+  "kata_kunci": "Aman Cermat Cepat",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "KlikA2C",
+    "domain": "klika2c.co.id",
+    "pse": "AMAN CERMAT CEPAT",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "21 Jul 2025"
+   },
+   {
+    "sistem_elektronik": "WWW.KLIKA2C.CO.ID",
+    "domain": "klika2c.co.id",
+    "pse": "AMAN CERMAT CEPAT",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "26 Oct 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "KlikA2C",
+    "domain": "klika2c.co.id",
+    "pse": "AMAN CERMAT CEPAT",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "21 Jul 2025"
+   },
+   {
+    "sistem_elektronik": "WWW.KLIKA2C.CO.ID",
+    "domain": "klika2c.co.id",
+    "pse": "AMAN CERMAT CEPAT",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "26 Oct 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S043_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Aman Cermat Cepat)"
+ },
+ "S044": {
+  "ok": true,
+  "nama_pt": "PT Pohon Dana Indonesia",
+  "kata_kunci": "Pohon Dana Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "POHON DANA",
+    "domain": "pohondana.id",
+    "pse": "POHON DANA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "POHON DANA",
+    "domain": "pohondana.id",
+    "pse": "POHON DANA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S044_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pohon Dana Indonesia)"
+ },
+ "S045": {
+  "ok": true,
+  "nama_pt": "PT Rezeki Bersama Teknologi",
+  "kata_kunci": "Rezeki Bersama Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "FINPLUS",
+    "domain": "finplus.co.id",
+    "pse": "REZEKI BERSAMA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "FINPLUS",
+    "domain": "finplus.co.id",
+    "pse": "REZEKI BERSAMA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S045_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Rezeki Bersama Teknologi)"
+ },
+ "S046": {
+  "ok": true,
+  "nama_pt": "PT Fintek Digital Indonesia",
+  "kata_kunci": "Fintek Digital Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "KREDITO",
+    "domain": "-",
+    "pse": "FINTEK DIGITAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "12 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "KREDITO",
+    "domain": "-",
+    "pse": "FINTEK DIGITAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "12 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S046_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Fintek Digital Indonesia)"
+ },
+ "S047": {
+  "ok": true,
+  "nama_pt": "PT Toko Modal Mitra Usaha",
+  "kata_kunci": "Toko Modal Mitra Usaha",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "TOKOMODAL",
+    "domain": "tokomodal.co.id",
+    "pse": "TOKO MODAL MITRA USAHA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "08 Nov 2021"
+   },
+   {
+    "sistem_elektronik": "VIRGOFLEX",
+    "domain": "virgoflex.co.id",
+    "pse": "TOKO MODAL MITRA USAHA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "13 Feb 2023"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "TOKOMODAL",
+    "domain": "tokomodal.co.id",
+    "pse": "TOKO MODAL MITRA USAHA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "08 Nov 2021"
+   },
+   {
+    "sistem_elektronik": "VIRGOFLEX",
+    "domain": "virgoflex.co.id",
+    "pse": "TOKO MODAL MITRA USAHA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "13 Feb 2023"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S047_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Toko Modal Mitra Usaha)"
+ },
+ "S048": {
+  "ok": true,
+  "nama_pt": "PT Kreasi Anak Indonesia",
+  "kata_kunci": "Kreasi Anak Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "GANDENGTANGAN",
+    "domain": "gandengtangan.co.id",
+    "pse": "KREASI ANAK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "02 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "GandengTangan",
+    "domain": "gandengtangan.com",
+    "pse": "KREASI ANAK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "22 May 2026"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "GANDENGTANGAN",
+    "domain": "gandengtangan.co.id",
+    "pse": "KREASI ANAK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "02 Jun 2021"
+   },
+   {
+    "sistem_elektronik": "GandengTangan",
+    "domain": "gandengtangan.com",
+    "pse": "KREASI ANAK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "22 May 2026"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S048_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kreasi Anak Indonesia)"
+ },
+ "S049": {
+  "ok": true,
+  "nama_pt": "PT Mapan Global Reksa",
+  "kata_kunci": "Mapan Global Reksa",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "FINDAYA (PLATFORM PINJAMAN)",
+    "domain": "findaya.co.id",
+    "pse": "MAPAN GLOBAL REKSA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "FINDAYA (PLATFORM PINJAMAN)",
+    "domain": "findaya.com",
+    "pse": "MAPAN GLOBAL REKSA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "FINDAYA (PLATFORM PINJAMAN)",
+    "domain": "findaya.co.id",
+    "pse": "MAPAN GLOBAL REKSA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "FINDAYA (PLATFORM PINJAMAN)",
+    "domain": "findaya.com",
+    "pse": "MAPAN GLOBAL REKSA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S049_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mapan Global Reksa)"
+ },
+ "S050": {
+  "ok": true,
+  "nama_pt": "PT Kredit Plus Teknologi",
+  "kata_kunci": "Kredit Plus Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "PINJAM GAMPANG",
+    "domain": "kreditplusteknologi.id",
+    "pse": "KREDIT PLUS TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "29 Sep 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "PINJAM GAMPANG",
+    "domain": "kreditplusteknologi.id",
+    "pse": "KREDIT PLUS TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "29 Sep 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S050_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kredit Plus Teknologi)"
+ },
+ "S051": {
+  "ok": true,
+  "nama_pt": "PT Sol Mitra Fintec",
+  "kata_kunci": "Sol Mitra Fintec",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "INVOILA",
+    "domain": "invoila.co.id",
+    "pse": "SOL MITRA FINTEC",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "INVOILA",
+    "domain": "invoila.co.id",
+    "pse": "SOL MITRA FINTEC",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S051_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Sol Mitra Fintec)"
+ },
+ "S052": {
+  "ok": true,
+  "nama_pt": "PT Sejahtera Sama Kita",
+  "kata_kunci": "Sejahtera Sama Kita",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "APLIKASI SAMAKITA",
+    "domain": "",
+    "pse": "SEJAHTERA SAMA KITA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "14 Aug 2024"
+   },
+   {
+    "sistem_elektronik": "Aplikasi SamaKita",
+    "domain": "",
+    "pse": "SEJAHTERA SAMA KITA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "09 Oct 2025"
+   },
+   {
+    "sistem_elektronik": "SAMAKITA",
+    "domain": "samakita.co.id",
+    "pse": "SEJAHTERA SAMA KITA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "20 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "APLIKASI SAMAKITA",
+    "domain": "",
+    "pse": "SEJAHTERA SAMA KITA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "14 Aug 2024"
+   },
+   {
+    "sistem_elektronik": "Aplikasi SamaKita",
+    "domain": "",
+    "pse": "SEJAHTERA SAMA KITA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "09 Oct 2025"
+   },
+   {
+    "sistem_elektronik": "SAMAKITA",
+    "domain": "samakita.co.id",
+    "pse": "SEJAHTERA SAMA KITA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "20 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S052_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Sejahtera Sama Kita)"
+ },
+ "S053": {
+  "ok": true,
+  "nama_pt": "PT Inclusive Finance Group",
+  "kata_kunci": "Inclusive Finance Group",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DANACITA",
+    "domain": "danacita.co.id/",
+    "pse": "INCLUSIVE FINANCE GROUP",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 May 2021"
+   },
+   {
+    "sistem_elektronik": "WEBSITE DANACITA",
+    "domain": "danacita.co.id",
+    "pse": "INCLUSIVE FINANCE GROUP",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DANACITA",
+    "domain": "danacita.co.id/",
+    "pse": "INCLUSIVE FINANCE GROUP",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 May 2021"
+   },
+   {
+    "sistem_elektronik": "WEBSITE DANACITA",
+    "domain": "danacita.co.id",
+    "pse": "INCLUSIVE FINANCE GROUP",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S053_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Inclusive Finance Group)"
+ },
+ "S054": {
+  "ok": true,
+  "nama_pt": "PT Fintegra Homido Indonesia",
+  "kata_kunci": "Fintegra Homido Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "FINTAG",
+    "domain": "fintag.id",
+    "pse": "FINTEGRA HOMIDO INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "FINTAG",
+    "domain": "fintag.id",
+    "pse": "FINTEGRA HOMIDO INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S054_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Fintegra Homido Indonesia)"
+ },
+ "S055": {
+  "ok": true,
+  "nama_pt": "PT Teknologi Merlin Sejahtera",
+  "kata_kunci": "Teknologi Merlin Sejahtera",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "UKU",
+    "domain": "ukuindo.com",
+    "pse": "TEKNOLOGI MERLIN SEJAHTERA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Oct 2025"
+   },
+   {
+    "sistem_elektronik": "UKU",
+    "domain": "ukuindo.com",
+    "pse": "TEKNOLOGI MERLIN SEJAHTERA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "04 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "UKU",
+    "domain": "ukuindo.com",
+    "pse": "TEKNOLOGI MERLIN SEJAHTERA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Oct 2025"
+   },
+   {
+    "sistem_elektronik": "UKU",
+    "domain": "ukuindo.com",
+    "pse": "TEKNOLOGI MERLIN SEJAHTERA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "04 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S055_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Teknologi Merlin Sejahtera)"
+ },
+ "S056": {
+  "ok": true,
+  "nama_pt": "PT Tri Digi Fin",
+  "kata_kunci": "Tri Digi Fin",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "KREDITPRO",
+    "domain": "kreditpro.id",
+    "pse": "TRI DIGI FIN",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "03 Aug 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "KREDITPRO",
+    "domain": "kreditpro.id",
+    "pse": "TRI DIGI FIN",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "03 Aug 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S056_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Tri Digi Fin)"
+ },
+ "S057": {
+  "ok": true,
+  "nama_pt": "PT Anugerah Digital Indonesia",
+  "kata_kunci": "Anugerah Digital Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "SOLUSIKU",
+    "domain": "solusi-ku.id",
+    "pse": "ANUGERAH DIGITAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Oct 2024"
+   },
+   {
+    "sistem_elektronik": "SOLUSIKU",
+    "domain": "solusi-ku.id",
+    "pse": "ANUGERAH DIGITAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Oct 2024"
+   },
+   {
+    "sistem_elektronik": "SOLUSIKU",
+    "domain": "solusi-ku.id",
+    "pse": "ANUGERAH DIGITAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "26 Feb 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "SOLUSIKU",
+    "domain": "solusi-ku.id",
+    "pse": "ANUGERAH DIGITAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Oct 2024"
+   },
+   {
+    "sistem_elektronik": "SOLUSIKU",
+    "domain": "solusi-ku.id",
+    "pse": "ANUGERAH DIGITAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Oct 2024"
+   },
+   {
+    "sistem_elektronik": "SOLUSIKU",
+    "domain": "solusi-ku.id",
+    "pse": "ANUGERAH DIGITAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "26 Feb 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S057_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Anugerah Digital Indonesia)"
+ },
+ "S058": {
+  "ok": true,
+  "nama_pt": "PT Dana Syariah Indonesia",
+  "kata_kunci": "Dana Syariah Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DANASYARIAH.ID",
+    "domain": "danasyariah.id",
+    "pse": "DANA SYARIAH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 Mar 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DANASYARIAH.ID",
+    "domain": "danasyariah.id",
+    "pse": "DANA SYARIAH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 Mar 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S058_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dana Syariah Indonesia)"
+ },
+ "S059": {
+  "ok": true,
+  "nama_pt": "PT Qazwa Mitra Hasanah",
+  "kata_kunci": "Qazwa Mitra Hasanah",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "QAZWA FINTECH P2P LENDING SYARIAH",
+    "domain": "qazwa.co.id",
+    "pse": "QAZWA MITRA HASANAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "20 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "QAZWA.ID",
+    "domain": "qazwa.id",
+    "pse": "QAZWA MITRA HASANAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "QAZWA FINTECH P2P LENDING SYARIAH",
+    "domain": "qazwa.co.id",
+    "pse": "QAZWA MITRA HASANAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "20 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "QAZWA.ID",
+    "domain": "qazwa.id",
+    "pse": "QAZWA MITRA HASANAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S059_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Qazwa Mitra Hasanah)"
+ },
+ "S060": {
+  "ok": true,
+  "nama_pt": "PT Adiwisista Finansial Teknologi",
+  "kata_kunci": "Adiwisista Finansial Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DANAI.ID",
+    "domain": "danai.id",
+    "pse": "ADIWISISTA FINANSIAL TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "08 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DANAI.ID",
+    "domain": "danai.id",
+    "pse": "ADIWISISTA FINANSIAL TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "08 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S060_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Adiwisista Finansial Teknologi)"
+ },
+ "S061": {
+  "ok": true,
+  "nama_pt": "PT Progo Puncak Group",
+  "kata_kunci": "Progo Puncak Group",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "PINJAMIN",
+    "domain": "pinjamin.com",
+    "pse": "PROGO PUNCAK GROUP",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Apr 2024"
+   },
+   {
+    "sistem_elektronik": "PINJAMWINWIN",
+    "domain": "pinjamwinwin.com",
+    "pse": "PROGO PUNCAK GROUP",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "14 Oct 2024"
+   },
+   {
+    "sistem_elektronik": "PINJAMWINWIN",
+    "domain": "pinjamwinwin.com",
+    "pse": "PROGO PUNCAK GROUP",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "26 Oct 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "PINJAMIN",
+    "domain": "pinjamin.com",
+    "pse": "PROGO PUNCAK GROUP",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Apr 2024"
+   },
+   {
+    "sistem_elektronik": "PINJAMWINWIN",
+    "domain": "pinjamwinwin.com",
+    "pse": "PROGO PUNCAK GROUP",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "14 Oct 2024"
+   },
+   {
+    "sistem_elektronik": "PINJAMWINWIN",
+    "domain": "pinjamwinwin.com",
+    "pse": "PROGO PUNCAK GROUP",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "26 Oct 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S061_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Progo Puncak Group)"
+ },
+ "S062": {
+  "ok": true,
+  "nama_pt": "PT LinkAja Modalin Nusantara",
+  "kata_kunci": "LinkAja Modalin Nusantara",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/S062_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: LinkAja Modalin Nusantara)"
+ },
+ "S063": {
+  "ok": true,
+  "nama_pt": "PT Pindar Berbagi Bersama",
+  "kata_kunci": "Pindar Berbagi Bersama",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DANARUPIAH",
+    "domain": "danarupiah.id",
+    "pse": "PINDAR BERBAGI BERSAMA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "11 May 2021"
+   },
+   {
+    "sistem_elektronik": "DanaKredi",
+    "domain": "danakredi.com",
+    "pse": "PINDAR BERBAGI BERSAMA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "03 Nov 2025"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DANARUPIAH",
+    "domain": "danarupiah.id",
+    "pse": "PINDAR BERBAGI BERSAMA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "11 May 2021"
+   },
+   {
+    "sistem_elektronik": "DanaKredi",
+    "domain": "danakredi.com",
+    "pse": "PINDAR BERBAGI BERSAMA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "03 Nov 2025"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S063_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pindar Berbagi Bersama)"
+ },
+ "S064": {
+  "ok": true,
+  "nama_pt": "PT Pembiayaan Digital Indonesia",
+  "kata_kunci": "Pembiayaan Digital Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "ADAKAMI",
+    "domain": "adakami.id",
+    "pse": "PEMBIAYAAN DIGITAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "ADAKAMI",
+    "domain": "adakami.id",
+    "pse": "PEMBIAYAAN DIGITAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S064_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pembiayaan Digital Indonesia)"
+ },
+ "S065": {
+  "ok": true,
+  "nama_pt": "PT Solusi Teknologi Finansial",
+  "kata_kunci": "Solusi Teknologi Finansial",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "MODAL NASIONAL",
+    "domain": "modalnasional.co.id",
+    "pse": "SOLUSI TEKNOLOGI FINANSIAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "14 Apr 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "MODAL NASIONAL",
+    "domain": "modalnasional.co.id",
+    "pse": "SOLUSI TEKNOLOGI FINANSIAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "14 Apr 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S065_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Solusi Teknologi Finansial)"
+ },
+ "S066": {
+  "ok": true,
+  "nama_pt": "PT Dana Kini Indonesia",
+  "kata_kunci": "Dana Kini Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "BantuFazz",
+    "domain": "bantufazz.id",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Feb 2026"
+   },
+   {
+    "sistem_elektronik": "DANAKINI",
+    "domain": "danakini.co.id",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "26 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "DASHBOARD LENDER",
+    "domain": "danaku.danakini.co.id",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "18 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "MANAGEMENT INFORMATION SYSTEM DANAKINI",
+    "domain": "mis.danakini.co.id",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "18 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "MERCHANT DASHBOARD",
+    "domain": "merchant.danakini.co.id",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "18 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "PLATFORM MOBILE APPS IOS P2P LENDING DANAKINI",
+    "domain": "",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "26 Sep 2023"
+   },
+   {
+    "sistem_elektronik": "PLATFORM MOBILE APPS ISO P2P LENDING DANAKINI",
+    "domain": "",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "07 Dec 2021"
+   },
+   {
+    "sistem_elektronik": "PLATFORM MOBILLEAPPS ANDROID P2P LENDING DANAKINI",
+    "domain": "",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "07 Dec 2021"
+   },
+   {
+    "sistem_elektronik": "WEBSITE ADMINISTRASI / BACKEND PLATFORM P2P LENDING DANAKINI",
+    "domain": "ops.danakini.co.id",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "07 Dec 2021"
+   },
+   {
+    "sistem_elektronik": "WEBSITE PLATFORM P2P LENDING DANAKINI - P2P.DANAKINI.CO.ID",
+    "domain": "p2p.danakini.co.id",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "02 Dec 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "BantuFazz",
+    "domain": "bantufazz.id",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Feb 2026"
+   },
+   {
+    "sistem_elektronik": "DANAKINI",
+    "domain": "danakini.co.id",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "26 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "DASHBOARD LENDER",
+    "domain": "danaku.danakini.co.id",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "18 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "MANAGEMENT INFORMATION SYSTEM DANAKINI",
+    "domain": "mis.danakini.co.id",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "18 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "MERCHANT DASHBOARD",
+    "domain": "merchant.danakini.co.id",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "18 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "PLATFORM MOBILE APPS IOS P2P LENDING DANAKINI",
+    "domain": "",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "26 Sep 2023"
+   },
+   {
+    "sistem_elektronik": "PLATFORM MOBILE APPS ISO P2P LENDING DANAKINI",
+    "domain": "",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "07 Dec 2021"
+   },
+   {
+    "sistem_elektronik": "PLATFORM MOBILLEAPPS ANDROID P2P LENDING DANAKINI",
+    "domain": "",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "07 Dec 2021"
+   },
+   {
+    "sistem_elektronik": "WEBSITE ADMINISTRASI / BACKEND PLATFORM P2P LENDING DANAKINI",
+    "domain": "ops.danakini.co.id",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "07 Dec 2021"
+   },
+   {
+    "sistem_elektronik": "WEBSITE PLATFORM P2P LENDING DANAKINI - P2P.DANAKINI.CO.ID",
+    "domain": "p2p.danakini.co.id",
+    "pse": "DANA KINI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "02 Dec 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S066_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dana Kini Indonesia)"
+ },
+ "S067": {
+  "ok": true,
+  "nama_pt": "PT IKI Karunia Indonesia",
+  "kata_kunci": "IKI Karunia Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "PIJAR",
+    "domain": "pijar.com",
+    "pse": "IKI KARUNIA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "13 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "PIJAR",
+    "domain": "pijar.com",
+    "pse": "IKI KARUNIA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "13 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S067_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: IKI Karunia Indonesia)"
+ },
+ "S068": {
+  "ok": true,
+  "nama_pt": "PT Fidac Inovasi Teknologi",
+  "kata_kunci": "Fidac Inovasi Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DUMI",
+    "domain": "-",
+    "pse": "FIDAC INOVASI TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "05 Aug 2022"
+   },
+   {
+    "sistem_elektronik": "WEBSITE DUMI",
+    "domain": "dumi.id",
+    "pse": "FIDAC INOVASI TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "30 Apr 2025"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DUMI",
+    "domain": "-",
+    "pse": "FIDAC INOVASI TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "05 Aug 2022"
+   },
+   {
+    "sistem_elektronik": "WEBSITE DUMI",
+    "domain": "dumi.id",
+    "pse": "FIDAC INOVASI TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "30 Apr 2025"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S068_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Fidac Inovasi Teknologi)"
+ },
+ "S069": {
+  "ok": true,
+  "nama_pt": "PT Mekar InvestamaTeknologi",
+  "kata_kunci": "Mekar InvestamaTeknologi",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/S069_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mekar InvestamaTeknologi)"
+ },
+ "S070": {
+  "ok": true,
+  "nama_pt": "PT Kreditku Teknologi Indonesia",
+  "kata_kunci": "Kreditku Teknologi Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "KREDINESIA",
+    "domain": "kredinesia.id",
+    "pse": "KREDITKU TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "17 Feb 2021"
+   },
+   {
+    "sistem_elektronik": "KREDINESIA",
+    "domain": "kredinesia.id",
+    "pse": "KREDITKU TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "05 Mar 2021"
+   },
+   {
+    "sistem_elektronik": "KREDINESIA",
+    "domain": "kredinesia.id",
+    "pse": "KREDITKU TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "05 Mar 2021"
+   },
+   {
+    "sistem_elektronik": "KREDINESIA - PINJAMAN ONLINE",
+    "domain": "kredinesia.id",
+    "pse": "KREDITKU TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "04 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "KREDINESIA",
+    "domain": "kredinesia.id",
+    "pse": "KREDITKU TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "17 Feb 2021"
+   },
+   {
+    "sistem_elektronik": "KREDINESIA",
+    "domain": "kredinesia.id",
+    "pse": "KREDITKU TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "05 Mar 2021"
+   },
+   {
+    "sistem_elektronik": "KREDINESIA",
+    "domain": "kredinesia.id",
+    "pse": "KREDITKU TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "05 Mar 2021"
+   },
+   {
+    "sistem_elektronik": "KREDINESIA - PINJAMAN ONLINE",
+    "domain": "kredinesia.id",
+    "pse": "KREDITKU TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "04 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S070_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kreditku Teknologi Indonesia)"
+ },
+ "S071": {
+  "ok": true,
+  "nama_pt": "PT Oriente Mas Sejahtera",
+  "kata_kunci": "Oriente Mas Sejahtera",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "FINMAS",
+    "domain": "finmas.co.id",
+    "pse": "ORIENTE MAS SEJAHTERA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "FINMAS",
+    "domain": "finmas.co.id",
+    "pse": "ORIENTE MAS SEJAHTERA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S071_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Oriente Mas Sejahtera)"
+ },
+ "S072": {
+  "ok": true,
+  "nama_pt": "PT Pintar Inovasi Digital",
+  "kata_kunci": "Pintar Inovasi Digital",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "ASETKU",
+    "domain": "asetku.co.id",
+    "pse": "PINTAR INOVASI DIGITAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "ASETKU",
+    "domain": "asetku.co.id",
+    "pse": "PINTAR INOVASI DIGITAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S072_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pintar Inovasi Digital)"
+ },
+ "S073": {
+  "ok": true,
+  "nama_pt": "PT Dana Pinjaman Inklusif",
+  "kata_kunci": "Dana Pinjaman Inklusif",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "PINJAMANGO",
+    "domain": "pinjamango.co.id",
+    "pse": "DANA PINJAMAN INKLUSIF",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "PINJAMANGO",
+    "domain": "pinjamango.co.id",
+    "pse": "DANA PINJAMAN INKLUSIF",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S073_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dana Pinjaman Inklusif)"
+ },
+ "S074": {
+  "ok": true,
+  "nama_pt": "PT Lumbung Dana Indonesia",
+  "kata_kunci": "Lumbung Dana Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "LUMBUNG DANA",
+    "domain": "lumbungdana.co.id",
+    "pse": "LUMBUNG DANA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "18 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "Lumbung Dana",
+    "domain": "lumbungdana.co.id",
+    "pse": "LUMBUNG DANA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Jul 2025"
+   },
+   {
+    "sistem_elektronik": "RpDana",
+    "domain": "rpdana.co.id",
+    "pse": "LUMBUNG DANA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Sep 2026"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "LUMBUNG DANA",
+    "domain": "lumbungdana.co.id",
+    "pse": "LUMBUNG DANA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dicabut Mandiri",
+    "tanggal_terdaftar": "18 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "Lumbung Dana",
+    "domain": "lumbungdana.co.id",
+    "pse": "LUMBUNG DANA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Jul 2025"
+   },
+   {
+    "sistem_elektronik": "RpDana",
+    "domain": "rpdana.co.id",
+    "pse": "LUMBUNG DANA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Sep 2026"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S074_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Lumbung Dana Indonesia)"
+ },
+ "S075": {
+  "ok": true,
+  "nama_pt": "PT Kredit Pintar Indonesia",
+  "kata_kunci": "Kredit Pintar Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "KREDIT PINTAR",
+    "domain": "kreditpintar.com",
+    "pse": "KREDIT PINTAR INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "06 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "PT KREDIT PINTAR INDONESIA",
+    "domain": "kreditpintar.com",
+    "pse": "KREDIT PINTAR INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "05 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "KREDIT PINTAR",
+    "domain": "kreditpintar.com",
+    "pse": "KREDIT PINTAR INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "06 Jul 2022"
+   },
+   {
+    "sistem_elektronik": "PT KREDIT PINTAR INDONESIA",
+    "domain": "kreditpintar.com",
+    "pse": "KREDIT PINTAR INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "05 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S075_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kredit Pintar Indonesia)"
+ },
+ "S076": {
+  "ok": true,
+  "nama_pt": "PT Aktivaku Investama Teknologi",
+  "kata_kunci": "Aktivaku Investama Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "AKTIVAKU",
+    "domain": "aktivaku.id",
+    "pse": "AKTIVAKU INVESTAMA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Feb 2021"
+   },
+   {
+    "sistem_elektronik": "AKTIVAKU",
+    "domain": "aktivaku.com",
+    "pse": "AKTIVAKU INVESTAMA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Feb 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "AKTIVAKU",
+    "domain": "aktivaku.id",
+    "pse": "AKTIVAKU INVESTAMA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Feb 2021"
+   },
+   {
+    "sistem_elektronik": "AKTIVAKU",
+    "domain": "aktivaku.com",
+    "pse": "AKTIVAKU INVESTAMA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Feb 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S076_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Aktivaku Investama Teknologi)"
+ },
+ "S077": {
+  "ok": true,
+  "nama_pt": "PT Idana Solusi Sejahtera",
+  "kata_kunci": "Idana Solusi Sejahtera",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "CAIRIN",
+    "domain": "cairin.id",
+    "pse": "IDANA SOLUSI SEJAHTERA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "23 Feb 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "CAIRIN",
+    "domain": "cairin.id",
+    "pse": "IDANA SOLUSI SEJAHTERA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "23 Feb 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S077_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Idana Solusi Sejahtera)"
+ },
+ "S078": {
+  "ok": true,
+  "nama_pt": "PT Indo Fin Tek",
+  "kata_kunci": "Indo Fin Tek",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DOMPET KILAT",
+    "domain": "dompetkilat.co.id",
+    "pse": "INDO FIN TEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DOMPET KILAT",
+    "domain": "dompetkilat.co.id",
+    "pse": "INDO FIN TEK",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S078_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Indo Fin Tek)"
+ },
+ "S079": {
+  "ok": true,
+  "nama_pt": "PT Finansial Integrasi Teknologi",
+  "kata_kunci": "Finansial Integrasi Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "PINJAM MODAL",
+    "domain": "pinjammodal.id",
+    "pse": "FINANSIAL INTEGRASI TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "PINJAM MODAL",
+    "domain": "pinjammodal.id",
+    "pse": "FINANSIAL INTEGRASI TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S079_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Finansial Integrasi Teknologi)"
+ },
+ "S080": {
+  "ok": true,
+  "nama_pt": "PT Berdayakan Usaha Indonesia",
+  "kata_kunci": "Berdayakan Usaha Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "BATUMBU",
+    "domain": "batumbu.id",
+    "pse": "BERDAYAKAN USAHA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "16 Jan 2025"
+   },
+   {
+    "sistem_elektronik": "BATUMBU PLATFORM",
+    "domain": "platform.batumbu.id",
+    "pse": "BERDAYAKAN USAHA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "28 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "BATUMBU",
+    "domain": "batumbu.id",
+    "pse": "BERDAYAKAN USAHA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "16 Jan 2025"
+   },
+   {
+    "sistem_elektronik": "BATUMBU PLATFORM",
+    "domain": "platform.batumbu.id",
+    "pse": "BERDAYAKAN USAHA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "28 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S080_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Berdayakan Usaha Indonesia)"
+ },
+ "S081": {
+  "ok": true,
+  "nama_pt": "PT Stanford Teknologi Indonesia",
+  "kata_kunci": "Stanford Teknologi Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "PINJAMDUIT",
+    "domain": "pinjamduit.co.id",
+    "pse": "STANFORD TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "PINJAMDUIT",
+    "domain": "pinjamduit.co.id",
+    "pse": "STANFORD TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S081_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Stanford Teknologi Indonesia)"
+ },
+ "S082": {
+  "ok": true,
+  "nama_pt": "PT Kuaikuai Tech Indonesia",
+  "kata_kunci": "Kuaikuai Tech Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "PINJAM YUK",
+    "domain": "pinjamyuk.co.id",
+    "pse": "KUAIKUAI TECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "PINJAMYUK",
+    "domain": "pinjamyuk.co.id",
+    "pse": "KUAIKUAI TECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "PINJAM YUK",
+    "domain": "pinjamyuk.co.id",
+    "pse": "KUAIKUAI TECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "PINJAMYUK",
+    "domain": "pinjamyuk.co.id",
+    "pse": "KUAIKUAI TECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S082_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kuaikuai Tech Indonesia)"
+ },
+ "S083": {
+  "ok": true,
+  "nama_pt": "PT Doeku Peduli Indonesia",
+  "kata_kunci": "Doeku Peduli Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DOEKU",
+    "domain": "doeku.id",
+    "pse": "DOEKU PEDULI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 May 2021"
+   },
+   {
+    "sistem_elektronik": "KreditOK",
+    "domain": "kreditok.id",
+    "pse": "DOEKU PEDULI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DOEKU",
+    "domain": "doeku.id",
+    "pse": "DOEKU PEDULI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 May 2021"
+   },
+   {
+    "sistem_elektronik": "KreditOK",
+    "domain": "kreditok.id",
+    "pse": "DOEKU PEDULI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "15 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S083_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Doeku Peduli Indonesia)"
+ },
+ "S084": {
+  "ok": true,
+  "nama_pt": "PT Kawan Cicil Teknologi Utama",
+  "kata_kunci": "Kawan Cicil Teknologi Utama",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "KAWANCICIL",
+    "domain": "kawancicil.co.id",
+    "pse": "PT KAWAN CICIL TEKNOLOGI UTAMA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "08 Nov 2021"
+   }
+  ],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/S084_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kawan Cicil Teknologi Utama)"
+ },
+ "S085": {
+  "ok": true,
+  "nama_pt": "PT Intekno Raya",
+  "kata_kunci": "Intekno Raya",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "ALADINKU",
+    "domain": "aladinku.co.id",
+    "pse": "INTEKNO RAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Mar 2022"
+   },
+   {
+    "sistem_elektronik": "BOOSTER",
+    "domain": "boosterku.co.id",
+    "pse": "INTEKNO RAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "19 Jan 2022"
+   },
+   {
+    "sistem_elektronik": "DANAMERDEKA",
+    "domain": "danamerdeka.co.id",
+    "pse": "INTEKNO RAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Oct 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "ALADINKU",
+    "domain": "aladinku.co.id",
+    "pse": "INTEKNO RAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Mar 2022"
+   },
+   {
+    "sistem_elektronik": "BOOSTER",
+    "domain": "boosterku.co.id",
+    "pse": "INTEKNO RAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "19 Jan 2022"
+   },
+   {
+    "sistem_elektronik": "DANAMERDEKA",
+    "domain": "danamerdeka.co.id",
+    "pse": "INTEKNO RAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Oct 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S085_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Intekno Raya)"
+ },
+ "S086": {
+  "ok": true,
+  "nama_pt": "PT Dana Bagus Indonesia",
+  "kata_kunci": "Dana Bagus Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DANABAGUS",
+    "domain": "danabagus.id",
+    "pse": "DANA BAGUS INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Aug 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DANABAGUS",
+    "domain": "danabagus.id",
+    "pse": "DANA BAGUS INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Aug 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S086_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dana Bagus Indonesia)"
+ },
+ "S087": {
+  "ok": true,
+  "nama_pt": "PT Digital Micro Indonesia",
+  "kata_kunci": "Digital Micro Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DANABIJAK",
+    "domain": "danabijak.com",
+    "pse": "DIGITAL MICRO INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DANABIJAK",
+    "domain": "danabijak.com",
+    "pse": "DIGITAL MICRO INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S087_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Digital Micro Indonesia)"
+ },
+ "S088": {
+  "ok": true,
+  "nama_pt": "PT Komunal Finansial Indonesia",
+  "kata_kunci": "Komunal Finansial Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "KOMUNAL CORE SYSTEM",
+    "domain": "komunal.co.id",
+    "pse": "KOMUNAL FINANSIAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 May 2022"
+   },
+   {
+    "sistem_elektronik": "KOMUNAL P2P",
+    "domain": "-",
+    "pse": "KOMUNAL FINANSIAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "14 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "KOMUNAL CORE SYSTEM",
+    "domain": "komunal.co.id",
+    "pse": "KOMUNAL FINANSIAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "18 May 2022"
+   },
+   {
+    "sistem_elektronik": "KOMUNAL P2P",
+    "domain": "-",
+    "pse": "KOMUNAL FINANSIAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "14 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S088_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Komunal Finansial Indonesia)"
+ },
+ "S089": {
+  "ok": true,
+  "nama_pt": "PT Creative Mobile Adventure",
+  "kata_kunci": "Creative Mobile Adventure",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "ASPIRASI",
+    "domain": "aspirasi.co.id",
+    "pse": "CREATIVE MOBILE ADVENTURE",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "BOOST",
+    "domain": "myboost.co.id",
+    "pse": "CREATIVE MOBILE ADVENTURE",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "21 Dec 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "ASPIRASI",
+    "domain": "aspirasi.co.id",
+    "pse": "CREATIVE MOBILE ADVENTURE",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   },
+   {
+    "sistem_elektronik": "BOOST",
+    "domain": "myboost.co.id",
+    "pse": "CREATIVE MOBILE ADVENTURE",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "21 Dec 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S089_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Creative Mobile Adventure)"
+ },
+ "S090": {
+  "ok": true,
+  "nama_pt": "PT Smartec Teknologi Indonesia",
+  "kata_kunci": "Smartec Teknologi Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "BANTUSAKU",
+    "domain": "bantusaku.id",
+    "pse": "SMARTEC TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "13 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "BANTUSAKU",
+    "domain": "bantusaku.id",
+    "pse": "SMARTEC TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "13 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/S090_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Smartec Teknologi Indonesia)"
+ },
+ "G001": {
+  "ok": true,
+  "nama_pt": "PT Digital Alpha Indonesia",
+  "kata_kunci": "Digital Alpha Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "UANGTEMAN",
+    "domain": "uangteman.com",
+    "pse": "DIGITAL ALPHA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "UANGTEMAN",
+    "domain": "uangteman.com",
+    "pse": "DIGITAL ALPHA INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G001_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Digital Alpha Indonesia)"
+ },
+ "G002": {
+  "ok": true,
+  "nama_pt": "PT Danafix Online Indonesia",
+  "kata_kunci": "Danafix Online Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DANAFIX",
+    "domain": "danafix.id",
+    "pse": "DANAFIX ONLINE INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DANAFIX",
+    "domain": "danafix.id",
+    "pse": "DANAFIX ONLINE INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G002_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Danafix Online Indonesia)"
+ },
+ "G003": {
+  "ok": true,
+  "nama_pt": "PT Tani Fund Madani Indonesia",
+  "kata_kunci": "Tani Fund Madani Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "TANIFUND",
+    "domain": "tanifund.com atau tanifund.id",
+    "pse": "TANI FUND MADANI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "24 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "TANIFUND",
+    "domain": "tanifund.com atau tanifund.id",
+    "pse": "TANI FUND MADANI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "24 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G003_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Tani Fund Madani Indonesia)"
+ },
+ "G004": {
+  "ok": true,
+  "nama_pt": "PT Akur Dana Abadi",
+  "kata_kunci": "Akur Dana Abadi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "PT AKUR DANA ABADI (JEMBATAN EMAS)",
+    "domain": "jembatanemas.id",
+    "pse": "AKUR DANA ABADI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Oct 2021"
+   },
+   {
+    "sistem_elektronik": "PT AKUR DANA ABADI (JEMBATAN EMAS)",
+    "domain": "jembatanemas.id",
+    "pse": "AKUR DANA ABADI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "PT AKUR DANA ABADI (JEMBATAN EMAS)",
+    "domain": "jembatanemas.id",
+    "pse": "AKUR DANA ABADI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Oct 2021"
+   },
+   {
+    "sistem_elektronik": "PT AKUR DANA ABADI (JEMBATAN EMAS)",
+    "domain": "jembatanemas.id",
+    "pse": "AKUR DANA ABADI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G004_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Akur Dana Abadi)"
+ },
+ "G005": {
+  "ok": true,
+  "nama_pt": "PT Investree Radhika Jaya",
+  "kata_kunci": "Investree Radhika Jaya",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "INVESTREE",
+    "domain": "investree.id",
+    "pse": "INVESTREE RADHIKA JAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 Mar 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "INVESTREE",
+    "domain": "investree.id",
+    "pse": "INVESTREE RADHIKA JAYA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 Mar 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G005_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Investree Radhika Jaya)"
+ },
+ "G006": {
+  "ok": true,
+  "nama_pt": "PT Crowde Membangun Bangsa",
+  "kata_kunci": "Crowde Membangun Bangsa",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "CROWDE.CO",
+    "domain": "crowde.co",
+    "pse": "CROWDE MEMBANGUN BANGSA",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "13 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "CROWDE.CO",
+    "domain": "crowde.co",
+    "pse": "CROWDE MEMBANGUN BANGSA",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "13 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G006_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Crowde Membangun Bangsa)"
+ },
+ "G007": {
+  "ok": true,
+  "nama_pt": "PT Ringan Teknologi Indonesia",
+  "kata_kunci": "Ringan Teknologi Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "RINGAN",
+    "domain": "ringan.co.id",
+    "pse": "RINGAN TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 Jun 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "RINGAN",
+    "domain": "ringan.co.id",
+    "pse": "RINGAN TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 Jun 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G007_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Ringan Teknologi Indonesia)"
+ },
+ "G008": {
+  "ok": true,
+  "nama_pt": "PT Astra Welab Digital Arta",
+  "kata_kunci": "Astra Welab Digital Arta",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "MAUCASH",
+    "domain": "maucash.id",
+    "pse": "ASTRA WELAB DIGITAL ARTA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "MAUCASH",
+    "domain": "maucash.id",
+    "pse": "ASTRA WELAB DIGITAL ARTA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G008_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Astra Welab Digital Arta)"
+ },
+ "G009": {
+  "ok": true,
+  "nama_pt": "PT Berkah Finteck Syariah",
+  "kata_kunci": "Berkah Finteck Syariah",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "BERKAH FINTEK SYARIAH",
+    "domain": "finteksyariah.co.id",
+    "pse": "BERKAH FINTECK SYARIAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "03 Aug 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "BERKAH FINTEK SYARIAH",
+    "domain": "finteksyariah.co.id",
+    "pse": "BERKAH FINTECK SYARIAH",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "03 Aug 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G009_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Berkah Finteck Syariah)"
+ },
+ "G010": {
+  "ok": true,
+  "nama_pt": "PT Dana Aguna Nusantara",
+  "kata_kunci": "Dana Aguna Nusantara",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DANAMART",
+    "domain": "danamart.id",
+    "pse": "DANA AGUNA NUSANTARA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DANAMART",
+    "domain": "danamart.id",
+    "pse": "DANA AGUNA NUSANTARA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G010_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dana Aguna Nusantara)"
+ },
+ "G011": {
+  "ok": true,
+  "nama_pt": "PT BBX Digital Teknologi",
+  "kata_kunci": "BBX Digital Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "BBXFINTECH.CO.ID",
+    "domain": "bbxfintech.co.id",
+    "pse": "BBX DIGITAL TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Feb 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "BBXFINTECH.CO.ID",
+    "domain": "bbxfintech.co.id",
+    "pse": "BBX DIGITAL TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Feb 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G011_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: BBX Digital Teknologi)"
+ },
+ "G012": {
+  "ok": true,
+  "nama_pt": "PT Anantara Digital Indonesia",
+  "kata_kunci": "Anantara Digital Indonesia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/G012_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Anantara Digital Indonesia)"
+ },
+ "G013": {
+  "ok": true,
+  "nama_pt": "PT Perlu Fintech Indonesia",
+  "kata_kunci": "Perlu Fintech Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "ITERNAK",
+    "domain": "iternak.id",
+    "pse": "PERLU FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "ITERNAK",
+    "domain": "iternak.id",
+    "pse": "PERLU FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G013_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Perlu Fintech Indonesia)"
+ },
+ "G014": {
+  "ok": true,
+  "nama_pt": "PT Satrio Jaya Persada",
+  "kata_kunci": "Satrio Jaya Persada",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "TREE+",
+    "domain": "treeplus.co.id",
+    "pse": "SATRIO JAYA PERSADA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "TREE+",
+    "domain": "treeplus.co.id",
+    "pse": "SATRIO JAYA PERSADA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G014_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Satrio Jaya Persada)"
+ },
+ "G015": {
+  "ok": true,
+  "nama_pt": "PT PAM Finansial Teknologi",
+  "kata_kunci": "PAM Finansial Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "KONTANKU",
+    "domain": "kontanku.id",
+    "pse": "PAM FINANSIAL TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "09 Dec 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "KONTANKU",
+    "domain": "kontanku.id",
+    "pse": "PAM FINANSIAL TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "09 Dec 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G015_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: PAM Finansial Teknologi)"
+ },
+ "G016": {
+  "ok": true,
+  "nama_pt": "PT Newline Fintech Indonesia",
+  "kata_kunci": "Newline Fintech Indonesia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/G016_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Newline Fintech Indonesia)"
+ },
+ "G017": {
+  "ok": true,
+  "nama_pt": "PT Gerakan Digital Akselerasi Indonesia",
+  "kata_kunci": "Gerakan Digital Akselerasi Indonesia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/G017_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Gerakan Digital Akselerasi Indonesia)"
+ },
+ "G018": {
+  "ok": true,
+  "nama_pt": "PT Semesta Gerakan Persada",
+  "kata_kunci": "Semesta Gerakan Persada",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/G018_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Semesta Gerakan Persada)"
+ },
+ "G019": {
+  "ok": true,
+  "nama_pt": "PT Maslahat Indonesia Mandiri",
+  "kata_kunci": "Maslahat Indonesia Mandiri",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/G019_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Maslahat Indonesia Mandiri)"
+ },
+ "G020": {
+  "ok": true,
+  "nama_pt": "PT Digital Tunai Kita",
+  "kata_kunci": "Digital Tunai Kita",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/G020_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Digital Tunai Kita)"
+ },
+ "G021": {
+  "ok": true,
+  "nama_pt": "PT Dynamic Credit Asia",
+  "kata_kunci": "Dynamic Credit Asia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/G021_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dynamic Credit Asia)"
+ },
+ "G022": {
+  "ok": true,
+  "nama_pt": "PT Finlink Technology Indonesia",
+  "kata_kunci": "Finlink Technology Indonesia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/G022_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Finlink Technology Indonesia)"
+ },
+ "G023": {
+  "ok": true,
+  "nama_pt": "PT Digital Yinshan Technology",
+  "kata_kunci": "Digital Yinshan Technology",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/G023_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Digital Yinshan Technology)"
+ },
+ "G024": {
+  "ok": true,
+  "nama_pt": "PT Teknologi Finansial Asia",
+  "kata_kunci": "Teknologi Finansial Asia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/G024_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Teknologi Finansial Asia)"
+ },
+ "G025": {
+  "ok": true,
+  "nama_pt": "PT Jayindo Fintek Pratama",
+  "kata_kunci": "Jayindo Fintek Pratama",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "SOLUSIKITA",
+    "domain": "jayindo.id",
+    "pse": "JAYINDO FINTEK PRATAMA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "SOLUSIKITA",
+    "domain": "jayindo.id",
+    "pse": "JAYINDO FINTEK PRATAMA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G025_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Jayindo Fintek Pratama)"
+ },
+ "G026": {
+  "ok": true,
+  "nama_pt": "PT Serba Digital Teknologi",
+  "kata_kunci": "Serba Digital Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "PINJAMINDO",
+    "domain": "pinjamindo.co.id",
+    "pse": "SERBA DIGITAL TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "14 Apr 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "PINJAMINDO",
+    "domain": "pinjamindo.co.id",
+    "pse": "SERBA DIGITAL TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "14 Apr 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G026_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Serba Digital Teknologi)"
+ },
+ "G027": {
+  "ok": true,
+  "nama_pt": "PT Amanah Karyananta Nusantara",
+  "kata_kunci": "Amanah Karyananta Nusantara",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/G027_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Amanah Karyananta Nusantara)"
+ },
+ "G028": {
+  "ok": true,
+  "nama_pt": "PT Karapoto Teknologi Finansial",
+  "kata_kunci": "Karapoto Teknologi Finansial",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/G028_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Karapoto Teknologi Finansial)"
+ },
+ "G029": {
+  "ok": true,
+  "nama_pt": "PT Investdana Fintek Nusantara",
+  "kata_kunci": "Investdana Fintek Nusantara",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "IKREDO",
+    "domain": "ikredo.id",
+    "pse": "INVESTDANA FINTEK NUSANTARA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "IKREDO",
+    "domain": "ikredo.id",
+    "pse": "INVESTDANA FINTEK NUSANTARA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "11 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/G029_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Investdana Fintek Nusantara)"
+ },
+ "G030": {
+  "ok": true,
+  "nama_pt": "PT Pendanaan Gotong Royong",
+  "kata_kunci": "Pendanaan Gotong Royong",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/G030_pse.png",
+  "diakses": "2026-12-19",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pendanaan Gotong Royong)"
+ },
+ "A001": {
+  "ok": true,
+  "nama_pt": "PT Lunaria Annua Teknologi",
+  "kata_kunci": "Lunaria Annua Teknologi",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "KOINP2P",
+    "domain": "koinp2p.com",
+    "pse": "LUNARIA ANNUA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "17 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "KOINP2P",
+    "domain": "koinp2p.com",
+    "pse": "LUNARIA ANNUA TEKNOLOGI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "17 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/A001_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Lunaria Annua Teknologi)"
+ },
+ "A002": {
+  "ok": true,
+  "nama_pt": "PT Pendanaan Teknologi Nusa",
+  "kata_kunci": "Pendanaan Teknologi Nusa",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "KTA KILAT",
+    "domain": "pendanaan.com",
+    "pse": "PENDANAAN TEKNOLOGI NUSA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Jun 2022"
+   },
+   {
+    "sistem_elektronik": "KTA KILAT BACKEND",
+    "domain": "ptnadmin.com",
+    "pse": "PENDANAAN TEKNOLOGI NUSA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "27 Oct 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "KTA KILAT",
+    "domain": "pendanaan.com",
+    "pse": "PENDANAAN TEKNOLOGI NUSA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "24 Jun 2022"
+   },
+   {
+    "sistem_elektronik": "KTA KILAT BACKEND",
+    "domain": "ptnadmin.com",
+    "pse": "PENDANAAN TEKNOLOGI NUSA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "27 Oct 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/A002_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pendanaan Teknologi Nusa)"
+ },
+ "A003": {
+  "ok": true,
+  "nama_pt": "PT Pinduit Teknologi Indonesia",
+  "kata_kunci": "Pinduit Teknologi Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "PINTEK.ID",
+    "domain": "pintek.id",
+    "pse": "PINDUIT TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "14 Apr 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "PINTEK.ID",
+    "domain": "pintek.id",
+    "pse": "PINDUIT TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "14 Apr 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/A003_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pinduit Teknologi Indonesia)"
+ },
+ "A004": {
+  "ok": true,
+  "nama_pt": "PT Simplefi Teknologi Indonesia",
+  "kata_kunci": "Simplefi Teknologi Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "AWANTUNAI",
+    "domain": "awantunai.co.id",
+    "pse": "SIMPLEFI TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Feb 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "AWANTUNAI",
+    "domain": "awantunai.co.id",
+    "pse": "SIMPLEFI TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Feb 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/A004_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Simplefi Teknologi Indonesia)"
+ },
+ "X001": {
+  "ok": true,
+  "nama_pt": "PT Alfa Fintech Indonesia",
+  "kata_kunci": "Alfa Fintech Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "IT PLATFORM KREDITCEPAT",
+    "domain": "kreditcepat.co.id",
+    "pse": "ALFA FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "IT PLATFORM KREDITCEPAT",
+    "domain": "kreditcepat.co.id",
+    "pse": "ALFA FINTECH INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/X001_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Alfa Fintech Indonesia)"
+ },
+ "X002": {
+  "ok": true,
+  "nama_pt": "PT Arga Berkah Sejahtera",
+  "kata_kunci": "Arga Berkah Sejahtera",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X002_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Arga Berkah Sejahtera)"
+ },
+ "X003": {
+  "ok": true,
+  "nama_pt": "PT Artha Simo Indonesia",
+  "kata_kunci": "Artha Simo Indonesia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X003_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Artha Simo Indonesia)"
+ },
+ "X004": {
+  "ok": true,
+  "nama_pt": "PT Arthatech Internasional Manajemen",
+  "kata_kunci": "Arthatech Internasional Manajemen",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X004_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Arthatech Internasional Manajemen)"
+ },
+ "X005": {
+  "ok": true,
+  "nama_pt": "PT Asia Ocean Fintek",
+  "kata_kunci": "Asia Ocean Fintek",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X005_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Asia Ocean Fintek)"
+ },
+ "X006": {
+  "ok": true,
+  "nama_pt": "PT Assetku Mitra Bangsa",
+  "kata_kunci": "Assetku Mitra Bangsa",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X006_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Assetku Mitra Bangsa)"
+ },
+ "X007": {
+  "ok": true,
+  "nama_pt": "PT Berkah Kelola Dana",
+  "kata_kunci": "Berkah Kelola Dana",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X007_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Berkah Kelola Dana)"
+ },
+ "X008": {
+  "ok": true,
+  "nama_pt": "PT Bole Cicil Indonesia",
+  "kata_kunci": "Bole Cicil Indonesia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X008_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Bole Cicil Indonesia)"
+ },
+ "X009": {
+  "ok": true,
+  "nama_pt": "PT Coco Digital Technology",
+  "kata_kunci": "Coco Digital Technology",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "KOTAK KOIN",
+    "domain": "kotakkoin.id",
+    "pse": "COCO DIGITAL TECHNOLOGY",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "KOTAK KOIN",
+    "domain": "kotakkoin.id",
+    "pse": "COCO DIGITAL TECHNOLOGY",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/X009_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Coco Digital Technology)"
+ },
+ "X010": {
+  "ok": true,
+  "nama_pt": "PT Danakita Data Prima",
+  "kata_kunci": "Danakita Data Prima",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X010_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Danakita Data Prima)"
+ },
+ "X011": {
+  "ok": true,
+  "nama_pt": "PT Danakoo Mitra Artha",
+  "kata_kunci": "Danakoo Mitra Artha",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X011_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Danakoo Mitra Artha)"
+ },
+ "X012": {
+  "ok": true,
+  "nama_pt": "PT Danon Digital Nusantara",
+  "kata_kunci": "Danon Digital Nusantara",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X012_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Danon Digital Nusantara)"
+ },
+ "X013": {
+  "ok": true,
+  "nama_pt": "PT Digilend Mobile Nusantara",
+  "kata_kunci": "Digilend Mobile Nusantara",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X013_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Digilend Mobile Nusantara)"
+ },
+ "X014": {
+  "ok": true,
+  "nama_pt": "PT Digital Bertahan Indonesia",
+  "kata_kunci": "Digital Bertahan Indonesia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X014_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Digital Bertahan Indonesia)"
+ },
+ "X015": {
+  "ok": true,
+  "nama_pt": "PT Digital Quantum Tek",
+  "kata_kunci": "Digital Quantum Tek",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X015_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Digital Quantum Tek)"
+ },
+ "X016": {
+  "ok": true,
+  "nama_pt": "PT Digital Synergy Technology",
+  "kata_kunci": "Digital Synergy Technology",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "PYXIS",
+    "domain": "pyxis.world",
+    "pse": "DIGITAL SYNERGY TECHNOLOGY",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "19 Jul 2022"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "PYXIS",
+    "domain": "pyxis.world",
+    "pse": "DIGITAL SYNERGY TECHNOLOGY",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "19 Jul 2022"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/X016_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Digital Synergy Technology)"
+ },
+ "X017": {
+  "ok": true,
+  "nama_pt": "PT Digitron Solusi Indonesia",
+  "kata_kunci": "Digitron Solusi Indonesia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X017_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Digitron Solusi Indonesia)"
+ },
+ "X018": {
+  "ok": true,
+  "nama_pt": "PT Empat Kali Indonesia",
+  "kata_kunci": "Empat Kali Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "EMPAT KALI INDONESIA",
+    "domain": "empatkali.co.id",
+    "pse": "EMPAT KALI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Feb 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "EMPAT KALI INDONESIA",
+    "domain": "empatkali.co.id",
+    "pse": "EMPAT KALI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Feb 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/X018_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Empat Kali Indonesia)"
+ },
+ "X019": {
+  "ok": true,
+  "nama_pt": "PT Evian Teknologi Indonesia",
+  "kata_kunci": "Evian Teknologi Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "OPTIMA",
+    "domain": "optimaapp.co.id",
+    "pse": "EVIAN TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "OPTIMA",
+    "domain": "optimaapp.co.id",
+    "pse": "EVIAN TEKNOLOGI INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/X019_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Evian Teknologi Indonesia)"
+ },
+ "X020": {
+  "ok": true,
+  "nama_pt": "PT Global Kapital Tech",
+  "kata_kunci": "Global Kapital Tech",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X020_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Global Kapital Tech)"
+ },
+ "X021": {
+  "ok": true,
+  "nama_pt": "PT Glotech Prima Vista",
+  "kata_kunci": "Glotech Prima Vista",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X021_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Glotech Prima Vista)"
+ },
+ "X022": {
+  "ok": true,
+  "nama_pt": "PT Indo Fintek Digital",
+  "kata_kunci": "Indo Fintek Digital",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "KOIN-MASTER",
+    "domain": "koin-master.id",
+    "pse": "INDO FINTEK DIGITAL",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "08 Jul 2021"
+   },
+   {
+    "sistem_elektronik": "MODAL USAHA",
+    "domain": "modalusaha.id",
+    "pse": "INDO FINTEK DIGITAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "KOIN-MASTER",
+    "domain": "koin-master.id",
+    "pse": "INDO FINTEK DIGITAL",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "08 Jul 2021"
+   },
+   {
+    "sistem_elektronik": "MODAL USAHA",
+    "domain": "modalusaha.id",
+    "pse": "INDO FINTEK DIGITAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "26 Apr 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/X022_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Indo Fintek Digital)"
+ },
+ "X023": {
+  "ok": true,
+  "nama_pt": "PT Kapital Boost Indonesia",
+  "kata_kunci": "Kapital Boost Indonesia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X023_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kapital Boost Indonesia)"
+ },
+ "X024": {
+  "ok": true,
+  "nama_pt": "PT Kas Wagon Indonesia",
+  "kata_kunci": "Kas Wagon Indonesia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X024_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kas Wagon Indonesia)"
+ },
+ "X025": {
+  "ok": true,
+  "nama_pt": "PT Kinerja Sukses Gemilang",
+  "kata_kunci": "Kinerja Sukses Gemilang",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X025_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kinerja Sukses Gemilang)"
+ },
+ "X026": {
+  "ok": true,
+  "nama_pt": "PT Mikro Kapital Indonesia",
+  "kata_kunci": "Mikro Kapital Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "BEESFUNDING",
+    "domain": "beesfunding.id",
+    "pse": "MIKRO KAPITAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "04 Mar 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "BEESFUNDING",
+    "domain": "beesfunding.id",
+    "pse": "MIKRO KAPITAL INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "04 Mar 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/X026_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mikro Kapital Indonesia)"
+ },
+ "X027": {
+  "ok": true,
+  "nama_pt": "PT Minitech Finance Indonesia",
+  "kata_kunci": "Minitech Finance Indonesia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X027_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Minitech Finance Indonesia)"
+ },
+ "X028": {
+  "ok": true,
+  "nama_pt": "PT Mitra Pendanaan Mandiri",
+  "kata_kunci": "Mitra Pendanaan Mandiri",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "MITRA P2P LENDING",
+    "domain": "mitrapendanaan.co.id",
+    "pse": "MITRA PENDANAAN MANDIRI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 May 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "MITRA P2P LENDING",
+    "domain": "mitrapendanaan.co.id",
+    "pse": "MITRA PENDANAAN MANDIRI",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "07 May 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/X028_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mitra Pendanaan Mandiri)"
+ },
+ "X029": {
+  "ok": true,
+  "nama_pt": "PT Nusantara Digital Techno",
+  "kata_kunci": "Nusantara Digital Techno",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X029_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Nusantara Digital Techno)"
+ },
+ "X030": {
+  "ok": true,
+  "nama_pt": "PT Oke Ptop Indonesia",
+  "kata_kunci": "Oke Ptop Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "OK!P2P",
+    "domain": "okp2p.co.id",
+    "pse": "OKE PTOP INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "OK!P2P",
+    "domain": "okp2p.co.id",
+    "pse": "OKE PTOP INDONESIA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/X030_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Oke Ptop Indonesia)"
+ },
+ "X031": {
+  "ok": true,
+  "nama_pt": "PT Pasar Dana Teknologi",
+  "kata_kunci": "Pasar Dana Teknologi",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X031_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pasar Dana Teknologi)"
+ },
+ "X032": {
+  "ok": true,
+  "nama_pt": "PT Pinjam Meminjam Global",
+  "kata_kunci": "Pinjam Meminjam Global",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X032_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pinjam Meminjam Global)"
+ },
+ "X033": {
+  "ok": true,
+  "nama_pt": "PT Prima Fintech Indonesia",
+  "kata_kunci": "Prima Fintech Indonesia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X033_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Prima Fintech Indonesia)"
+ },
+ "X034": {
+  "ok": true,
+  "nama_pt": "PT Pundiku Mitra Sejahtera",
+  "kata_kunci": "Pundiku Mitra Sejahtera",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X034_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pundiku Mitra Sejahtera)"
+ },
+ "X035": {
+  "ok": true,
+  "nama_pt": "PT Qreditt Indonesia Satu",
+  "kata_kunci": "Qreditt Indonesia Satu",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X035_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Qreditt Indonesia Satu)"
+ },
+ "X036": {
+  "ok": true,
+  "nama_pt": "PT Relasi Perdana Indonesia",
+  "kata_kunci": "Relasi Perdana Indonesia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X036_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Relasi Perdana Indonesia)"
+ },
+ "X037": {
+  "ok": true,
+  "nama_pt": "PT Semangat Gotong Royong",
+  "kata_kunci": "Semangat Gotong Royong",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "DHANAPALA",
+    "domain": "dhanapala.id",
+    "pse": "SEMANGAT GOTONG ROYONG",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "DHANAPALA",
+    "domain": "dhanapala.id",
+    "pse": "SEMANGAT GOTONG ROYONG",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/X037_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Semangat Gotong Royong)"
+ },
+ "X038": {
+  "ok": true,
+  "nama_pt": "PT Seva Kreasi Digital",
+  "kata_kunci": "Seva Kreasi Digital",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X038_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Seva Kreasi Digital)"
+ },
+ "X039": {
+  "ok": true,
+  "nama_pt": "PT Sinergi Mitra finansial",
+  "kata_kunci": "Sinergi Mitra finansial",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X039_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Sinergi Mitra finansial)"
+ },
+ "X040": {
+  "ok": true,
+  "nama_pt": "PT Smart Karya Digital",
+  "kata_kunci": "Smart Karya Digital",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "FINANKU",
+    "domain": "finanku.com",
+    "pse": "SMART KARYA DIGITAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "FINANKU",
+    "domain": "finanku.com",
+    "pse": "SMART KARYA DIGITAL",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "02 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/X040_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Smart Karya Digital)"
+ },
+ "X041": {
+  "ok": true,
+  "nama_pt": "PT Solusi Bijak Indonesia",
+  "kata_kunci": "Solusi Bijak Indonesia",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "SAKUCERIA",
+    "domain": "sakuceria.id",
+    "pse": "SOLUSI BIJAK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "01 Jul 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "SAKUCERIA",
+    "domain": "sakuceria.id",
+    "pse": "SOLUSI BIJAK INDONESIA",
+    "jenis": "Domestik",
+    "status": "Dihentikan Sementara",
+    "tanggal_terdaftar": "01 Jul 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/X041_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Solusi Bijak Indonesia)"
+ },
+ "X042": {
+  "ok": true,
+  "nama_pt": "PT Solusi Finansial Inklusif Indonesia",
+  "kata_kunci": "Solusi Finansial Inklusif Indonesia",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X042_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Solusi Finansial Inklusif Indonesia)"
+ },
+ "X043": {
+  "ok": true,
+  "nama_pt": "PT Syarfi Teknologi Finansial",
+  "kata_kunci": "Syarfi Teknologi Finansial",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X043_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Syarfi Teknologi Finansial)"
+ },
+ "X044": {
+  "ok": true,
+  "nama_pt": "PT Teknologi Indonesia Sentosa",
+  "kata_kunci": "Teknologi Indonesia Sentosa",
+  "semua_baris": [
+   {
+    "sistem_elektronik": "ONE HOPE",
+    "domain": "onehope.co.id",
+    "pse": "TEKNOLOGI INDONESIA SENTOSA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Jun 2021"
+   }
+  ],
+  "baris_cocok": [
+   {
+    "sistem_elektronik": "ONE HOPE",
+    "domain": "onehope.co.id",
+    "pse": "TEKNOLOGI INDONESIA SENTOSA",
+    "jenis": "Domestik",
+    "status": "Terdaftar",
+    "tanggal_terdaftar": "25 Jun 2021"
+   }
+  ],
+  "tangkapan": "pse_komdigi/tangkapan/X044_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Teknologi Indonesia Sentosa)"
+ },
+ "X045": {
+  "ok": true,
+  "nama_pt": "PT Tujuh Mandiri Sejahtera",
+  "kata_kunci": "Tujuh Mandiri Sejahtera",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X045_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Tujuh Mandiri Sejahtera)"
+ },
+ "X046": {
+  "ok": true,
+  "nama_pt": "PT Unikas Indonesia Pasifik",
+  "kata_kunci": "Unikas Indonesia Pasifik",
+  "semua_baris": [],
+  "baris_cocok": [],
+  "tangkapan": "pse_komdigi/tangkapan/X046_pse.png",
+  "diakses": "2026-12-22",
+  "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Unikas Indonesia Pasifik)"
+ }
+}

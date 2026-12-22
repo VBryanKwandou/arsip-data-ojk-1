@@ -1,0 +1,44 @@
+﻿17:16:58  mulai; repo C:\Users\arche\Documents\Referensi Usulan TA 2361021
+17:17:01  login GitHub: VBryanKwandou
+    ls-remote: error: missing config value GIT_CONFIG_VALUE_1
+    ls-remote: fatal: unable to parse command-line config
+17:17:03  BERHENTI: main di GitHub tidak terbaca
+17:17:47  mulai; repo C:\Users\arche\Documents\Referensi Usulan TA 2361021
+17:17:48  login GitHub: VBryanKwandou
+    ls-remote: 75cb350324315355491e9e8f0089ce65c0aae5e0	HEAD
+    ls-remote: 75cb350324315355491e9e8f0089ce65c0aae5e0	refs/heads/main
+17:17:51  main GitHub 75cb350324315355491e9e8f0089ce65c0aae5e0 ; main lokal 1cf04c397ec2ed7bf7785d3850cd1aa1f840636a
+17:17:51  BERHENTI: GitHub punya commit yang tidak ada di laptop; tidak ditimpa
+17:18:39  mulai; repo C:\Users\arche\Documents\Referensi Usulan TA 2361021
+17:18:40  login GitHub: VBryanKwandou
+    ls-remote: 75cb350324315355491e9e8f0089ce65c0aae5e0	HEAD
+    ls-remote: 75cb350324315355491e9e8f0089ce65c0aae5e0	refs/heads/main
+17:18:43  main GitHub 75cb350324315355491e9e8f0089ce65c0aae5e0 ; main lokal 1cf04c397ec2ed7bf7785d3850cd1aa1f840636a
+17:18:43  identitas di GitHub sebelum ditimpa (8 commit): V Bryan K <nayrbryanGaming02@gmail.com> | V Bryan K <nayrbryanGaming02@gmail.com> ;; Vincentius Bryan Kwandou <wall.breaker.king.commander@gmail.com> | Vincentius Bryan Kwandou <wall.breaker.king.commander@gmail.com>
+17:18:44  commit GitHub 75cb350324315355491e9e8f0089ce65c0aae5e0 pohon 9c30b2ec10a9ca07b7eeb29fc6ed667ada91d970 ; pohon main lokal 9c30b2ec10a9ca07b7eeb29fc6ed667ada91d970
+17:18:44  isi main GitHub identik byte demi byte dengan main lokal (hash pohon sama); yang berbeda hanya identitas commit
+    
+    Rewrite 7d791ed97fb26d4821395de4ff6a2faa68e6757e (1/8) (0 seconds passed, remaining 0 predicted)    
+    Rewrite 362ff40e12e791813e300ad62d5816b8fefa2b7c (2/8) (1 seconds passed, remaining 3 predicted)    
+    Rewrite d542e228b4d97ea73e0e7c0d3d44148f39cc1c6b (2/8) (1 seconds passed, remaining 3 predicted)    
+    Rewrite a30e8ce2aef4df71fb86e108007c86fef1fd3c03 (2/8) (1 seconds passed, remaining 3 predicted)    
+    Rewrite 2a014758bf50920773ffec4031b577a53c8a4b21 (5/8) (5 seconds passed, remaining 3 predicted)    
+    Rewrite 65c8ab7d2ad576a3f8d78753cea468437044ceb7 (5/8) (5 seconds passed, remaining 3 predicted)    
+    Rewrite ba2f160a12874149e9e5ed1b6435ea6d76fbc4f8 (7/8) (8 seconds passed, remaining 1 predicted)    
+    Rewrite 1cf04c397ec2ed7bf7785d3850cd1aa1f840636a (8/8) (10 seconds passed, remaining 0 predicted)    
+    Ref 'refs/heads/main' was rewritten
+    fatal: Unable to create 'C:/Users/arche/Documents/Referensi Usulan TA 2361021/.git/index.lock': File exists.
+    System.Management.Automation.RemoteException
+    Another git process seems to be running in this repository, or the lock file may be stale
+17:19:02  BERHENTI: filter-branch gagal (128)
+17:20:11  mulai; repo C:\Users\arche\Documents\Referensi Usulan TA 2361021
+17:20:12  login GitHub: VBryanKwandou
+    ls-remote: 75cb350324315355491e9e8f0089ce65c0aae5e0	HEAD
+    ls-remote: 75cb350324315355491e9e8f0089ce65c0aae5e0	refs/heads/main
+17:20:14  main GitHub 75cb350324315355491e9e8f0089ce65c0aae5e0 ; main lokal ad22128c21706e93bb81657aa24414fd8b349ae4
+17:20:15  identitas di GitHub sebelum ditimpa (8 commit): V Bryan K <nayrbryanGaming02@gmail.com> | V Bryan K <nayrbryanGaming02@gmail.com> ;; Vincentius Bryan Kwandou <wall.breaker.king.commander@gmail.com> | Vincentius Bryan Kwandou <wall.breaker.king.commander@gmail.com>
+17:20:16  commit GitHub 75cb350324315355491e9e8f0089ce65c0aae5e0 pohon 9c30b2ec10a9ca07b7eeb29fc6ed667ada91d970 ; pohon main lokal 9c30b2ec10a9ca07b7eeb29fc6ed667ada91d970
+17:20:16  isi main GitHub identik byte demi byte dengan main lokal (hash pohon sama); yang berbeda hanya identitas commit
+17:20:16  identitas semua commit lokal sudah satu; tulis ulang dilewati
+17:20:17  identitas setelah tulis ulang: V Bryan K <nayrbryangaming02@gmail.com> | V Bryan K <nayrbryangaming02@gmail.com>
+17:20:17  main lokal ad22128c21706e93bb81657aa24414fd8b349ae4 -> ad22128c21706e93bb81657aa24414fd8b349ae4 (pohon sama)

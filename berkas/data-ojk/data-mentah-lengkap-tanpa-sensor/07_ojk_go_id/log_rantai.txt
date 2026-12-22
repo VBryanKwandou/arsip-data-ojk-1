@@ -1,0 +1,30 @@
+== 1 arsip Wayback halaman OJK Sat Dec 19 01:43:54 MPST 2026
+85 11 elenggara-fintech-terdaftar-dan-berizin-di-ojk-per-5-agustus-2020.aspx
+SELESAI 86
+== 2 daftar URL tambahan dari CDX
+62 ojk_halaman/tambahan_url.txt
+== 3 rayap Direktori OJK langsung Sat Dec 19 02:15:58 MPST 2026
+77 0 Direktori Fintech (Peer To Peer Lending) per Juni 2018
+SELESAI 78
+== 4 halaman tambahan langsung Sat Dec 19 02:23:52 MPST 2026
+kosong https://www.ojk.go.id/id/kanal/iknb/financial-technology/pages/Penyelenggara-Fintech-Lending-Terdaftar-dan-Berizin-di-OJK-per-10-January-2021.aspx
+SELESAI 3
+== 5 PDF pengumuman OJK Sat Dec 19 02:26:38 MPST 2026
+ok ojk__PENG_OJK_Cabut_Izin_Usaha_Penyelenggara_Layanan_Pendanaan_Bersama_Berbasis_Teknologi_Informasi_PT_Tani_Fund_Madani_Indonesia.pdf 2 2451
+ok ojk__PENG-37_PENCABUTAN_IZIN_USAHA_PENYELENGGARA_LPBBTI_PT_INVESTREE_RADHIKA_JAYA.pdf 2 2614
+SELESAI 5
+== 6 pencarian OJK untuk entitas tanpa alasan Sat Dec 19 02:27:15 MPST 2026
+    Laporan Triwulan I-2016 | https://ojk.go.id/id/data-dan-statistik/laporan-triwulanan/Documents/Laporan%20Triwulan%20I-2016.pdf#search=Tolak%20Permohonan%20Izin%20Danakita
+    Laporan Triwulan II-2017 | https://ojk.go.id/id/data-dan-statistik/laporan-triwulanan/Documents/Laporan%20Triwulan%20II-2017.pdf#search=Tolak%20Permohonan%20Izin%20Danakita
+    Laporan Triwulan III OJK | https://ojk.go.id/id/data-dan-statistik/laporan-triwulanan/Documents/Laporan%20Triwulan%20III%20OJK.pdf#search=Tolak%20Permohonan%20Izin%20Danakita
+== 7 alasan keluar Sat Dec 19 02:28:19 MPST 2026
+76 keluar; 69 punya kalimat resmi OJK
+Counter({'tidak disebut di kalimat yang memuat nama': 27, 'tidak mampu meneruskan kegiatan operasional': 27, 'mengembalikan tanda terdaftar': 14, '(tidak ditemukan)': 7, 'belum memenuhi persyaratan perizinan': 1})
+  belum: PT Qreditt Indonesia Satu 2018-10-28 2018-12-09
+  belum: PT Digital Synergy Technology 2019-04-28 2019-05-28
+  belum: PT Semesta Gerakan Persada 2019-05-31 2019-08-07
+  belum: PT Danafix Online Indonesia 2023-08-21 2023-10-09
+  belum: PT Tani Fund Madani Indonesia 2023-10-09 2024-05-31
+  belum: PT Investree Radhika Jaya 2024-07-12 2024-10-21
+  belum: PT Ringan Teknologi Indonesia 2024-10-29 2025-12-31
+== SELESAI Sat Dec 19 02:28:51 MPST 2026

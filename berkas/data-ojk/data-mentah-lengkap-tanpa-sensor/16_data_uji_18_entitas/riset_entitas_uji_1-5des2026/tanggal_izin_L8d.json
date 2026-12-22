@@ -1,0 +1,276 @@
+{
+  "entitas": [
+    {
+      "merek": "OVO Finansial",
+      "perusahaan": "PT Indonusa Bara Sejahtera",
+      "terdaftar": {
+        "nomor": null,
+        "tanggal": null,
+        "berkas": null,
+        "halaman": null
+      },
+      "izin": {
+        "nomor": "KEP-19/D.05/2020",
+        "tanggal": "19 Mei 2020",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 1
+      },
+      "catatan": "Pada 2021-01 merek tertulis Taralite (taralite.com); berganti OVO Finansial sejak 2023-08. Glif \"�\" pada nomor KEP di 2021-01; nomor 19 dikonfirmasi 2024-10 dan 2025-12."
+    },
+    {
+      "merek": "Cashcepat",
+      "perusahaan": "PT Artha Permata Makmur",
+      "terdaftar": {
+        "nomor": "S-382/NB.213/2018",
+        "tanggal": "08 Juni 2018",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 2
+      },
+      "izin": {
+        "nomor": "KEP-12/D.05/2021",
+        "tanggal": "23 Februari 2021",
+        "berkas": "direktori_2021-04.pdf",
+        "halaman": 1
+      },
+      "catatan": "Teks mentah (.txt) 2021-01 salah baris (S-688 21 Sept 2018); hasil render PNG halaman 2 menunjukkan S-382 08 Juni 2018. Izin pertama tercatat 2021-04."
+    },
+    {
+      "merek": "cicil",
+      "perusahaan": "PT Cicil Solusi Mitra Teknologi",
+      "terdaftar": {
+        "nomor": "S-5101/NB.111/2017",
+        "tanggal": "18 Oktober 2017",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 1
+      },
+      "izin": {
+        "nomor": "KEP-20/D.05/2021",
+        "tanggal": "14 April 2021",
+        "berkas": "direktori_2021-04.pdf",
+        "halaman": 1
+      },
+      "catatan": "Teks mentah salah baris (S-5101 ditempel ke iGrow, S-3739 ke PinjamDuit/Invoila). Render PNG 2021-01 halaman 1 baris 45 (cicil) menunjukkan S-5101/NB.111/2017 18 Oktober 2017. Baris PinjamDuit (PT Stanford Teknologi Indonesia) bukan milik PT ini."
+    },
+    {
+      "merek": "JULO",
+      "perusahaan": "PT Julo Teknologi Finansial",
+      "terdaftar": {
+        "nomor": null,
+        "tanggal": null,
+        "berkas": null,
+        "halaman": null
+      },
+      "izin": {
+        "nomor": "KEP-16/D.05/2020",
+        "tanggal": "19 Mei 2020",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 1
+      },
+      "catatan": "Glif \"�\" pada nomor KEP di 2021-01; nomor 16 konsisten di edisi 2021-04 s.d. 2025-12. Tanggal 19 Mei 2020 sama dengan OVO (KEP-19), bukan hasil salin."
+    },
+    {
+      "merek": "Crowdo",
+      "perusahaan": "PT Mediator Komunitas Indonesia",
+      "terdaftar": {
+        "nomor": null,
+        "tanggal": null,
+        "berkas": null,
+        "halaman": null
+      },
+      "izin": {
+        "nomor": "KEP-133/D.05/2019",
+        "tanggal": "13 Desember 2019",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 1
+      },
+      "catatan": "Merek Crowdo (crowdo.co.id). Tidak ada S-/NB.111 untuk PT ini di direktori."
+    },
+    {
+      "merek": "Danamas",
+      "perusahaan": "PT Pasar Dana Pinjaman",
+      "terdaftar": {
+        "nomor": null,
+        "tanggal": null,
+        "berkas": null,
+        "halaman": null
+      },
+      "izin": {
+        "nomor": "KEP-49/D.05/2017",
+        "tanggal": "06 Juli 2017",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 1
+      },
+      "catatan": "Izin tertua di direktori; tidak ada surat Terdaftar (S-) untuk PT ini."
+    },
+    {
+      "merek": "Restock.ID",
+      "perusahaan": "PT Cerita Teknologi Indonesia",
+      "terdaftar": {
+        "nomor": "S-445/NB.213/2019",
+        "tanggal": "7 Agustus 2019",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 2
+      },
+      "izin": {
+        "nomor": "KEP-52/D.05/2021",
+        "tanggal": "2 Juni 2021",
+        "berkas": "direktori_2021-06.pdf",
+        "halaman": 2
+      },
+      "catatan": "Terdaftar 2021-01 s.d. 2021-04; izin pertama 2021-06 halaman 2; baris KEP-52 juga terlihat di render PNG 2021-08 halaman 2."
+    },
+    {
+      "merek": "KlikCair",
+      "perusahaan": "PT Klikcair Magga Jaya",
+      "terdaftar": {
+        "nomor": "S-607/NB.213/2019",
+        "tanggal": "30 Oktober 2019",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 2
+      },
+      "izin": {
+        "nomor": "KEP-103/D.05/2021",
+        "tanggal": "17 September 2021",
+        "berkas": "direktori_2021-10.pdf",
+        "halaman": 2
+      },
+      "catatan": "Terdaftar 2021-01 s.d. 2021-08; izin pertama 2021-10."
+    },
+    {
+      "merek": "TaniFund",
+      "perusahaan": "PT Tani Fund Madani Indonesia",
+      "terdaftar": {
+        "nomor": "S-278/NB.213/2018",
+        "tanggal": "20 April 2018",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 2
+      },
+      "izin": {
+        "nomor": "KEP-64/D.05/2021",
+        "tanggal": "2 Agustus 2021",
+        "berkas": "direktori_2021-08.pdf",
+        "halaman": 2
+      },
+      "catatan": "Baris KEP-64 dikonfirmasi render PNG (2021-08 halaman 2, baris 69), bukan baris UKU. Izin pertama 2021-08."
+    },
+    {
+      "merek": "Investree",
+      "perusahaan": "PT Investree Radhika Jaya",
+      "terdaftar": {
+        "nomor": null,
+        "tanggal": null,
+        "berkas": null,
+        "halaman": null
+      },
+      "izin": {
+        "nomor": "KEP-45/D.05/2019",
+        "tanggal": "13 Mei 2019",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 1
+      },
+      "catatan": "Izin tertua di direktori; tidak ada surat Terdaftar (S-) untuk PT ini."
+    },
+    {
+      "merek": "Jembatan Emas",
+      "perusahaan": "PT Akur Dana Abadi",
+      "terdaftar": {
+        "nomor": "S-219/NB.213/2019",
+        "tanggal": "8 April 2019",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 2
+      },
+      "izin": {
+        "nomor": "KEP-87/D.05/2021",
+        "tanggal": "31 Agustus 2021",
+        "berkas": "direktori_2021-10.pdf",
+        "halaman": 2
+      },
+      "catatan": "Terdaftar 2021-01 s.d. 2021-08; izin pertama 2021-10, dikonfirmasi render PNG."
+    },
+    {
+      "merek": "Danafix",
+      "perusahaan": "PT Danafix Online Indonesia",
+      "terdaftar": {
+        "nomor": "S-1111/NB.213/2018",
+        "tanggal": "21 Desember 2018",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 2
+      },
+      "izin": {
+        "nomor": "KEP-93/D.05/2021",
+        "tanggal": "8 September 2021",
+        "berkas": "direktori_2021-10.pdf",
+        "halaman": 2
+      },
+      "catatan": "Terdaftar 2021-01 s.d. 2021-08; izin pertama 2021-10."
+    },
+    {
+      "merek": "Ringan",
+      "perusahaan": "PT Ringan Teknologi Indonesia",
+      "terdaftar": {
+        "nomor": "S-729/NB.213/2019",
+        "tanggal": "20 Desember 2019",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 3
+      },
+      "izin": {
+        "nomor": "KEP-65/D.05/2021",
+        "tanggal": "2 Agustus 2021",
+        "berkas": "direktori_2021-08.pdf",
+        "halaman": 2
+      },
+      "catatan": "Dugaan \"PT FinAccel\" dari teks mentah tidak terbukti; baris Ringan = PT Ringan Teknologi Indonesia. Izin dikonfirmasi render PNG 2021-08 halaman 2."
+    },
+    {
+      "merek": "Crowde",
+      "perusahaan": "PT Crowde Membangun Bangsa",
+      "terdaftar": {
+        "nomor": "S-270/NB.213/2018",
+        "tanggal": "12 April 2018",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 2
+      },
+      "izin": {
+        "nomor": "KEP-102/D.05/2021",
+        "tanggal": "17 September 2021",
+        "berkas": "direktori_2021-10.pdf",
+        "halaman": 2
+      },
+      "catatan": "Bukan Crowdo (PT Mediator Komunitas Indonesia). Terdaftar 2021-01 s.d. 2021-08; izin pertama 2021-10."
+    },
+    {
+      "merek": "Maucash",
+      "perusahaan": "PT Astra Welab Digital Arta",
+      "terdaftar": {
+        "nomor": null,
+        "tanggal": null,
+        "berkas": null,
+        "halaman": null
+      },
+      "izin": {
+        "nomor": "KEP-84/D.05/2019",
+        "tanggal": "30 September 2019",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 1
+      },
+      "catatan": "Izin tertua di direktori; tidak ada surat Terdaftar (S-) untuk PT ini."
+    },
+    {
+      "merek": "UangTeman",
+      "perusahaan": "PT Digital Alpha Indonesia",
+      "terdaftar": {
+        "nomor": null,
+        "tanggal": null,
+        "berkas": null,
+        "halaman": null
+      },
+      "izin": {
+        "nomor": "KEP-50/D.05/2019",
+        "tanggal": "24 Mei 2019",
+        "berkas": "direktori_2021-01.pdf",
+        "halaman": 1
+      },
+      "catatan": "Izin tertua di direktori; tidak ada surat Terdaftar (S-) untuk PT ini."
+    }
+  ]
+}

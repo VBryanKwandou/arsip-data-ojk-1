@@ -1,0 +1,15 @@
+sumber 549 bagian 138
+0 G001__live_01.txt cetak 0.98
+10 G017__team_html.txt cetak 0.99
+20 S005__live_07.txt cetak 0.94
+30 S014__live_01.txt cetak 0.93
+40 S019__pinjaman_umkm_html.txt cetak 0.97
+50 S024__live_pdf_01.txt asli
+60 S031__live_03.txt cetak 0.45
+70 S037__live_01.txt cetak 0.27
+80 S045_pt_rezeki_bersama_teknologi.txt cetak 0.95
+90 S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt cetak 0.92
+100 S060__live_02.txt cetak 0.78
+110 S069__live_07.txt cetak 0.99
+120 S077__live_06.txt cetak 0.97
+130 S085_pt_intekno_raya.txt cetak 0.94

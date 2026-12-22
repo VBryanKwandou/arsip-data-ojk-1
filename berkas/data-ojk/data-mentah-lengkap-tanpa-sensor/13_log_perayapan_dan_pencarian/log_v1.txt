@@ -1,0 +1,5 @@
+sumber 919 bagian 459
+0 A001__p2_wb_20200804_r3_tentang_kami_2020.txt cetak 0.99
+20 G003__p2_wb_20200919_tentang_kami.txt cetak 0.98
+330 S072__p2_wb_20241225_about_2024.txt cetak 0.82
+SELESAI 1/2 247 asli 21 cetak 226 teks 247

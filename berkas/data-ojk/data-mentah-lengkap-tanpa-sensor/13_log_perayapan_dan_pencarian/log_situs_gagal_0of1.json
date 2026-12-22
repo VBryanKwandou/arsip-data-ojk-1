@@ -1,0 +1,415 @@
+{
+ "G001": {
+  "domain": "uangteman.com",
+  "halaman": [
+   {
+    "url": "https://uangteman.com/",
+    "judul_tautan": "beranda",
+    "teks": "G001__live_01.txt",
+    "karakter": 2421
+   },
+   {
+    "url": "https://uangteman.com/tentang-kami/",
+    "judul_tautan": "Tentang Kami",
+    "teks": "G001__live_02.txt",
+    "karakter": 1723
+   },
+   {
+    "url": "https://uangteman.com/tim/",
+    "judul_tautan": "Tim",
+    "teks": "G001__live_03.txt",
+    "karakter": 965
+   },
+   {
+    "url": "https://uangteman.com/kontak/",
+    "judul_tautan": "Kontak",
+    "teks": "G001__live_04.txt",
+    "karakter": 755
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "G002": {
+  "domain": "danafix.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://danafix.id/\nCall log:\n  - navigating to \"http://danafix.id/\", waiting un"
+ },
+ "G003": {
+  "domain": "www.tanifund.com",
+  "halaman": [
+   {
+    "url": "https://zendejasbarandgrill.com/menus/",
+    "judul_tautan": "beranda",
+    "teks": "G003__live_01.txt",
+    "karakter": 7902
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "G004": {
+  "domain": "www.jembatanemas.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true
+ },
+ "G005": {
+  "domain": "www.investree.id",
+  "halaman": [
+   {
+    "url": "https://www.investree.id/",
+    "judul_tautan": "beranda",
+    "teks": "G005__live_01.txt",
+    "karakter": 3686
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "G006": {
+  "domain": "crowde.co",
+  "halaman": [
+   {
+    "url": "https://juragan69.bayern/",
+    "judul_tautan": "beranda",
+    "teks": "G006__live_01.txt",
+    "karakter": 774
+   },
+   {
+    "url": "https://juragan69.bayern/contact-us",
+    "judul_tautan": "Butuh bantuan?",
+    "teks": "G006__live_02.txt",
+    "karakter": 698
+   },
+   {
+    "url": "https://juragan69.bayern/about-us",
+    "judul_tautan": "Tentang Kami",
+    "teks": "G006__live_03.txt",
+    "karakter": 705
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "G007": {
+  "domain": "www.ringan.co.idww.ringan.co.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.ringan.co.idww.ringan.co.id/\nCall log:\n  - navigating to \"http://www"
+ },
+ "G008": {
+  "domain": "maucash.id",
+  "halaman": [
+   {
+    "url": "https://maucash.id/",
+    "judul_tautan": "beranda",
+    "teks": "G008__live_01.txt",
+    "karakter": 2611
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "G009": {
+  "domain": "www.finteksyariah.co.id",
+  "halaman": [
+   {
+    "url": "https://finteksyariah.co.id/",
+    "judul_tautan": "beranda",
+    "teks": "G009__live_01.txt",
+    "karakter": 8213
+   },
+   {
+    "url": "https://finteksyariah.co.id/paylater-tips-keuangan-tetap-aman/",
+    "judul_tautan": "",
+    "teks": "G009__live_02.txt",
+    "karakter": 19566
+   },
+   {
+    "url": "https://finteksyariah.co.id/drone-mungil-dji-neo-masuk-indonesia-harga-mulai-rp-3-jutaan/",
+    "judul_tautan": "",
+    "teks": "G009__live_03.txt",
+    "karakter": 6829
+   },
+   {
+    "url": "https://finteksyariah.co.id/peter-schiff-kripto-emas/",
+    "judul_tautan": "Peter Schiff Sebut Kejatuhan Bitcoin Bisa Mengalihkan Minat Investor ke Emas",
+    "teks": "G009__live_04.txt",
+    "karakter": 25867
+   },
+   {
+    "url": "https://finteksyariah.co.id/smart-lock-biometrik-3d/",
+    "judul_tautan": "Smart Lock Hadir dengan Biometrik 3D untuk Memperkuat Keamanan Rumah",
+    "teks": "G009__live_05.txt",
+    "karakter": 17355
+   },
+   {
+    "url": "https://finteksyariah.co.id/lansia-di-jepang-perusahaan-terancam-kekurangan-karyawan/",
+    "judul_tautan": "Lonjakan Jumlah Lansia di Jepang: Perusahaan Terancam Kekurangan Karyawan",
+    "teks": "G009__live_06.txt",
+    "karakter": 6686
+   },
+   {
+    "url": "https://finteksyariah.co.id/kppu-ungkap-4-faktor-penyebab-tingginya-harga-tiket-pesawat/",
+    "judul_tautan": "KPPU Ungkap 4 Faktor Penyebab Tingginya Harga Tiket Pesawat",
+    "teks": "G009__live_07.txt",
+    "karakter": 7198
+   },
+   {
+    "url": "https://finteksyariah.co.id/menkop-protes-produk-asing-gampang-masuk-ekspor-ri-sulit/",
+    "judul_tautan": "Menkop Protes: Produk Asing Gampang Masuk, Ekspor RI Sulit",
+    "teks": "G009__live_08.txt",
+    "karakter": 6656
+   },
+   {
+    "url": "https://finteksyariah.co.id/feed/",
+    "judul_tautan": "",
+    "teks": "G009__live_09.txt",
+    "karakter": 218791
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "G010": {
+  "domain": "danamart.id",
+  "halaman": [
+   {
+    "url": "https://danamart.id/",
+    "judul_tautan": "beranda",
+    "teks": "G010__live_01.txt",
+    "karakter": 8910
+   },
+   {
+    "url": "https://danamart.id/blended-finance.html",
+    "judul_tautan": "Blended Finance\n                        Skema pendanaan untuk mengurangi risiko ",
+    "teks": "G010__live_02.txt",
+    "karakter": 4423
+   },
+   {
+    "url": "https://danamart.id/about.html",
+    "judul_tautan": "Tentang Kami",
+    "teks": "G010__live_03.txt",
+    "karakter": 1393
+   },
+   {
+    "url": "https://danamart.id/contact.html",
+    "judul_tautan": "Hubungi Kami",
+    "teks": "G010__live_04.txt",
+    "karakter": 986
+   },
+   {
+    "url": "https://danamart.id/kebijakan-privasi.html",
+    "judul_tautan": "Kebijakan Privasi",
+    "teks": "G010__live_05.txt",
+    "karakter": 14566
+   },
+   {
+    "url": "https://danamart.id/syarat-ketentuan.html",
+    "judul_tautan": "Syarat & Ketentuan",
+    "teks": "G010__live_06.txt",
+    "karakter": 2150
+   },
+   {
+    "url": "https://danamart.id/faq.html",
+    "judul_tautan": "FAQ",
+    "teks": "G010__live_07.txt",
+    "karakter": 1914
+   },
+   {
+    "url": "https://danamart.id/prosedur-pengaduan-pengguna.html",
+    "judul_tautan": "Prosedur Pengaduan",
+    "teks": "G010__live_08.txt",
+    "karakter": 5773
+   },
+   {
+    "url": "https://danamart.id/kalender.html",
+    "judul_tautan": "Kalender",
+    "teks": "G010__live_09.txt",
+    "karakter": 2600
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "G011": {
+  "domain": "www.bbxfintech.co.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.bbxfintech.co.id/\nCall log:\n  - navigating to \"http://www.bbxfintech"
+ },
+ "G012": {
+  "domain": "www.modalantara.id",
+  "halaman": [
+   {
+    "url": "https://www.modalantara.id/",
+    "judul_tautan": "beranda",
+    "teks": "G012__live_01.txt",
+    "karakter": 891
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "G013": {
+  "domain": "iternak.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://iternak.id/\nCall log:\n  - navigating to \"http://iternak.id/\", waiting un"
+ },
+ "G014": {
+  "domain": "www.treeplus.id",
+  "halaman": [
+   {
+    "url": "https://www.treeplus.id/cgi-sys/defaultwebpage.cgi",
+    "judul_tautan": "beranda",
+    "teks": "G014__live_01.txt",
+    "karakter": 906
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "G015": {
+  "domain": "www.kontanku.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_BLOCKED_BY_CLIENT at http://www.kontanku.id/\nCall log:\n  - navigating to \"http://www.kontanku.id/\", "
+ },
+ "G016": {
+  "domain": "www.prosperitree.co.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.prosperitree.co.id/\nCall log:\n  - navigating to \"http://www.prosperi"
+ },
+ "G017": {
+  "domain": "pinjamkan.co.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://pinjamkan.co.id/\nCall log:\n  - navigating to \"http://pinjamkan.co.id/\", "
+ },
+ "G018": {
+  "domain": "www.sgpindonesia.co.id",
+  "halaman": [
+   {
+    "url": "https://www.sgpindonesia.co.id/",
+    "judul_tautan": "beranda",
+    "teks": "G018__live_01.txt",
+    "karakter": 8580
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "G019": {
+  "domain": "www.bsalam.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.bsalam.id/\nCall log:\n  - navigating to \"http://www.bsalam.id/\", wait"
+ },
+ "G020": {
+  "domain": "www.tunaikita.com",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_BLOCKED_BY_CLIENT at http://www.tunaikita.com/\nCall log:\n  - navigating to \"http://www.tunaikita.com"
+ },
+ "G021": {
+  "domain": "goena.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://goena.id/\nCall log:\n  - navigating to \"http://goena.id/\", waiting until "
+ },
+ "G022": {
+  "domain": "rupiahone.co.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://rupiahone.co.id/\nCall log:\n  - navigating to \"http://rupiahone.co.id/\", "
+ },
+ "G023": {
+  "domain": "www.ladangmodal.com",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.ladangmodal.com/\nCall log:\n  - navigating to \"http://www.ladangmodal"
+ },
+ "G024": {
+  "domain": "tfa.co.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_BLOCKED_BY_CLIENT at http://tfa.co.id/\nCall log:\n  - navigating to \"http://tfa.co.id/\", waiting unti"
+ },
+ "G025": {
+  "domain": "www.jayindo.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.jayindo.id/\nCall log:\n  - navigating to \"http://www.jayindo.id/\", wa"
+ },
+ "G026": {
+  "domain": "",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "tanpa domain"
+ },
+ "G027": {
+  "domain": "mopinjam.id",
+  "halaman": [
+   {
+    "url": "https://mopinjam.id/",
+    "judul_tautan": "beranda",
+    "teks": "G027__live_01.txt",
+    "karakter": 905
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ },
+ "G028": {
+  "domain": "",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "tanpa domain"
+ },
+ "G029": {
+  "domain": "www.ikredo.id",
+  "halaman": [],
+  "pdf": [],
+  "selesai": true,
+  "catatan": "situs tidak bisa dibuka: Page.goto: net::ERR_BLOCKED_BY_CLIENT at http://www.ikredo.id/\nCall log:\n  - navigating to \"http://www.ikredo.id/\", wait"
+ },
+ "G030": {
+  "domain": "www.pinjamdisini.com",
+  "halaman": [
+   {
+    "url": "https://www.pinjamdisini.com/",
+    "judul_tautan": "beranda",
+    "teks": "G030__live_01.txt",
+    "karakter": 5258
+   },
+   {
+    "url": "https://www.pinjamdisini.com/index.html",
+    "judul_tautan": "Borrower",
+    "teks": "G030__live_02.txt",
+    "karakter": 5258
+   }
+  ],
+  "pdf": [],
+  "selesai": true
+ }
+}

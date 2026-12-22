@@ -1,0 +1,90 @@
+{
+ "dicari_pada": "2026-12-01",
+ "metode": "cari_api.py (wbdaftar, wb, ambil) + WebSearch; DuckDuckGo via ddg memblokir bot (challenge anomaly.js) dan tidak mengembalikan hasil",
+ "entitas": [
+  {
+   "merek": "Easycash",
+   "perusahaan": "PT Indonesia Fintopia Technology",
+   "fakta": {
+    "rencana_sdm": {
+     "isi": "Direktur Utama: Nucky Poedjiardjo (disebut sebagai Direktur Utama); Direktur: Harza Sandityo. Komisaris dan dewan pengawas tidak disebut.",
+     "url": "https://easycash.id/about/us",
+     "kutipan": "Nucky Poedjiardjo, Direktur Utama Easycash mendapatkan penghargaan ... Harza Sandityo (Direktur Easycash)",
+     "keadaan_terbaru": true
+    }
+   },
+   "masih_kosong": {
+    "jenis_pendanaan": "Cache easycash.id dan halaman FAQ tidak menyebut produktif/konsumtif secara eksplisit; WebSearch tidak memberi rincian.",
+    "pendapatan": "WebSearch: hanya laba bersih 2024 Rp13,97 miliar (kontan, bisnis.com, fortuneidn). Rincian bunga vs platform fee tidak ditemukan; laporan keuangan publikasi belum dibuka.",
+    "biaya": "Snapshot wb easycash.id/about/us/operation dan faq/lender gagal (wb rusak/404 live). Ringkasan WebSearch menyebut service fee pemberi dana 'No service fee charged' (easycash.id/pdf-review-lend-new) tetapi belum diverifikasi teks halamannya; bukan biaya utama operasional.",
+    "modal_disetor": "Yang ditemukan hanya ekuitas (Rp127 miliar Des 2024, kontan 'easycash-telah-penuhi-syarat-ekuitas...'; Rp169 miliar 2025, kontan 'sudah-penuhi-ketentuan-minimum...'). Ekuitas bukan modal disetor; angka Rp15 miliar dari ringkasan WebSearch tidak ditemukan di teks sumbernya, jadi tidak dipakai.",
+    "calon_pelanggan_awal": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "layanan_tambahan": "-"
+   },
+   "catatan_peristiwa": ""
+  },
+  {
+   "merek": "Cashcepat",
+   "perusahaan": "PT Artha Permata Makmur",
+   "fakta": {},
+   "masih_kosong": {
+    "wilayah": "Tidak ditemukan. WebSearch menyebut kantor di cashcepat.id tanpa alamat. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "jenis_pendanaan": "Belum ada sumber teks; App Store hanya menyebut pinjaman daring P2P. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "pendapatan": "Tidak ditemukan laporan keuangan publikasi. wbdaftar cashcepat.id hanya 3 laman (index, PrivacyPolicy). ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "rencana_gagal_bayar": "Tidak ada di 3 laman arsip; WebSearch tidak memberi. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "rencana_data": "Kebijakan privasi arsip 2023-01-28 ada (cashcepat.id/PrivacyPolicy) tetapi belum dibuka karena wb menulis cache rusak; ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "modal_disetor": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "rencana_sdm": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "calon_pelanggan_awal": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks)."
+   },
+   "catatan_peristiwa": "WebSearch: Cashcepat masuk daftar pinjol resmi OJK per Juli 2026 (bisnis.com). Tahun izin 2021 tidak terverifikasi."
+  },
+  {
+   "merek": "cicil",
+   "perusahaan": "PT Cicil Solusi Mitra Teknologi",
+   "fakta": {},
+   "masih_kosong": {
+    "wilayah": "Tidak ditemukan. wbdaftar cicil.co.id mencakup /about-us dan /aboutus (2021) tetapi wb gagal dibaca. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "pendapatan": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "biaya": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "rencana_gagal_bayar": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "rencana_data": "Tidak ditemukan (wbdaftar cicil.co.id: well-known/security.txt dan trust.txt ada 2023, belum dibuka). ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "modal_disetor": "Tidak ditemukan; WebSearch hanya menyebut pemegang saham mayoritas Cicil Technologies Private Limited (Singapura). ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "layanan": "Tidak ditemukan alamat kantor. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "calon_pelanggan_awal": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "tenor_dan_plafon": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks)."
+   },
+   "catatan_peristiwa": ""
+  },
+  {
+   "merek": "Duha Syariah",
+   "perusahaan": "PT Duha Madani Syariah",
+   "fakta": {},
+   "masih_kosong": {
+    "segmen": "Tidak ditemukan siapa target peminjam. Republika 10 Juli 2020 menyebut 'pembiayaan multiguna, umroh-wisata halal, dan pembiayaan produktif', bukan segmen. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "wilayah": "Tidak ditemukan; republika dateline Jakarta. wbdaftar duhasyariah.com hanya 1 laman. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "biaya": "Republika 2020: margin 1,5% flat per bulan (sudah ada di pendapatan). Biaya operasional lain tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "rencana_gagal_bayar": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "rencana_data": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "modal_disetor": "Tidak ditemukan; WebSearch menghasilkan data perusahaan lain. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "calon_pelanggan_awal": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks)."
+   },
+   "catatan_peristiwa": ""
+  },
+  {
+   "merek": "Restock.ID",
+   "perusahaan": "PT Cerita Teknologi Indonesia",
+   "fakta": {},
+   "masih_kosong": {
+    "pendapatan": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "biaya": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "badan_hukum": "Ringkasan WebSearch menyebut PT Cerita Teknologi Indonesia dimiliki holding PT Cerita Restock Teknologi Amannah, tetapi teks sumbernya belum dibuka sehingga belum dikutip. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "modal_disetor": "Tidak ditemukan; ringkasan WebSearch menunjuk audit Mintos 2024/2023 (assets.mintos.com) sebagai sumber berikutnya, belum dibuka. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "rencana_sdm": "Ringkasan WebSearch menyebut Rega Sardjono (Co-Founder & Direktur) dan Tiar Nabilla Karbala (Plt. CEO, akurat.co, tanggal tidak jelas), belum diverifikasi dari teks sumber. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "calon_pelanggan_awal": "Tidak ditemukan. ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks).",
+    "tenor_dan_plafon": "Tidak ditemukan di restock.id (wbdaftar arsip 2021: /borrower/product, /lender/product belum dibuka). ambil langsung, wb, wbdaftar, WebSearch (DuckDuckGo diblokir anomaly-challenge; wb cache rusak karena penulisan mode teks)."
+   },
+   "catatan_peristiwa": "WebSearch: CEO diganti (Tiar Nabilla Karbala Plt.); sumber akurat.co tanpa tanggal."
+  }
+ ]
+}

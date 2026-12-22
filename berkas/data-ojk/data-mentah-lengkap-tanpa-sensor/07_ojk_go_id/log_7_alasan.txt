@@ -1,0 +1,9 @@
+76 keluar; 69 punya kalimat resmi OJK
+Counter({'tidak disebut di kalimat yang memuat nama': 27, 'tidak mampu meneruskan kegiatan operasional': 27, 'mengembalikan tanda terdaftar': 14, '(tidak ditemukan)': 7, 'belum memenuhi persyaratan perizinan': 1})
+  belum: PT Qreditt Indonesia Satu 2018-10-28 2018-12-09
+  belum: PT Digital Synergy Technology 2019-04-28 2019-05-28
+  belum: PT Semesta Gerakan Persada 2019-05-31 2019-08-07
+  belum: PT Danafix Online Indonesia 2023-08-21 2023-10-09
+  belum: PT Tani Fund Madani Indonesia 2023-10-09 2024-05-31
+  belum: PT Investree Radhika Jaya 2024-07-12 2024-10-21
+  belum: PT Ringan Teknologi Indonesia 2024-10-29 2025-12-31

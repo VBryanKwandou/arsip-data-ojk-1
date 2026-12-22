@@ -1,0 +1,26 @@
+sumber 1558 bagian 390
+0 A001__kebijakan_privasi.txt cetak 1.0
+10 G003__live_01.txt cetak 0.93
+50 G021__tambahan_1.txt cetak 0.75
+60 S001__page_privacypolicy_html.txt cetak 1.0
+70 S003__live_04.txt cetak 0.02
+90 S008__live_06.txt cetak 0.88
+100 S010__live_11.txt cetak 0.75
+110 S013__live_03.txt cetak 0.98
+130 S017__live_03.txt cetak 0.96
+140 S019__protokol_kebijakanprivasi_html.txt cetak 0.01
+150 S021__live_02.txt cetak 0.95
+160 S023__live_10.txt cetak 0.94
+170 S027__live_02.txt cetak 0.21
+190 S032__p2_live_riplay.txt cetak 0.71
+200 S034__live_pdf_06.txt asli
+230 S046__live_02.txt cetak 0.98
+260 S053__blog_pmb_universitas_esa_unggul_2026_informasi_car.txt cetak 0.88
+270 S055__live_06.txt cetak 0.9
+280 S059__live_pdf_04.txt asli
+310 S071__kata_kata_tentang_kerjasama_tim_teamwork.txt cetak 0.99
+330 S076__live_10.txt cetak 0.54
+350 S083__live_07.txt cetak 0.21
+370 X001__cara_berinvestasi_dalam_produk_investasi_alternati.txt cetak 0.99
+380 X023__blog_kebijakan_ojk_untuk_fintech_pinjaman_online.txt cetak 0.05
+SELESAI 1/4 381 asli 57 cetak 323 teks 381

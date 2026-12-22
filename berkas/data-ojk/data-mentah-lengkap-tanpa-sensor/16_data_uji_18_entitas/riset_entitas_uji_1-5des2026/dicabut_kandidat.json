@@ -1,0 +1,166 @@
+{
+  "dicari_pada": "2026-12-01",
+  "entitas": [
+    {
+      "perusahaan": "PT Tani Fund Madani Indonesia",
+      "merek": "TaniFund",
+      "nomor_izin": "tidak ditemukan di sumber yang dibuka",
+      "tanggal_izin": "2021 (Agustus 2021, menurut berita Bisnis.com 21 Agustus 2021 yang terlihat di hasil pencarian, belum dibuka langsung)",
+      "tanggal_pencabutan": "3 Mei 2024 (KEP-19/D.06/2024; siaran pers 8 Mei 2024)",
+      "jenis": "dicabut_sanksi",
+      "alasan": "Menurut siaran pers OJK: tidak memenuhi ketentuan ekuitas minimum dan tidak melaksanakan rekomendasi pengawasan OJK; sebelumnya sanksi bertahap sampai Pembatasan Kegiatan Usaha (PKU).",
+      "keputusan_grup_usaha": "tidak",
+      "lama_beroperasi_tahun": "sekitar 3 (2021-2024)",
+      "model_bisnis": "P2P lending berbasis pertanian; pendanaan untuk petani dan UMKM; nasional.",
+      "sumber": [
+        {
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Cabut-Izin-Usaha-PT-Tani-Fund-Madani-Indonesia.aspx",
+          "kutipan": "\"tidak memenuhi ketentuan ekuitas minimum dan tidak melaksanakan rekomendasi pengawasan OJK\"; \"pencabutan izin usaha\"; \"Jakarta, 8 Mei 2024\"; KEP-19/D.06/2024 tanggal 3 Mei 2024"
+        },
+        {
+          "url": "https://finansial.bisnis.com/read/20210821/563/1432340/fintech-tanifund-resmi-kantongi-izin-dari-ojk",
+          "kutipan": "judul: \"Fintech TaniFund resmi kantongi izin dari OJK\" (21 Agustus 2021; hanya dari hasil pencarian)"
+        }
+      ]
+    },
+    {
+      "perusahaan": "PT Investree Radhika Jaya",
+      "merek": "Investree",
+      "nomor_izin": "tidak ditemukan di sumber yang dibuka",
+      "tanggal_izin": "tidak ditemukan",
+      "tanggal_pencabutan": "21 Oktober 2024 (KEP-53/D.06/2024)",
+      "jenis": "dicabut_sanksi",
+      "alasan": "Menurut siaran pers OJK: melanggar ekuitas minimum dan ketentuan lainnya, serta kinerja yang memburuk; \"Investree dikenakan sanksi Pencabutan Izin Usaha\".",
+      "keputusan_grup_usaha": "tidak",
+      "lama_beroperasi_tahun": "tidak dapat dihitung (tanggal izin tidak ditemukan)",
+      "model_bisnis": "P2P lending (LPBBTI) untuk UMKM; pendanaan pinjaman; nasional.",
+      "sumber": [
+        {
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Cabut-Izin-Usaha-PT-Investree-Radhika-Jaya.aspx",
+          "kutipan": "\"Jakarta, 21 Oktober 2024.\"; \"Investree dikenakan sanksi Pencabutan Izin Usaha sesuai ketentuan yang berlaku.\"; \"melanggar ekuitas minimum dan ketentuan lainnya\""
+        }
+      ]
+    },
+    {
+      "perusahaan": "PT Akur Dana Abadi",
+      "merek": "Jembatan Emas",
+      "nomor_izin": "tidak ditemukan di sumber yang dibuka",
+      "tanggal_izin": "tidak ditemukan",
+      "tanggal_pencabutan": "3 Juli 2024 (KEP-33/D.06/2024); siaran pers 12 Juli 2024",
+      "jenis": "dikembalikan_sukarela",
+      "alasan": "Permohonan pengembalian izin; menurut OJK \"belum dapat mengimplementasikan ketentuan permodalan terkait ekuitas minimum dan pemenuhan jumlah Direksi\". Berhenti menyalurkan dan menerima pengguna sejak 30 September 2023 (sumber berita, belum dibuka langsung).",
+      "keputusan_grup_usaha": "tidak",
+      "lama_beroperasi_tahun": "tidak dapat dihitung (tanggal izin tidak ditemukan)",
+      "model_bisnis": "P2P lending (LPBBTI); nasional.",
+      "sumber": [
+        {
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Pengembalian-Izin-Dua-Penyelenggara-Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi-LPBBTI.aspx",
+          "kutipan": "\"PT Akur Dana Abadi (Jembatan Emas)\"; KEP-33/D.06/2024 \"3 Juli 2024\"; \"belum dapat mengimplementasikan ketentuan permodalan terkait ekuitas minimum dan pemenuhan jumlah Direksi\"; \"Jakarta, 12 Juli 2024\""
+        }
+      ]
+    },
+    {
+      "perusahaan": "PT Danafix Online Indonesia",
+      "merek": "Danafix",
+      "nomor_izin": "tidak ditemukan di sumber yang dibuka",
+      "tanggal_izin": "tidak ditemukan",
+      "tanggal_pencabutan": "29 Agustus 2023 (KEP-6/D.06/2023 menurut Kontan); diumumkan September 2023; proses pengembalian diumumkan 31 Maret 2023",
+      "jenis": "dikembalikan_sukarela",
+      "alasan": "Permohonan pengembalian izin usaha; kesulitan memenuhi modal minimum (sumber berbeda menyebut Rp2,5 miliar); Pinjaman Rp500 ribu-Rp15 juta dengan bunga 15% per bulan menurut ringkasan berita.",
+      "keputusan_grup_usaha": "tidak",
+      "lama_beroperasi_tahun": "tidak dapat dihitung (tanggal izin tidak ditemukan)",
+      "model_bisnis": "P2P lending konsumen (pinjaman tunai kecil); nasional.",
+      "sumber": [
+        {
+          "url": "https://finansial.bisnis.com/read/20230913/563/1694489/resmi-ojk-cabut-izin-usaha-pinjol-danafix",
+          "kutipan": "judul: \"Resmi! OJK Cabut Izin Usaha Pinjol Danafix\" (13 September 2023; hanya dari hasil pencarian, halaman tidak dapat dibuka)"
+        },
+        {
+          "url": "https://keuangan.kontan.co.id/news/ojk-resmi-cabut-izin-usaha-fintech-lending-danafix",
+          "kutipan": "\"Perusahaan fintech P2P lending ini dicabut izin usahanya per 29 Agustus 2023\" (hanya dari hasil pencarian)"
+        }
+      ]
+    },
+    {
+      "perusahaan": "PT Ringan Teknologi Indonesia",
+      "merek": "Ringan",
+      "nomor_izin": "KEP-65/D.05/2021 tanggal 2 Agustus 2021 (menurut ringkasan hasil pencarian)",
+      "tanggal_izin": "2 Agustus 2021",
+      "tanggal_pencabutan": "24 April 2025 (KEP-17/D.06/2025); diumumkan OJK 6 Mei 2025",
+      "jenis": "dikembalikan_sukarela",
+      "alasan": "OJK: telah mengembalikan izin usaha sebagai penyelenggara LPBBTI. Menurut Bisnis.com, pemegang saham mempertimbangkan proyeksi kerugian yang akan terus berlanjut.",
+      "keputusan_grup_usaha": "tidak",
+      "lama_beroperasi_tahun": "sekitar 4 (2021-2025)",
+      "model_bisnis": "P2P lending (LPBBTI); nasional.",
+      "sumber": [
+        {
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/OJK-Cabut-Izin-Usaha-Penyelenggara-LPBBTI-PT-Ringan-Teknologi-Indonesia.aspx",
+          "kutipan": "\"nomor KEP-17/D.06/2025 tanggal 24 April 2025\"; \"telah mencabut izin usaha Penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi\"; \"PT Ringan Teknologi Indonesia\""
+        },
+        {
+          "url": "https://finansial.bisnis.com/read/20250520/563/1878339/ojk-beberkan-alasan-fintech-p2p-ringan-menyerah-kembalikan-izin-usaha",
+          "kutipan": "judul: \"OJK Beberkan Alasan Fintech P2P Ringan 'Menyerah' Kembalikan Izin Usaha\" (20 Mei 2025; hanya dari hasil pencarian)"
+        }
+      ]
+    },
+    {
+      "perusahaan": "PT Crowde Membangun Bangsa",
+      "merek": "Crowde",
+      "nomor_izin": "tidak dapat dipastikan (satu sumber menyebut KEP-102/D.05/2021, tidak terverifikasi)",
+      "tanggal_izin": "tidak dapat dipastikan",
+      "tanggal_pencabutan": "6 November 2025 (KEP-68/D.06/2025); diumumkan OJK 10 November 2025 (SP 191/GKPB/OJK/XI/2025)",
+      "jenis": "dicabut_sanksi",
+      "alasan": "Melanggar ketentuan ekuitas minimum (POJK 40/2024) dan kinerja yang memburuk; upaya penyehatan gagal.",
+      "keputusan_grup_usaha": "tidak",
+      "lama_beroperasi_tahun": "tidak dapat dihitung",
+      "model_bisnis": "P2P lending (LPBBTI); nasional.",
+      "sumber": [
+        {
+          "url": "https://finansial.bisnis.com/read/20251107/563/1927059/ojk-cabut-izin-usaha-fintech-pinjol-crowde-usai-upaya-penyehatan-gagal",
+          "kutipan": "judul: \"OJK Cabut Izin Usaha Fintech Pinjol Crowde usai Upaya Penyehatan Gagal\" (7 November 2025; hanya dari hasil pencarian, halaman 403)"
+        },
+        {
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/CIU-PT-Crowde-Membangun-Bangsa.aspx",
+          "kutipan": "judul halaman OJK \"CIU PT Crowde Membangun Bangsa\"; rincian KEP-68/D.06/2025 dan SP 191 dari hasil pencarian (halaman tidak dibuka langsung)"
+        }
+      ]
+    },
+    {
+      "perusahaan": "PT Astra Welab Digital Arta",
+      "merek": "Maucash",
+      "nomor_izin": "KEP84/D.05/2019",
+      "tanggal_izin": "30 September 2019",
+      "tanggal_pencabutan": "efektif 2 April 2026 (KEP-11/D.06/2026); pengumuman OJK tercatat 8 Februari 2026 di satu sumber (tanggal tidak konsisten)",
+      "jenis": "dikembalikan_sukarela",
+      "alasan": "OJK: perusahaan \"mengembalikan izin usaha sebagai penyelenggara fintech lending\". Tidak ada alasan spesifik per perusahaan di sumber.",
+      "keputusan_grup_usaha": "tidak_jelas",
+      "lama_beroperasi_tahun": "sekitar 6-7 (2019-2026)",
+      "model_bisnis": "P2P lending (pinjaman daring); nasional. Dimiliki PT Astra (ASII) melalui grup Astra.",
+      "sumber": [
+        {
+          "url": "https://keuangan.kontan.co.id/news/ojk-resmi-cabut-izin-usaha-fintech-lending-maucash",
+          "kutipan": "\"mengembalikan izin usaha sebagai penyelenggara fintech lending\"; \"KEP84/D.05/2019\"; \"KEP-11/D.06/2026\"; \"PT Astra Welab Digital Arta\"; \"Maucash\""
+        },
+        {
+          "url": "https://finansial.bisnis.com/read/20260408/563/1965044/ojk-resmi-cabut-izin-usaha-maucash-pinjol-milik-astra-asii",
+          "kutipan": "judul: \"OJK Resmi Cabut Izin Usaha Maucash, Pinjol Milik Astra (ASII)\" (8 April 2026; hanya dari hasil pencarian)"
+        }
+      ]
+    }
+  ],
+  "tidak_memenuhi": [
+    {
+      "nama": "PT Semangat Gotong Royong (Dhanapala)",
+      "alasan": "Izin dikembalikan (KEP-35/D.06/2024, 5 Juli 2024), tetapi OJK menyebut alasannya langkah strategis pemegang saham untuk sentralisasi kegiatan LPBBTI pada satu entitas, yaitu keputusan grup usaha. Sumber: https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/OJK-Cabut-Izin-Usaha-Perusahaan-Penyelenggara-LPBBTI-PT-Semangat-Gotong-Royong.aspx"
+    },
+    {
+      "nama": "PT Finansial Integrasi Teknologi (Pinjam Modal, milik BFI Finance / BFIN)",
+      "alasan": "Pengembalian izin diajukan setelah keputusan pemegang saham induk (BFI Finance) untuk menutup usaha; OJK menyebut alasan utamanya \"arah keputusan pemegang saham\", sehingga termasuk keputusan grup usaha. Persetujuan OJK melalui surat S-9/D.06/2026 (13 Agustus 2026, menurut hasil pencarian). Sumber: https://keuangan.kontan.co.id/news/ojk-permohonan-pengembalian-izin-usaha-pinjam-modal-masih-tahap-penelaahan"
+    },
+    {
+      "nama": "PT Dana Kini Indonesia (Danakini)",
+      "alasan": "Berhenti beroperasi sejak Oktober 2025 sebagai bagian transisi perubahan kepemilikan; OJK tidak menyebut apakah izin dikembalikan atau dicabut, dan nomor KEP pencabutan tidak ditemukan. Status pencabutan belum terverifikasi. Izin awal KEP-46/D.05/2020. Sumber: https://keuangan.kontan.co.id/news/fintech-danakini-berhenti-beroperasi-karena-perubahan-kepemilikan"
+    }
+  ],
+  "catatan": "Hasil: 7 entitas memenuhi syarat (TaniFund, Investree, Jembatan Emas, Danafix, Ringan, Crowde, Maucash), kurang dari target 10. Pencarian untuk 2019-2023 hanya menemukan Danafix (2023); tidak ditemukan pencabutan 2019-2022 pada sumber yang dicari. Sumber bisnis.com dan sebagian Kontan/detik sering 403 saat diambil langsung sehingga banyak fakta berasal dari judul atau cuplikan hasil pencarian (ditandai dalam kolom sumber). Dua sumber OJK yang dibuka langsung: TaniFund, Investree, Jembatan Emas/Dhanapala, Ringan, Maucash (via Kontan). Artikel detikFinance Ferdina 2 Januari 2025 TIDAK ditemukan. Artikel Bisnis.com 2025 tentang daftar pencabutan dibuka hanya sebagian (403 untuk daftar 95 pinjol); nama dua perusahaan yang disebut Bisnis.com 'angkat kaki 2025' selain Maucash belum teridentifikasi (kemungkinan Ringan dan Danakini/Pinjam Modal, belum dikonfirmasi). Keraguan: (1) tanggal izin awal TaniFund, Investree, Jembatan Emas, Danafix, Crowde belum ditemukan; (2) Crowde: tanggal izin tidak pasti; (3) Maucash: tanggal pengumuman 8 Februari 2026 vs efektif 2 April 2026; (4) Ringan: alasan kerugian berasal dari pemberitaan, bukan teks OJK; (5) Danafix: modal Rp2,5 miliar vs Rp12,5 miliar di sumber berbeda; (6) status pencabutan Danakini dan Pinjam Modal (KEP) belum ditemukan; (7) OJK mencatat 'tujuh' izin dicabut (pernyataan Agusman, Liputan6 https://www.liputan6.com/bisnis/read/6042584/ojk-cabut-izin-7-fintech-lending-ini-alasannya, dibuka: tidak menyebut nama) tanpa daftar nama, sehingga kemungkinan masih ada entitas yang belum ditemukan. Istilah izin penuh: LPBBTI hanya memiliki izin usaha dari OJK; semua entitas di atas memegang izin usaha (bukan sekadar terdaftar). Lihat juga kontan 'Ada 2 Pinjol dalam proses pengembalian izin' (Oktober 2023), belum bisa dibuka."
+}

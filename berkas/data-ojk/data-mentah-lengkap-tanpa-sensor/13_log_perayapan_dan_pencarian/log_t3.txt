@@ -1,0 +1,8 @@
+sumber 1820 bagian 455
+0 A001__p2_wb_20241010_lk_2023.txt asli
+160 S020__r3_dok_lk_1_ocr.txt asli
+170 S022__r3_dok_lk_1_ocr.txt asli
+270 S049__live_pdf_07_ocr.txt asli
+430 X021__p2_ch_profil.txt cetak 0.69
+450 X041__p2_newall_ojk.txt cetak 0.06
+SELESAI 3/4 422 asli 89 cetak 331 teks 422

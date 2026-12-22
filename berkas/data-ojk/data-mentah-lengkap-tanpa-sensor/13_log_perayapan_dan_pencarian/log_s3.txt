@@ -1,0 +1,25 @@
+sumber 1558 bagian 389
+0 A001__r3_dok_lk_2.txt asli
+40 G015__p2_newall_riwayat.txt cetak 0.77
+50 G022__p2_cnbc_dicabut_2021.txt cetak 0.9
+60 S002__borrower_product.txt cetak 0.98
+70 S003__live_06.txt cetak 0.02
+80 S007__blog_cara_menghitung_bunga_pinjaman_online_yang_be.txt cetak 0.88
+90 S008__live_08.txt cetak 0.92
+100 S010__live_13.txt cetak 0.8
+110 S013__live_05.txt cetak 0.98
+130 S017__live_05.txt cetak 0.96
+160 S023__live_12.txt cetak 0.98
+200 S034__tambahan_2.txt cetak 0.99
+210 S037__p2_pinjaman.txt cetak 0.85
+240 S048__live_pdf_01.txt asli
+250 S051__live_02.txt cetak 0.48
+260 S053__blog_tag_biaya_productzilla.txt cetak 0.71
+270 S055__live_pdf_01.txt asli
+280 S059__live_pdf_06.txt asli
+310 S071__live_02.txt cetak 0.95
+320 S074__live_05.txt cetak 0.86
+330 S076__live_12.txt cetak 0.92
+370 X001__cara_memahami_risiko_investasi_jangka_pendek.txt cetak 0.99
+380 X023__lp_syarat_dan_ketentuan.txt cetak 0.01
+SELESAI 3/4 351 asli 54 cetak 295 teks 351

@@ -1,0 +1,7 @@
+sumber 1820 bagian 455
+0 A001__p2_ojk_pengawasan_2026.txt cetak 0.5
+110 S010__live_pdf_05_ocr.txt asli
+220 S035__p2_wb_20240412_sejarah.txt cetak 0.96
+350 S073__live_pdf_01_ocr.txt asli
+450 X041__p2_jobstreet_profil.txt cetak 0.55
+SELESAI 2/4 423 asli 89 cetak 334 teks 423

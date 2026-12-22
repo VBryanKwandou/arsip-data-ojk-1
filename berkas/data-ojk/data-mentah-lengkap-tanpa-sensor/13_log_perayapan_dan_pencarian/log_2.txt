@@ -1,0 +1,16 @@
+sumber 549 bagian 137
+0 G001__live_04.txt cetak 0.49
+10 G018__p2_kontan_cabut.txt cetak 0.49
+20 S007__faq_faq_produk_dan_layanan.txt cetak 0.85
+30 S014__live_13.txt cetak 0.99
+40 S019__r3_dok_riplay_4.txt asli
+50 S024__product.txt cetak 0.89
+60 S031__live_05.txt cetak 0.98
+70 S037__live_04.txt cetak 0.85
+80 S046__live_04.txt cetak 0.97
+90 S053__live_04.txt cetak 0.96
+100 S060__tambahan_1.txt cetak 0.27
+110 S069_pt_mekar_investamateknologi.txt cetak 0.01
+120 S077__live_pdf_01.txt asli
+130 S086__live_03.txt cetak 0.79
+SELESAI 2/4 137 asli 15 cetak 122 teks 137

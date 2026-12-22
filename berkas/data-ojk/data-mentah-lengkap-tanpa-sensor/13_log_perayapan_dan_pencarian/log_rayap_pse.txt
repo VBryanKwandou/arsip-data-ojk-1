@@ -1,0 +1,121 @@
+S001 Artha Permata Makmur 1 cocok 1
+S002 Cerita Teknologi Indonesia 1 cocok 1
+S003 Cicil Solusi Mitra Teknologi 2 cocok 2
+S004 Duha Madani Syariah 1 cocok 1
+S005 Indonesia Fintopia Technology 1 cocok 1
+S006 Indonusa Bara Sejahtera 2 cocok 2
+S007 JULO Teknologi Finansial 2 cocok 2
+S008 Klikcair Magga Jaya 7 cocok 7
+S009 Mediator Komunitas Indonesia 2 cocok 2
+S010 Pasar Dana Pinjaman 2 cocok 2
+S011 Gradana Teknoruci Indonesia 1 cocok 1
+S012 Kredit Utama Fintech Indonesia 5 cocok 5
+S013 Piranti Alphabet Perkasa 1 cocok 1
+S014 Mitrausaha Indonesia Grup 2 cocok 2
+S015 KrediFazz Digital Indonesia 1 cocok 1
+S016 Finansia Aira Teknologi 1 cocok 1
+S017 Abadi Sejahtera Finansindo 2 cocok 2
+S018 Fintech Bina Bangsa 1 cocok 1
+S019 Indosaku Digital Teknologi 1 cocok 1
+S020 Info Tekno Siaga 2 cocok 2
+S021 Esta Kapital Fintek 1 cocok 1
+S022 Lentera Dana Nusantara 2 cocok 2
+S023 Bursa Akselerasi Indonesia 1 cocok 1
+S024 Harapan Fintech Indonesia 2 cocok 2
+S025 Ammana Fintek Syariah 4 cocok 4
+S026 Alami Fintek Sharia 3 cocok 3
+S027 Ethis Fintek Indonesia 2 cocok 2
+S028 Pinjaman Kemakmuran Rakyat 2 cocok 2
+S029 Sahabat Mikro Fintek 2 cocok 2
+S030 Akseleran Keuangan Inklusif Indonesia 2 cocok 2
+S031 Plus Ultra Abadi 1 cocok 1
+S032 Mulia Inovasi Digital 1 cocok 1
+S033 Satustop Finansial Solusi 2 cocok 2
+S034 Trust Teknologi Finansial 2 cocok 2
+S035 Lampung Berkah Finansial Teknologi 1 cocok 1
+S036 Modal Rakyat Indonesia 3 cocok 3
+S037 Amartha Mikro Fintek 9 cocok 9
+S038 Inovasi Terdepan Nusantara 2 cocok 2
+S039 Grha Dana Bersama 2 cocok 2
+S040 Artha Dana Teknologi 5 cocok 5
+S041 Uangme Fintek Indonesia 6 cocok 6
+S042 Solid Fintek Indonesia 1 cocok 1
+S043 Aman Cermat Cepat 2 cocok 2
+S044 Pohon Dana Indonesia 1 cocok 1
+S045 Rezeki Bersama Teknologi 1 cocok 1
+S046 Fintek Digital Indonesia 1 cocok 1
+S047 Toko Modal Mitra Usaha 2 cocok 2
+S048 Kreasi Anak Indonesia 2 cocok 2
+S049 Mapan Global Reksa 2 cocok 2
+S050 Kredit Plus Teknologi 1 cocok 1
+S051 Sol Mitra Fintec 1 cocok 1
+S052 Sejahtera Sama Kita 3 cocok 3
+S053 Inclusive Finance Group 2 cocok 2
+S054 Fintegra Homido Indonesia 1 cocok 1
+S055 Teknologi Merlin Sejahtera 2 cocok 2
+S056 Tri Digi Fin 1 cocok 1
+S057 Anugerah Digital Indonesia 3 cocok 3
+S058 Dana Syariah Indonesia 1 cocok 1
+S059 Qazwa Mitra Hasanah 2 cocok 2
+S060 Adiwisista Finansial Teknologi 1 cocok 1
+S061 Progo Puncak Group 3 cocok 3
+S062 LinkAja Modalin Nusantara 0 cocok 0
+S063 Pindar Berbagi Bersama 2 cocok 2
+S064 Pembiayaan Digital Indonesia 1 cocok 1
+S065 Solusi Teknologi Finansial 1 cocok 1
+S066 Dana Kini Indonesia 10 cocok 10
+S067 IKI Karunia Indonesia 1 cocok 1
+S068 Fidac Inovasi Teknologi 2 cocok 2
+S069 Mekar InvestamaTeknologi 0 cocok 0
+S070 Kreditku Teknologi Indonesia 4 cocok 4
+S071 Oriente Mas Sejahtera 1 cocok 1
+S072 Pintar Inovasi Digital 1 cocok 1
+S073 Dana Pinjaman Inklusif 1 cocok 1
+S074 Lumbung Dana Indonesia 3 cocok 3
+S075 Kredit Pintar Indonesia 2 cocok 2
+S076 Aktivaku Investama Teknologi 2 cocok 2
+S077 Idana Solusi Sejahtera 1 cocok 1
+S078 Indo Fin Tek 1 cocok 1
+S079 Finansial Integrasi Teknologi 1 cocok 1
+S080 Berdayakan Usaha Indonesia 2 cocok 2
+S081 Stanford Teknologi Indonesia 1 cocok 1
+S082 Kuaikuai Tech Indonesia 2 cocok 2
+S083 Doeku Peduli Indonesia 2 cocok 2
+S084 Kawan Cicil Teknologi Utama 1 cocok 0
+S085 Intekno Raya 3 cocok 3
+S086 Dana Bagus Indonesia 1 cocok 1
+S087 Digital Micro Indonesia 1 cocok 1
+S088 Komunal Finansial Indonesia 2 cocok 2
+S089 Creative Mobile Adventure 2 cocok 2
+S090 Smartec Teknologi Indonesia 1 cocok 1
+G001 Digital Alpha Indonesia 1 cocok 1
+G002 Danafix Online Indonesia 1 cocok 1
+G003 Tani Fund Madani Indonesia 1 cocok 1
+G004 Akur Dana Abadi 2 cocok 2
+G005 Investree Radhika Jaya 1 cocok 1
+G006 Crowde Membangun Bangsa 1 cocok 1
+G007 Ringan Teknologi Indonesia 1 cocok 1
+G008 Astra Welab Digital Arta 1 cocok 1
+G009 Berkah Finteck Syariah 1 cocok 1
+G010 Dana Aguna Nusantara 1 cocok 1
+G011 BBX Digital Teknologi 1 cocok 1
+G012 Anantara Digital Indonesia 0 cocok 0
+G013 Perlu Fintech Indonesia 1 cocok 1
+G014 Satrio Jaya Persada 1 cocok 1
+G015 PAM Finansial Teknologi 1 cocok 1
+G016 Newline Fintech Indonesia 0 cocok 0
+G017 Gerakan Digital Akselerasi Indonesia 0 cocok 0
+G018 Semesta Gerakan Persada 0 cocok 0
+G019 Maslahat Indonesia Mandiri 0 cocok 0
+G020 Digital Tunai Kita 0 cocok 0
+G021 Dynamic Credit Asia 0 cocok 0
+G022 Finlink Technology Indonesia 0 cocok 0
+G023 Digital Yinshan Technology 0 cocok 0
+G024 Teknologi Finansial Asia 0 cocok 0
+G025 Jayindo Fintek Pratama 1 cocok 1
+G026 Serba Digital Teknologi 1 cocok 1
+G027 Amanah Karyananta Nusantara 0 cocok 0
+G028 Karapoto Teknologi Finansial 0 cocok 0
+G029 Investdana Fintek Nusantara 1 cocok 1
+G030 Pendanaan Gotong Royong 0 cocok 0
+SELESAI 104 PT punya pendaftaran PSE dari 120

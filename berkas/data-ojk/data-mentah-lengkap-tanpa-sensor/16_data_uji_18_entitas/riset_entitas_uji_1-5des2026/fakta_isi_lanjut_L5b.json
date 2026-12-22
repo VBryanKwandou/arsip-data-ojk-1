@@ -1,0 +1,67 @@
+{
+ "dicari_pada": "2026-12-03",
+ "entitas": [
+  {
+   "merek": "Crowdo",
+   "perusahaan": "PT Mediator Komunitas Indonesia",
+   "fakta": {
+    "pendapatan": {
+     "isi": "Pendapatan (revenues) PT Mediator Komunitas Indonesia Rp12.709.622.481 untuk tahun 2023 (laporan keuangan 31 Desember 2023, angka pendapatan dari laporan keuangan)",
+     "url": "https://web.archive.org/web/20240602034921/https://crowdo.co.id/financial-report/2023/Financial-Report-01.pdf",
+     "kutipan": "PENDAPATAN 12.709.622.481 REVENUES 22.794.904.680",
+     "tanggal_sumber": "2023-12-31",
+     "jenis": "langsung"
+    },
+    "biaya": {
+     "isi": "Beban administrasi dan umum Rp14.914.593.470 dan beban usaha Rp1.820.935.201 tahun 2023, serta beban pokok pendapatan Rp1.386.215.373 (laporan keuangan 31 Desember 2023)",
+     "url": "https://web.archive.org/web/20240602034921/https://crowdo.co.id/financial-report/2023/Financial-Report-01.pdf",
+     "kutipan": "Beban usaha (1.820.935.201) (14.914.593.470) BEBAN POKOK PENDAPATAN 1.386.215.373",
+     "tanggal_sumber": "2023-12-31",
+     "jenis": "langsung"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Invoice Financing: pokok hutang maksimal Rp2 miliar, jangka waktu 3 bulan (tercantum sama untuk PO Financing dan Working Capital pada RIPLAY)",
+     "url": "https://crowdo.co.id/information/riplay",
+     "kutipan": "Pokok hutang Maks. Rp 2 Miliar Jangka waktu 3 bulan",
+     "tanggal_sumber": "2026-12-02",
+     "jenis": "langsung"
+    }
+   },
+   "masih_kosong": {}
+  },
+  {
+   "merek": "JULO",
+   "perusahaan": "PT JULO Teknologi Finansial",
+   "fakta": {
+    "rencana_sdm": {
+     "isi": "Susunan manajemen tercantum di laman Tim JULO: Harri Suhendra (President Director), Martijn Wieriks (Director), dan Adrianus Hitijahubessy (Commissioner). Jumlah karyawan tidak ditemukan di sumber yang dibuka.",
+     "url": "https://www.julo.co.id/about",
+     "kutipan": "Harri Suhendra PRESIDENT DIRECTOR Martijn Wieriks DIRECTOR Adrianus Hitijahubessy COMMISIONER",
+     "tanggal_sumber": "2026-12-02",
+     "jenis": "disimpulkan"
+    }
+   },
+   "masih_kosong": {
+    "jumlah_karyawan": "Laman about JULO dan cache yang ada tidak memuat jumlah karyawan; pencarian lanjutan tidak dilakukan karena susunan direksi sudah cukup sebagai isian sah."
+   }
+  },
+  {
+   "merek": "cicil",
+   "perusahaan": "PT Cicil Solusi Mitra Teknologi",
+   "fakta": {},
+   "masih_kosong": {
+    "pendapatan": "Dicoba: cache Wayback cicil.co.id (aboutus 2021, about-us 2021, beranda 2021) tanpa angka pendapatan; JawaPos 2025 (penyaluran saja); App Store (izin KEP-20/D.05/2021, tanpa angka keuangan); WebSearch laporan keuangan (tidak ada); wbdaftar PDF cicil.co.id (hanya gambar). Belum ada laporan keuangan publikasi yang terbaca.",
+    "biaya": "Sama seperti pendapatan: tidak ada laporan keuangan atau angka beban yang terbaca dari sumber yang dibuka.",
+    "tenor_dan_plafon": "Dicoba: beranda dan aboutus Wayback 2021 (layanan CICIL Barang, Uang Kuliah, Institusi tanpa angka plafon/tenor); App Store (tanpa plafon); JawaPos 2025 (tanpa plafon); WebSearch (tidak menemukan plafon/tenor). Laman syarat dan faq cicil.co.id menolak (HTTP 400)."
+   }
+  },
+  {
+   "merek": "Cashcepat",
+   "perusahaan": "PT Artha Permata Makmur",
+   "fakta": {},
+   "masih_kosong": {
+    "biaya": "Dicoba: PDF Wayback cashcepat.id (wbdaftar pdf, 0 hasil); syarat dan ketentuan Wayback 2025 (hanya menyebut hak membebankan biaya layanan, tanpa angka beban); AFPI profil; WebSearch laporan keuangan dan beban (tidak ada, hasil hanya lowongan kerja dan App Store). Tidak ada beban penyelenggara yang terbaca."
+   }
+  }
+ ]
+}

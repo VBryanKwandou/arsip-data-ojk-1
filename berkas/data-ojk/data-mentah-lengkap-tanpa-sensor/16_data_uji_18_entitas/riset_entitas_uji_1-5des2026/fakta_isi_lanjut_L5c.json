@@ -1,0 +1,65 @@
+{
+ "dicari_pada": "2026-12-03",
+ "entitas": [
+  {
+   "merek": "Maucash",
+   "perusahaan": "PT Astra Welab Digital Arta",
+   "fakta": {
+    "rencana_gagal_bayar": {
+     "isi": "Perlindungan asuransi jiwa bagi peminjam melalui kode promo (uang pertanggungan Rp10.000.000, masa perlindungan 1 bulan), tercantum di arsip laman Maucash 2021",
+     "url": "https://web.archive.org/web/20210619005829/https://maucash.id/",
+     "kutipan": "maka kamu akan mendapatkan perlindungan asuransi jiwa dengan uang pertanggungan sebesar Rp 10.000.000",
+     "tanggal_sumber": "2021-06-19",
+     "jenis": "langsung"
+    }
+   },
+   "masih_kosong": {
+    "pendapatan": "Wayback maucash.id (2019, 2021), Kontan izin penuh, Katadata, Bisnis.com, pencarian web laporan keuangan PT Astra Welab Digital Arta: tidak ada angka pendapatan atau laporan keuangan; wbpdf maucash.id 2018-2025 kosong.",
+    "biaya": "Sama seperti pendapatan: tidak ada angka beban di arsip dan hasil pencarian; wbpdf kosong.",
+    "calon_pelanggan_awal": "Kontan (izin penuh): hanya 'diunduh lebih dari 1 juta pengguna' dan jumlah pinjaman diproses, tanpa sasaran awal yang dinyatakan; Wayback 2019 dan 2021 tidak menyebut sasaran pengguna awal."
+   }
+  },
+  {
+   "merek": "UangTeman",
+   "perusahaan": "PT Digital Alpha Indonesia",
+   "fakta": {
+    "rencana_sdm": {
+     "isi": "Susunan direksi berdasarkan Akta No.06/2018: Muhammad Aidil bin Zulkifli sebagai Presiden Direktur dan Jefrey Joey sebagai Direktur; dewan komisaris dipimpin Chandra Tjan sebagai Komisaris Utama",
+     "url": "https://web.archive.org/web/20190722210344/https://uangteman.com/about",
+     "kutipan": "Muhammad Aidil bin Zulkifli - Presiden Direktur",
+     "tanggal_sumber": "2019-07-22",
+     "jenis": "langsung"
+    }
+   },
+   "masih_kosong": {
+    "pendapatan": "Arsip uangteman.com 2019 (beranda, about, affiliate, investor): hanya menu 'Biaya' tanpa isi angka; tidak ada laporan keuangan di wbpdf uangteman.com 2018-2025 (kosong).",
+    "biaya": "Tidak ada angka beban di arsip uangteman.com maupun pencarian web; wbpdf kosong."
+   }
+  },
+  {
+   "merek": "Jembatan Emas",
+   "perusahaan": "PT Akur Dana Abadi",
+   "fakta": {},
+   "masih_kosong": {
+    "biaya": "Arsip jembatanemas.id 2019 dan 2022 (kebijakan privasi, kontak, beranda, ketentuan) tidak memuat beban; Biaya Platform 4% sampai 6% di arsip 2022 adalah pendapatan, bukan beban; wbpdf kosong; WebSearch hanya menemukan pencabutan izin dan tidak ada laporan keuangan."
+   }
+  },
+  {
+   "merek": "Ringan",
+   "perusahaan": "PT Ringan Teknologi Indonesia",
+   "fakta": {},
+   "masih_kosong": {
+    "biaya": "Arsip ringan.co.id dan artikel Youngster (beban sekitar 100 karyawan dan struktur biaya, tanpa angka beban); wbpdf ringan.co.id kosong; WebSearch tidak menemukan situs ringan.co.id maupun laporan keuangan.",
+    "rencana_data": "Dibuang audit agen utama 3 Des 2026: kutipan berasal dari kebijakan privasi duwitmu.com, bukan Ringan. "
+   }
+  },
+  {
+   "merek": "Crowde",
+   "perusahaan": "PT Crowde Membangun Bangsa",
+   "fakta": {},
+   "masih_kosong": {
+    "biaya": "Arsip crowde.co 2021 (beranda, help, privasi, our story) dan jurnal IPB (service charge 5 persen = pendapatan): tidak ada angka beban; wbpdf crowde.co kosong."
+   }
+  }
+ ]
+}

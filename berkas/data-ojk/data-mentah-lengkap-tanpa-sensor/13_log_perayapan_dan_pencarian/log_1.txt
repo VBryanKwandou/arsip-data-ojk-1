@@ -1,0 +1,16 @@
+sumber 549 bagian 137
+0 G001__live_03.txt cetak 0.97
+10 G017__tentang_kami.txt cetak 0.99
+20 S005_pt_indonesia_fintopia_technology.txt cetak 0.01
+30 S014__live_10.txt cetak 0.81
+40 S019__r3_dok_lk_2.txt asli
+50 S024__live_pdf_03.txt asli
+60 S031__live_04.txt cetak 0.98
+70 S037__live_02.txt cetak 0.59
+80 S046__live_01.txt cetak 0.96
+90 S053__live_02.txt cetak 0.96
+100 S060__live_03.txt cetak 0.94
+110 S069__live_11.txt cetak 1.0
+120 S077__live_07.txt cetak 0.97
+130 S086__live_02.txt cetak 0.97
+SELESAI 1/4 137 asli 15 cetak 121 teks 137

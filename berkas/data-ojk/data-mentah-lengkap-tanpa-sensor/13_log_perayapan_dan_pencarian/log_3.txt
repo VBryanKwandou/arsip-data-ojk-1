@@ -1,0 +1,16 @@
+sumber 549 bagian 137
+0 G003__blog_pinjaman_pahami_risiko_untuk_menjadi_pendana_.txt cetak 0.99
+10 G019__contact_us.txt cetak 0.96
+20 S007__live_01.txt cetak 0.67
+30 S014__live_15.txt cetak 0.98
+40 S019__riplay_html.txt cetak 0.98
+50 S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt cetak 0.99
+60 S031__live_06.txt cetak 1.0
+70 S037__live_06.txt cetak 0.99
+80 S046__live_05.txt cetak 0.98
+90 S053__live_09.txt cetak 0.99
+100 S060__tambahan_3.txt cetak 0.04
+110 S070__live_01.txt cetak 0.82
+120 S077__live_pdf_02.txt asli
+130 S086__live_04.txt cetak 0.99
+SELESAI 3/4 137 asli 8 cetak 128 teks 137

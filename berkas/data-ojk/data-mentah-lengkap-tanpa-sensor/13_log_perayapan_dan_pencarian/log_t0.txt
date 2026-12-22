@@ -1,0 +1,11 @@
+sumber 1820 bagian 455
+110 S010__live_pdf_04_ocr.txt asli
+170 S022__live_pdf_01_ocr.txt asli
+220 S035__p2_wb_20191020_tentang_kami.txt cetak 0.73
+230 S037__r3_dok_tahunan_1_ocr.txt asli
+310 S059__live_pdf_05_ocr.txt asli
+400 S087__p2_lk_2025.txt asli
+420 X008_pt_bole_cicil_indonesia.txt cetak 0.94
+440 X029__p2_ojk_terdaftar_feb2019.txt asli
+450 X040__p2_wb_20210612_blog_fintech_terdaftar.txt cetak 0.98
+SELESAI 0/4 424 asli 86 cetak 337 teks 424

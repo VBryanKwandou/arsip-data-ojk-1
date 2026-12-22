@@ -1,0 +1,207 @@
+{
+ "dicari_pada": "2026-12-02",
+ "entitas": [
+  {
+   "merek": "Ringan",
+   "perusahaan": "PT Ringan Teknologi Indonesia",
+   "fakta": {
+    "produk": {
+     "isi": "Kredit multiguna: pinjaman tanpa jaminan yang bersifat multiguna",
+     "url": "https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna",
+     "kutipan": "Produk utamanya berupa pinjaman tanpa jaminan yang bersifat multiguna",
+     "tanggal_sumber": "tidak tercantum",
+     "jenis": "langsung"
+    },
+    "segmen": {
+     "isi": "Warga negara Indonesia berusia 21 sampai 55 tahun dengan penghasilan minimal Rp4 juta selama 3 bulan, atau pengusaha dengan usaha berjalan minimal 1 tahun",
+     "url": "https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna",
+     "kutipan": "Merupakan WNI (Warga Negara Indonesia), dan berusia 21 - 55 tahun",
+     "tanggal_sumber": "tidak tercantum",
+     "jenis": "langsung"
+    },
+    "wilayah": {
+     "isi": "Jabodetabek (syarat pengajuan memakai KTP Jabodetabek)",
+     "url": "https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna",
+     "kutipan": "Ber-KTP Jabodetabek",
+     "tanggal_sumber": "tidak tercantum",
+     "jenis": "langsung"
+    },
+    "saluran": {
+     "isi": "Aplikasi Ringan di Google Play dan App Store, daftar dengan nomor ponsel lalu lengkapi data dan verifikasi identitas",
+     "url": "https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna",
+     "kutipan": "Unduh aplikasi Ringan di PlayStore atau AppStore.",
+     "tanggal_sumber": "tidak tercantum",
+     "jenis": "langsung"
+    },
+    "jenis_pendanaan": {
+     "isi": "Campuran: kredit multiguna tanpa batasan tujuan (konsumtif); sejak September 2021 juga RinganKTA untuk UMKM (produktif, menurut youngster.id)",
+     "url": "https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna",
+     "kutipan": "tanpa terbatas tujuan tertentu saja",
+     "tanggal_sumber": "tidak tercantum",
+     "jenis": "langsung"
+    },
+    "pendapatan": {
+     "isi": "Pendapatan dari bunga pinjaman, mulai 0,05 persen per hari menurut laman pemasaran",
+     "url": "https://duwitmu.com/product-comparison/pinjaman-online/ringan",
+     "kutipan": "dengan bunga hanya 0,05% per hari",
+     "tanggal_sumber": "tidak tercantum",
+     "jenis": "langsung"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Penilaian kelayakan kredit berbasis kecerdasan buatan bersama OneConnect (kemitraan Agustus 2021), ditambah analisis dan mitigasi risiko yang kuat terutama kelayakan pinjaman konsumen",
+     "url": "https://youngster.id/news/features-news/kenapa-fintech-ringan-memilih-tutup-saat-masih-solven/",
+     "kutipan": "penilaian kelayakan kredit berbasis kecerdasan buatan",
+     "tanggal_sumber": "2021-08",
+     "jenis": "langsung"
+    },
+    "modal_disetor": {
+     "isi": "Paling sedikit Rp2,5 miliar (syarat izin POJK 77/POJK.01/2016 saat permohonan izin; izin KEP-65/D.05/2021 tanggal 2 Agustus 2021)",
+     "url": "https://duwitmu.com/product-comparison/pinjaman-online/ringan",
+     "kutipan": "PT Ringan Teknologi Indonesia telah memperoleh perizinan dari Otoritas Jasa Keuangan (SK) [KEP-65/D.05/2021]",
+     "tanggal_sumber": "2021-08-02",
+     "jenis": "disimpulkan"
+    },
+    "rencana_sdm": {
+     "isi": "CEO dan Presiden Direktur Yudhono Rawis (2021); komisaris Eveline Shinta Hutajulu (menurut Kontan)",
+     "url": "https://youngster.id/news/features-news/kenapa-fintech-ringan-memilih-tutup-saat-masih-solven/",
+     "kutipan": "CEO dan Presiden Direktur RINGAN, Yudhono Rawis",
+     "tanggal_sumber": "2021",
+     "jenis": "langsung"
+    },
+    "layanan": {
+     "isi": "Daring melalui aplikasi; kantor luring di Sequis Center Lt. 2 Unit 2-08, Jl. Jend. Sudirman No. 71, Jakarta Selatan",
+     "url": "https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna",
+     "kutipan": "berkantor offline di Sequis Center, Lt. 2 Unit 2-08",
+     "tanggal_sumber": "tidak tercantum",
+     "jenis": "langsung"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Sasaran awal: siapa pun yang membutuhkan dana tunai tanpa batasan profesi atau latar belakang",
+     "url": "https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna",
+     "kutipan": "boleh diakses oleh siapa pun, tanpa batasan profesi",
+     "tanggal_sumber": "tidak tercantum",
+     "jenis": "langsung"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Limit pinjaman hingga Rp20 juta dengan metode kredit atau cicilan hingga 12 bulan",
+     "url": "https://duwitmu.com/product-comparison/pinjaman-online/ringan",
+     "kutipan": "limit hingga Rp20.000.000 dengan metode kredit atau cicilan hingga 12 bulan",
+     "tanggal_sumber": "tidak tercantum",
+     "jenis": "langsung"
+    }
+   },
+   "masih_kosong": {
+    "biaya": "Dicoba: AFPI, duwitmu, youngster.id, Kontan, pencarian web. Hanya bunga yang ditemukan, tidak ada daftar biaya atau provisi.",
+    "rencana_data": "Dicoba: ringan.co.id (situs SPA, arsip Wayback hanya memuat judul), pencarian kebijakan privasi (hanya sumber pihak ketiga, tidak dipakai sebagai fakta)."
+   }
+  },
+  {
+   "merek": "Danamas",
+   "perusahaan": "PT Pasar Dana Pinjaman",
+   "fakta": {
+    "saluran": {
+     "isi": "Aplikasi Danamas (unduh gratis) dan situs web",
+     "url": "https://web.archive.org/web/20181114183325/https://danamas.co.id/web/HomeAction_home.action",
+     "kutipan": "Download GRATIS Aplikasinya",
+     "tanggal_sumber": "2018-11-14",
+     "jenis": "langsung"
+    },
+    "pendapatan": {
+     "isi": "Pendapatan usaha tahun 2017 sebesar Rp511.905.760 dari jasa layanan pinjam meminjam uang",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2017.pdf",
+     "kutipan": "PENDAPATAN USAHA 511.905.760",
+     "tanggal_sumber": "2017-12-31",
+     "jenis": "langsung"
+    },
+    "biaya": {
+     "isi": "Beban umum dan administrasi tahun 2017 sebesar Rp845.980.236 (kolom pertama laporan laba rugi pada hasil ekstraksi PDF)",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2017.pdf",
+     "kutipan": "Umum dan administrasi (845.980.236)",
+     "tanggal_sumber": "2017-12-31",
+     "jenis": "langsung"
+    },
+    "modal_disetor": {
+     "isi": "Modal ditempatkan dan disetor penuh Rp5.000.000.000 per 31 Desember 2017 (angka neraca; teks laporan juga menulis 500.000 saham)",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2017.pdf",
+     "kutipan": "Modal ditempatkan dan disetor penuh",
+     "tanggal_sumber": "2017-12-31",
+     "jenis": "langsung"
+    },
+    "rencana_sdm": {
+     "isi": "Dewan Komisaris: Komisaris Utama Indra Widjaja dan Komisaris Doddy Susanto. Direksi: Direktur Utama Dani Lihardja, Direktur Budiyanto Suteno, dan Direktur Antonius Widjaja. Karyawan 19 orang per 31 Desember 2017",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2017.pdf",
+     "kutipan": "19 orang dan 5 orang",
+     "tanggal_sumber": "2017-12-31",
+     "jenis": "langsung"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Pelaku usaha penerima pinjaman modal kerja mulai Rp500.000; sisi pemberi dana pada produk pendanaan kepada reseller pulsa",
+     "url": "https://web.archive.org/web/20181114183325/https://danamas.co.id/web/HomeAction_home.action",
+     "kutipan": "Pinjaman modal kerja mulai dari Rp. 500,000",
+     "tanggal_sumber": "2018-11-14",
+     "jenis": "langsung"
+    }
+   },
+   "masih_kosong": {}
+  },
+  {
+   "merek": "KlikCair",
+   "perusahaan": "PT Klikcair Magga Jaya",
+   "fakta": {
+    "pendapatan": {
+     "isi": "Bunga pinjaman harian 0,013 persen (contoh: bunga Rp62.400 pada pinjaman Rp4.000.000 selama 120 hari) ditambah biaya layanan (service fee)",
+     "url": "https://play.google.com/store/apps/details?id=com.klikcairapp&hl=en_US",
+     "kutipan": "Total interest: IDR 4,000,000",
+     "tanggal_sumber": "2026-12-02",
+     "jenis": "langsung"
+    },
+    "biaya": {
+     "isi": "Biaya layanan (service fee) 0,067 persen per hari, contoh Rp321.600 untuk pinjaman Rp4.000.000 selama 120 hari",
+     "url": "https://play.google.com/store/apps/details?id=com.klikcairapp&hl=en_US",
+     "kutipan": "Total service fee: IDR 4,000,000",
+     "tanggal_sumber": "2026-12-02",
+     "jenis": "langsung"
+    },
+    "modal_disetor": {
+     "isi": "Paling sedikit Rp2,5 miliar (syarat izin POJK 77/POJK.01/2016; izin KEP-103/D.05/2021, tanggal 17 September 2021 menurut sumber pihak ketiga)",
+     "url": "https://klikcair.com/riplay",
+     "kutipan": "Surat Keputusan Anggota Dewan Komisioner Otoritas Jasa Keuangan Nomor: KEP-103/D.05/2021",
+     "tanggal_sumber": "2021-09-17",
+     "jenis": "disimpulkan"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Jumlah pinjaman Rp400.000 sampai Rp80.000.000; tenor minimum 91 hari dan maksimum 365 hari (listing App Store saat diakses, bukan keadaan awal)",
+     "url": "https://apps.apple.com/id/app/klikcair-pinjaman-daring/id1603261831",
+     "kutipan": "Tenor Pinjaman: Minimum 91 hari, maksimum 365 hari",
+     "tanggal_sumber": "2026-12-02",
+     "jenis": "langsung"
+    }
+   },
+   "masih_kosong": {}
+  },
+  {
+   "merek": "Crowde",
+   "perusahaan": "PT Crowde Membangun Bangsa",
+   "fakta": {
+    "pendapatan": {
+     "isi": "Service charge sebesar 5 persen pada setiap pinjaman (data 2020, dilaporkan jurnal IPB 2021)",
+     "url": "https://journal.ipb.ac.id/index.php/fagb/article/download/31953/22273/",
+     "kutipan": "service charge sebesar 5 persen pada setiap pinjaman",
+     "tanggal_sumber": "2021-09",
+     "jenis": "langsung"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Pembiayaan modal usaha hingga Rp100 juta per petani; bunga mulai 6 persen per siklus (lama siklus tidak disebut)",
+     "url": "https://web.archive.org/web/20210116174601/https://www.crowde.co/",
+     "kutipan": "Suku Bunga mulai dari 6% Per Siklus",
+     "tanggal_sumber": "2021-01-16",
+     "jenis": "langsung"
+    }
+   },
+   "masih_kosong": {
+    "biaya": "Dicoba: jurnal IPB (Tabel 4 struktur biaya, hasil ekstraksi PDF tidak utuh sehingga persentasenya tidak dapat dipastikan), arsip crowde.co 2021.",
+    "modal_disetor": "Dicoba: arsip crowde.co, pengumuman pencabutan OJK, pencarian laporan keuangan (tidak ditemukan). Tanggal izin 17 September 2021 hanya dari sumber pihak ketiga dan nomor izin di pengumuman OJK (KEP-102/D.05/2025) tidak konsisten, sehingga fallback POJK tidak diterapkan."
+   }
+  }
+ ]
+}

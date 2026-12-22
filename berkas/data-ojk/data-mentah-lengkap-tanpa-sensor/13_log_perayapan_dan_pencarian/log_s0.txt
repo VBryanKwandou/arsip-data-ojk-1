@@ -1,0 +1,27 @@
+sumber 1558 bagian 390
+0 A001__faq_kategori_koinp2p.txt cetak 0.99
+10 G003__blog_pinjaman_syarat_dan_ketentuan_penggunaan_expe.txt cetak 0.81
+20 G006__live_03.txt cetak 0.87
+30 G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt cetak 0.98
+70 S003__live_03.txt cetak 0.16
+90 S008__live_05.txt cetak 0.89
+100 S010__live_10.txt cetak 0.69
+110 S013__live_02.txt cetak 0.92
+120 S015__live_09.txt cetak 0.92
+130 S017__live_02.txt cetak 0.96
+150 S021__live_01.txt cetak 0.24
+160 S023__live_09.txt cetak 0.95
+190 S032__p2_live_laporan_keuangan.txt cetak 0.72
+200 S034__live_pdf_05.txt asli
+210 S037__live_05.txt cetak 0.62
+220 S042__live_04.txt cetak 0.99
+240 S048__live_09.txt cetak 0.97
+270 S055__live_05.txt cetak 0.68
+280 S059__live_pdf_03.txt asli
+300 S064__live_pdf_03.txt asli
+330 S076__live_09.txt cetak 0.58
+350 S083__live_06.txt cetak 0.11
+360 S087__live_07.txt cetak 0.88
+370 S090__live_01.txt cetak 0.87
+380 X023__blog_cara_mengatur_keuangan_untuk_usaha_kecil_mene.txt cetak 0.98
+SELESAI 0/4 358 asli 58 cetak 300 teks 358

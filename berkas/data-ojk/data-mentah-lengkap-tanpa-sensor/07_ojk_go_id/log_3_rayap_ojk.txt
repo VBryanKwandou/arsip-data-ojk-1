@@ -1,0 +1,87 @@
+daftar hlm 1 baru 10
+daftar hlm 2 baru 10
+daftar hlm 3 baru 10
+daftar hlm 4 baru 10
+daftar hlm 5 baru 10
+daftar hlm 6 baru 10
+daftar hlm 7 baru 10
+daftar hlm 8 baru 8
+0 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi Agustus 2026
+1 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi Juli 2026
+2 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi Juni 2026
+3 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI) Mei 20
+4 1 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 2 April 2026
+5 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 31 Maret 2026
+6 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 2 Maret 2026
+7 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 28 Februari 202
+8 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 13 Februari 202
+9 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 31 Januari 2026
+10 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 31 Desember 202
+11 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 30 November 202
+12 1 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 7 November 2025
+13 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 31 Oktober 2025
+14 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi Per 31 Agustus 
+15 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi Per 30 Septembe
+16 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi Per 31 Juli 202
+17 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 22 Juli 2025
+18 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 31 Mei 2025
+19 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi Per 30 Juni 202
+20 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 30 April 2025
+21 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 24 April 2025
+22 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 31 Maret 2025
+23 0 Direktori Layanan Pendanaan Bersama Berbasis Teknologi Informasi 28 Februari 202
+24 0 Penyelenggara Fintech Lending Berizin di OJK per 31 Januari 2025
+25 0 Penyelenggara Fintech Lending Berizin di OJK per 31 Desember 2024
+26 0 Penyelenggara Fintech Lending Berizin di OJK per 29 Oktober 2024
+27 0 Penyelenggara Fintech Lending Berizin di OJK per 21 Oktober 2024
+28 0 Penyelenggara Fintech Lending Berizin di OJK per 27 September 2024
+29 0 Penyelenggara Fintech Lending Berizin di OJK per 12 Juli 2024
+30 0 Penyelenggara Fintech Lending Berizin di OJK per 31 Mei 2024
+31 0 Penyelenggara Fintech Lending Berizin di OJK per 9 Oktober 2023
+32 0 Penyelenggara Fintech Lending Berizin di OJK per 21 Agustus 2023
+33 0 Penyelenggara Fintech Lending Berizin di OJK per 9 Maret 2023
+34 0 Penyelenggara Fintech Lending Berizin di OJK per 20 Januari 2023
+35 0 Penyelenggara Fintech Lending Berizin di OJK per 5 Januari 2023
+36 0 Penyelenggara Fintech Lending Berizin di OJK per 22 April 2022
+37 1 Penyelenggara Fintech Lending Berizin di OJK per 2 Maret 2022
+38 1 Penyelenggara Fintech Lending Berizin di OJK per 3 Januari 2022
+39 0 Penyelenggara Fintech Lending Berizin di OJK per 17 November 2021
+40 0 Penyelenggara Fintech Lending Berizin di OJK per 2 November 2021
+41 1 Penyelenggara Fintech Lending Berizin di OJK per 25 Oktober 2021
+42 1 Penyelenggara Fintech Lending Berizin di OJK per 6 Oktober 2021
+43 1 Penyelenggara Fintech Lending Berizin di OJK per 8 September 2021
+44 1 Penyelenggara Fintech Lending Berizin di OJK per 2 September 2021
+45 1 Penyelenggara Fintech Lending Berizin di OJK per 25 Agustus 2021
+46 1 Penyelenggara Fintech Lending Berizin di OJK per 27 Juli 2021
+47 1 Penyelenggara Fintech Lending Berizin di OJK per 29 Juni 2021
+48 1 Penyelenggara Fintech Lending Berizin di OJK per 10 Juni 2021
+49 1 Penyelenggara Fintech Lending Berizin di OJK per 24 Mei 2021
+50 1 Penyelenggara Fintech Lending Berizin di OJK per 4 Mei 2021
+51 0 Penyelenggara Fintech Lending Berizin di OJK per 21 April 2021
+52 0 Penyelenggara Fintech Lending Berizin di OJK per 6 April 2021
+53 1 Penyelenggara Fintech Lending Berizin di OJK per 30 Maret 2021
+54 0 Penyelenggara Fintech Lending Berizin di OJK per 16 Maret 2021
+55 0 Penyelenggara Fintech Lending Berizin di OJK per 23 Februari 2021
+56 1 Penyelenggara Fintech Lending Berizin di OJK per 22 Januari 2021
+57 0 Penyelenggara Fintech Lending Berizin di OJK per 10 Januari 2021
+58 0 Penyelenggara Fintech Lending Berizin di OJK per 28 Desember 2020
+59 1 Penyelenggara Fintech Lending Berizin di OJK per 22 Desember 2020
+60 1 Penyelenggara Fintech Lending Berizin di OJK per 15 Desember 2020
+61 1 Penyelenggara Fintech Lending Berizin di OJK per 7 Desember 2020
+62 1 Penyelenggara Fintech Lending Berizin di OJK per 5 November 2020
+63 1 Penyelenggara Fintech Lending Berizin di OJK per 14 Oktober 2020
+64 1 Penyelenggara Fintech Lending Berizin di OJK per 14 Agustus 2020
+65 0 Penyelenggara Fintech Lending Berizin di OJK per 5 Agustus 2020
+66 1 Penyelenggara Fintech Terdaftar dan Berizin di OJK per 29 Juni 2020
+67 1 Penyelenggara Fintech Terdaftar dan Berizin di OJK per 11 Juni 2020
+68 0 Checklist Perubahan Kepemilikan Fintech Lending per April 2020
+69 0 Penyelenggara Fintech Terdaftar dan Berizin di OJK per 27 Mei 2020
+70 0 Direktori Fintech (Peer To Peer Lending) per Maret 2020
+71 0 Direktori Fintech (Peer To Peer Lending) per Februari 2020
+72 0 Direktori Fintech (Peer To Peer Lending) per Januari 2020
+73 1 Penyelenggara Fintech Terdaftar dan Berizin di OJK per 19 Februari 2020
+74 0 Penyelenggara Fintech Terdaftar dan Berizin di OJK per 20 Desember 2019
+75 0 Perubahan Checklist Pendaftaran Fintech Lending Per Januari 2020
+76 0 Statistik Fintech Lending Periode November 2019
+77 0 Direktori Fintech (Peer To Peer Lending) per Juni 2018
+SELESAI 78

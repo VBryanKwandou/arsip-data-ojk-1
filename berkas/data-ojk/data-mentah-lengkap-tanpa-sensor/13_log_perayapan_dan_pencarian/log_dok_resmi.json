@@ -1,0 +1,2069 @@
+{
+ "S001": {
+  "domain": "cashcepat.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S002": {
+  "domain": "restock.id",
+  "dokumen": [
+   {
+    "url": "https://restock.id/financial-report-download/LaporanKeuanganRestockID-20230711222533045251.pdf",
+    "ts": "20230921154857",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S002/lk_20230921_LaporanKeuanganRestockID-20230711222533045251.pdf",
+    "teks": "S002__r3_dok_lk_1.txt",
+    "halaman": 0,
+    "karakter": 0,
+    "ukuran": 1048576
+   },
+   {
+    "url": "https://restock.id/financial-report-download/LaporanKeuanganRestockID-20220509165347025110.pdf",
+    "ts": "20220930155529",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S002/lk_20220930_LaporanKeuanganRestockID-20220509165347025110.pdf",
+    "teks": "S002__r3_dok_lk_2.txt",
+    "halaman": 4,
+    "karakter": 5311,
+    "ukuran": 457798
+   },
+   {
+    "url": "https://restock.id/financial-report-download/LaporanKeuanganRestockID-20220509165414163930.pdf",
+    "ts": "20220930162650",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S002/lk_20220930_LaporanKeuanganRestockID-20220509165414163930.pdf",
+    "teks": "S002__r3_dok_lk_3.txt",
+    "halaman": 0,
+    "karakter": 0,
+    "ukuran": 1048576
+   },
+   {
+    "url": "https://restock.id/files/public/riplay-restock-id-lender.pdf",
+    "ts": "20260513183224",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S002/riplay_20260513_riplay-restock-id-lender.pdf",
+    "teks": "S002__r3_dok_riplay_4.txt",
+    "halaman": 4,
+    "karakter": 7195,
+    "ukuran": 178886
+   },
+   {
+    "url": "https://restock.id/files/public/riplay-restock-id-inventory-financing-borrower.pdf",
+    "ts": "20260513184421",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S002/riplay_20260513_riplay-restock-id-inventory-financing-borrower.pdf",
+    "teks": "S002__r3_dok_riplay_5.txt",
+    "halaman": 4,
+    "karakter": 7742,
+    "ukuran": 178677
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 12,
+  "kandidat": 10
+ },
+ "S003": {
+  "domain": "cicil.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 7,
+  "kandidat": 0
+ },
+ "S004": {
+  "domain": "duhasyariah.com",
+  "dokumen": [],
+  "selesai": false,
+  "catatan": "CDX gagal (Wayback menolak)"
+ },
+ "S005": {
+  "domain": "easycash.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 4,
+  "kandidat": 0
+ },
+ "S006": {
+  "domain": "ovofinansial.com",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 2,
+  "kandidat": 0
+ },
+ "S007": {
+  "domain": "julo.co.id",
+  "dokumen": [
+   {
+    "url": "https://www.julo.co.id/sites/default/files/pdf/RIPLAY-Umum-Borrower.pdf",
+    "ts": "20260717091330",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S007/riplay_20260717_RIPLAY-Umum-Borrower.pdf",
+    "teks": "S007__r3_dok_riplay_1.txt",
+    "halaman": 2,
+    "karakter": 4819,
+    "ukuran": 202615
+   },
+   {
+    "url": "https://www.julo.co.id/sites/default/files/pdf/%5BVersi%202%5D%20JULO%20-%20RIPLAY%20Umum.pdf",
+    "ts": "20251005132652",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S007/riplay_20251005__Versi_2_JULO_-_RIPLAY_Umum.pdf",
+    "teks": "S007__r3_dok_riplay_2.txt",
+    "halaman": 1,
+    "karakter": 6275,
+    "ukuran": 169263
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 5,
+  "kandidat": 5
+ },
+ "S008": {
+  "domain": "klikcair.com",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S009": {
+  "domain": "crowdo.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 14,
+  "kandidat": 0
+ },
+ "S010": {
+  "domain": "danamas.co.id",
+  "dokumen": [
+   {
+    "url": "https://danamas.co.id/assets1/pdf/Laporan%20Tahunan%202021.pdf",
+    "ts": "20250909041604",
+    "jenis": "tahunan",
+    "pdf": "dokumen_resmi/S010/tahunan_20250909_Laporan_Tahunan_2021.pdf",
+    "teks": "S010__r3_dok_tahunan_1.txt",
+    "halaman": 40,
+    "karakter": 118380,
+    "ukuran": 1969646
+   },
+   {
+    "url": "https://danamas.co.id/assets1/pdf/Laporan%20Tahunan%202020.pdf",
+    "ts": "20251121190153",
+    "jenis": "tahunan",
+    "pdf": "dokumen_resmi/S010/tahunan_20251121_Laporan_Tahunan_2020.pdf",
+    "teks": "S010__r3_dok_tahunan_2.txt",
+    "halaman": 81,
+    "karakter": 138643,
+    "ukuran": 9766052
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 6,
+  "kandidat": 4
+ },
+ "S011": {
+  "domain": "gradana.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S012": {
+  "domain": "rupiahcepat.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 4,
+  "kandidat": 0
+ },
+ "S013": {
+  "domain": "papitupisyariah.com",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S014": {
+  "domain": "modalku.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S015": {
+  "domain": "kredifazz.id",
+  "dokumen": [
+   {
+    "url": "https://kredifazz.id/docs/id/riplay-kredifazz.pdf",
+    "ts": "20240909141806",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S015/riplay_20240909_riplay-kredifazz.pdf",
+    "teks": "S015__r3_dok_riplay_1.txt",
+    "halaman": 3,
+    "karakter": 5509,
+    "ukuran": 116931
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 14,
+  "kandidat": 1
+ },
+ "S016": {
+  "domain": "ivoji.id",
+  "dokumen": [
+   {
+    "url": "https://ivoji.id/download/pdf/laporan_keuangan_ivoji_2024.pdf",
+    "ts": "20251109074913",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S016/lk_20251109_laporan_keuangan_ivoji_2024.pdf",
+    "teks": "S016__r3_dok_lk_1.txt",
+    "halaman": 1,
+    "karakter": 1176,
+    "ukuran": 442815
+   },
+   {
+    "url": "https://ivoji.id/download/pdf/laporan_keuangan_ivoji_2023.pdf",
+    "ts": "20250326115533",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S016/lk_20250326_laporan_keuangan_ivoji_2023.pdf",
+    "teks": "S016__r3_dok_lk_2.txt",
+    "halaman": 1,
+    "karakter": 1156,
+    "ukuran": 444962
+   },
+   {
+    "url": "https://ivoji.id/download/pdf/laporan_keuangan_ivoji_2022.pdf",
+    "ts": "20250326113651",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S016/lk_20250326_laporan_keuangan_ivoji_2022.pdf",
+    "teks": "S016__r3_dok_lk_3.txt",
+    "halaman": 1,
+    "karakter": 1088,
+    "ukuran": 442291
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 10,
+  "kandidat": 8
+ },
+ "S017": {
+  "domain": "singa.id",
+  "dokumen": [
+   {
+    "url": "https://www.singa.id/wp-content/uploads/2026/02/RIPLAY-SINGA-FINTECH-2026.pdf",
+    "ts": "20260720124754",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S017/riplay_20260720_RIPLAY-SINGA-FINTECH-2026.pdf",
+    "teks": "S017__r3_dok_riplay_1.txt",
+    "halaman": 5,
+    "karakter": 4,
+    "ukuran": 5242880
+   },
+   {
+    "url": "https://www.singa.id/wp-content/uploads/2024/09/RIPLAY-SINGA-FINTECH.pdf",
+    "ts": "20250810012457",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S017/riplay_20250810_RIPLAY-SINGA-FINTECH.pdf",
+    "teks": "S017__r3_dok_riplay_2.txt",
+    "halaman": 4,
+    "karakter": 3,
+    "ukuran": 4869267
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 5,
+  "kandidat": 4
+ },
+ "S018": {
+  "domain": "edufund.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 4,
+  "kandidat": 0
+ },
+ "S019": {
+  "domain": "indosaku.id",
+  "dokumen": [
+   {
+    "url": "https://www.indosaku.id/assets/laporan%20keuangan/Laporan%20Keuangan%20Indosaku%202025.pdf",
+    "ts": "20260809165523",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S019/lk_20260809_Laporan_Keuangan_Indosaku_2025.pdf",
+    "teks": "S019__r3_dok_lk_1.txt",
+    "halaman": 7,
+    "karakter": 7318,
+    "ukuran": 1303026
+   },
+   {
+    "url": "https://indosaku.id/assets/laporan%20keuangan/Laporan%20Keuangan%20PT.%20Sens%20Teknologi%20Indonesia%202023.pdf",
+    "ts": "20250519173203",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S019/lk_20250519_Laporan_Keuangan_PT._Sens_Teknologi_Indonesia_2023.pdf",
+    "teks": "S019__r3_dok_lk_2.txt",
+    "halaman": 45,
+    "karakter": 139753,
+    "ukuran": 5242880
+   },
+   {
+    "url": "https://www.indosaku.id/assets/laporan%20keuangan/Laporan%20Keuangan%20PT.%20Sens%20Teknologi%20Indonesia%202023.pdf",
+    "ts": "20241127014743",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S019/lk_20241127_Laporan_Keuangan_PT._Sens_Teknologi_Indonesia_2023.pdf",
+    "teks": "S019__r3_dok_lk_3.txt",
+    "halaman": 45,
+    "karakter": 139760,
+    "ukuran": 13280953
+   },
+   {
+    "url": "https://www.indosaku.id/assets/documents/riplay.pdf",
+    "ts": "20260809155433",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S019/riplay_20260809_riplay.pdf",
+    "teks": "S019__r3_dok_riplay_4.txt",
+    "halaman": 8,
+    "karakter": 3083,
+    "ukuran": 5242880
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 15,
+  "kandidat": 6
+ },
+ "S020": {
+  "domain": "adapundi.com",
+  "dokumen": [
+   {
+    "url": "https://assets.adapundi.com/adapundi/file/Pernyataan-Keuangan-2024.pdf",
+    "ts": "20260420000339",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S020/lk_20260420_Pernyataan-Keuangan-2024.pdf",
+    "teks": "S020__r3_dok_lk_1.txt",
+    "halaman": 9,
+    "karakter": 3281,
+    "ukuran": 2744153
+   },
+   {
+    "url": "https://assets.adapundi.com/adapundi/file/Pernyataan-Keuangan-2023.pdf",
+    "ts": "20260419231309",
+    "status": "gagal/bukan PDF"
+   },
+   {
+    "url": "https://assets.adapundi.com/adapundi/file/Pernyataan-Keuangan-2022.pdf",
+    "ts": "20260420002015",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S020/lk_20260420_Pernyataan-Keuangan-2022.pdf",
+    "teks": "S020__r3_dok_lk_2.txt",
+    "halaman": 9,
+    "karakter": 7053,
+    "ukuran": 3808913
+   },
+   {
+    "url": "https://assets.adapundi.com/adapundi/file/riplay.pdf",
+    "ts": "20260519011423",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S020/riplay_20260519_riplay.pdf",
+    "teks": "S020__r3_dok_riplay_3.txt",
+    "halaman": 4,
+    "karakter": 5990,
+    "ukuran": 4429704
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 8,
+  "kandidat": 6
+ },
+ "S021": {
+  "domain": "estakapital.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S022": {
+  "domain": "lenteradana.co.id",
+  "dokumen": [
+   {
+    "url": "https://www.lenteradana.co.id/pdf/LaporanKeuanganTahunan_2025.pdf",
+    "ts": "20260618071729",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S022/lk_20260618_LaporanKeuanganTahunan_2025.pdf",
+    "teks": "S022__r3_dok_lk_1.txt",
+    "halaman": 11,
+    "karakter": 5769,
+    "ukuran": 4725635
+   },
+   {
+    "url": "https://www.lenteradana.co.id/pdf/LaporanKeuanganTahunan_2024.pdf",
+    "ts": "20250919131106",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S022/lk_20250919_LaporanKeuanganTahunan_2024.pdf",
+    "teks": "S022__r3_dok_lk_2.txt",
+    "halaman": 9,
+    "karakter": 22324,
+    "ukuran": 530591
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 6,
+  "kandidat": 2
+ },
+ "S023": {
+  "domain": "indofund.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S024": {
+  "domain": "klikkami.co.id",
+  "dokumen": [
+   {
+    "url": "https://www.klikkami.co.id/assets/images/Laporan%20keuangan%202023.pdf",
+    "ts": "20240802131838",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S024/lk_20240802_Laporan_keuangan_2023.pdf",
+    "teks": "S024__r3_dok_lk_1.txt",
+    "halaman": 4,
+    "karakter": 3,
+    "ukuran": 1027190
+   },
+   {
+    "url": "https://www.klikkami.co.id/assets/images/Laporan%20Keuangan.pdf",
+    "ts": "20220817041855",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S024/lk_20220817_Laporan_Keuangan.pdf",
+    "teks": "S024__r3_dok_lk_2.txt",
+    "halaman": 2,
+    "karakter": 4914,
+    "ukuran": 207816
+   },
+   {
+    "url": "https://www.klikkami.co.id/assets/images/Laporan%20Laba%20Rugi.pdf",
+    "ts": "20220817044343",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S024/lk_20220817_Laporan_Laba_Rugi.pdf",
+    "teks": "S024__r3_dok_lk_3.txt",
+    "halaman": 1,
+    "karakter": 2707,
+    "ukuran": 212220
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 5,
+  "kandidat": 3
+ },
+ "S025": {
+  "domain": "ammana.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S026": {
+  "domain": "alamisharia.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 16,
+  "kandidat": 0
+ },
+ "S027": {
+  "domain": "ethis.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S028": {
+  "domain": "klikumkm.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 2,
+  "kandidat": 0
+ },
+ "S029": {
+  "domain": "samir.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S030": {
+  "domain": "akseleran.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 1,
+  "kandidat": 0
+ },
+ "S031": {
+  "domain": "uatas.id",
+  "dokumen": [
+   {
+    "url": "https://www.uatas.id/webOfficial/assets/txt/2023.%20Laporan%20Audit%20-%20UATAS.pdf",
+    "ts": "20250809183412",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S031/lk_20250809_2023._Laporan_Audit_-_UATAS.pdf",
+    "teks": "S031__r3_dok_lk_1.txt",
+    "halaman": 25,
+    "karakter": 55567,
+    "ukuran": 3630121
+   },
+   {
+    "url": "https://uatas.id/webOfficial/assets/txt/2023.%20Laporan%20Audit%20-%20UATAS.pdf",
+    "ts": "20250804113209",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S031/lk_20250804_2023._Laporan_Audit_-_UATAS.pdf",
+    "teks": "S031__r3_dok_lk_2.txt",
+    "halaman": 25,
+    "karakter": 55567,
+    "ukuran": 3630121
+   },
+   {
+    "url": "https://www.uatas.id/webOfficial/assets/txt/2022.%20Laporan%20Audit%20-%20UATAS.pdf",
+    "ts": "20250727054051",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S031/lk_20250727_2022._Laporan_Audit_-_UATAS.pdf",
+    "teks": "S031__r3_dok_lk_3.txt",
+    "halaman": 25,
+    "karakter": 48150,
+    "ukuran": 3172343
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 24,
+  "kandidat": 6
+ },
+ "S032": {
+  "domain": "danain.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 2,
+  "kandidat": 0
+ },
+ "S033": {
+  "domain": "sanders.co.id",
+  "dokumen": [
+   {
+    "url": "https://sanders.co.id/uploads/laporan-keuangan-2021-2022.pdf",
+    "ts": "20240714143209",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S033/lk_20240714_laporan-keuangan-2021-2022.pdf",
+    "teks": "S033__r3_dok_lk_1.txt",
+    "halaman": 14,
+    "karakter": 7409,
+    "ukuran": 2731875
+   },
+   {
+    "url": "https://sanders.co.id/uploads/laporan-keuangan-2020-2021.pdf",
+    "ts": "20220706064209",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S033/lk_20220706_laporan-keuangan-2020-2021.pdf",
+    "teks": "S033__r3_dok_lk_2.txt",
+    "halaman": 0,
+    "karakter": 0,
+    "ukuran": 1048576
+   },
+   {
+    "url": "https://sanders.co.id/uploads/laporan-keuangan-2019-2020.pdf",
+    "ts": "20211127090626",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S033/lk_20211127_laporan-keuangan-2019-2020.pdf",
+    "teks": "S033__r3_dok_lk_3.txt",
+    "halaman": 1,
+    "karakter": 527,
+    "ukuran": 135525
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 3,
+  "kandidat": 3
+ },
+ "S034": {
+  "domain": "danaku.id",
+  "dokumen": [
+   {
+    "url": "https://danaku.id/wp-content/uploads/2025/09/RIPLAY_CashLoan_DANAKU_compressed.pdf",
+    "ts": "20251113161537",
+    "status": "gagal/bukan PDF"
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 1,
+  "kandidat": 1
+ },
+ "S035": {
+  "domain": "lahansikam.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S036": {
+  "domain": "modalrakyat.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 1,
+  "kandidat": 0
+ },
+ "S037": {
+  "domain": "amartha.com",
+  "dokumen": [
+   {
+    "url": "https://content-hub.amartha.com/uploads/Amartha_Sustainability_Report_2025_63e9ed42c7.pdf",
+    "ts": "20260814092155",
+    "jenis": "tahunan",
+    "pdf": "dokumen_resmi/S037/tahunan_20260814_Amartha_Sustainability_Report_2025_63e9ed42c7.pdf",
+    "teks": "S037__r3_dok_tahunan_1.txt",
+    "halaman": 0,
+    "karakter": 0,
+    "ukuran": 5242880
+   },
+   {
+    "url": "https://esg.amartha.com/wp-content/uploads/2024/11/Sustainability-Report-Amartha-2022.pdf",
+    "ts": "20260418033714",
+    "jenis": "tahunan",
+    "pdf": "dokumen_resmi/S037/tahunan_20260418_Sustainability-Report-Amartha-2022.pdf",
+    "teks": "S037__r3_dok_tahunan_2.txt",
+    "halaman": 0,
+    "karakter": 0,
+    "ukuran": 5242880
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 18,
+  "kandidat": 4
+ },
+ "S038": {
+  "domain": "360kredi.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S039": {
+  "domain": "avantee.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S040": {
+  "domain": "indodanafintech.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S041": {
+  "domain": "uangme.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S042": {
+  "domain": "adamodal.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S043": {
+  "domain": "klika2c.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S044": {
+  "domain": "pohondana.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S045": {
+  "domain": "finplus.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 1,
+  "kandidat": 0
+ },
+ "S046": {
+  "domain": "kredito.id",
+  "dokumen": [
+   {
+    "url": "http://kredito.id/official-web/xls/2025%20-%20Publikasi%20FS%20Audited%20-%20PT%20Fintek%20Digital%20Indonesia.pdf",
+    "ts": "20260611220617",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S046/lk_20260611_2025_-_Publikasi_FS_Audited_-_PT_Fintek_Digital_Indonesia.pdf",
+    "teks": "S046__r3_dok_lk_1.txt",
+    "halaman": 10,
+    "karakter": 6606,
+    "ukuran": 5001583
+   },
+   {
+    "url": "http://www.kredito.id/official-web/xls/2025%20-%20Publikasi%20FS%20Audited%20-%20PT%20Fintek%20Digital%20Indonesia.pdf",
+    "ts": "20260609231901",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S046/lk_20260609_2025_-_Publikasi_FS_Audited_-_PT_Fintek_Digital_Indonesia.pdf",
+    "teks": "S046__r3_dok_lk_2.txt",
+    "halaman": 10,
+    "karakter": 6606,
+    "ukuran": 5001583
+   },
+   {
+    "url": "http://kredito.id/official-web/xls/2024%20-%20Publikasi%20FS%20Audited%20-%20PT%20Fintek%20Digital%20Indonesia.pdf",
+    "ts": "20260611223450",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S046/lk_20260611_2024_-_Publikasi_FS_Audited_-_PT_Fintek_Digital_Indonesia.pdf",
+    "teks": "S046__r3_dok_lk_3.txt",
+    "halaman": 10,
+    "karakter": 25678,
+    "ukuran": 1348788
+   },
+   {
+    "url": "http://kredito.id/official-web/xls/Riplay%20Kredito%202026%20(2-05-26).pdf",
+    "ts": "20260814030121",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S046/riplay_20260814_Riplay_Kredito_2026_2-05-26_.pdf",
+    "teks": "S046__r3_dok_riplay_4.txt",
+    "halaman": 5,
+    "karakter": 6844,
+    "ukuran": 1437864
+   },
+   {
+    "url": "http://kredito.id/official-web/xls/Riplay%20Kredito%202026.pdf",
+    "ts": "20260611220524",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S046/riplay_20260611_Riplay_Kredito_2026.pdf",
+    "teks": "S046__r3_dok_riplay_5.txt",
+    "halaman": 5,
+    "karakter": 6844,
+    "ukuran": 1437864
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 14,
+  "kandidat": 14
+ },
+ "S047": {
+  "domain": "tokomodal.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S048": {
+  "domain": "gandengtangan.co.id",
+  "dokumen": [
+   {
+    "url": "https://asset.gandengtangan.co.id/documents/laporan_keuangan_2020.pdf",
+    "ts": "20210805163543",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S048/lk_20210805_laporan_keuangan_2020.pdf",
+    "teks": "S048__r3_dok_lk_1.txt",
+    "halaman": 0,
+    "karakter": 0,
+    "ukuran": 1048576
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 1,
+  "kandidat": 1
+ },
+ "S049": {
+  "domain": "findaya.co.id",
+  "dokumen": [
+   {
+    "url": "https://www.findaya.co.id/docs/financialReports/Summary%20Laporan%20Keuangan%20Audited%202024%20PT%20Mapan%20Global%20Reksa.pdf",
+    "ts": "20250808202813",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S049/lk_20250808_Summary_Laporan_Keuangan_Audited_2024_PT_Mapan_Global_Reksa.pdf",
+    "teks": "S049__r3_dok_lk_1.txt",
+    "halaman": 11,
+    "karakter": 23634,
+    "ukuran": 363039
+   },
+   {
+    "url": "https://www.findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202023%20%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
+    "ts": "20241223173342",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S049/lk_20241223_Laporan_Keuangan_Tahunan_2023_Audited_PT_Mapan_Global_Reksa.pdf",
+    "teks": "S049__r3_dok_lk_2.txt",
+    "halaman": 11,
+    "karakter": 6533,
+    "ukuran": 5698007
+   },
+   {
+    "url": "https://findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202023%20%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
+    "ts": "20240831084031",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S049/lk_20240831_Laporan_Keuangan_Tahunan_2023_Audited_PT_Mapan_Global_Reksa.pdf",
+    "teks": "S049__r3_dok_lk_3.txt",
+    "halaman": 11,
+    "karakter": 6533,
+    "ukuran": 5698007
+   },
+   {
+    "url": "https://www.findaya.co.id/docs/riplay/RIPLAY%20-%20GoModal.pdf",
+    "ts": "20250808202351",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S049/riplay_20250808_RIPLAY_-_GoModal.pdf",
+    "teks": "S049__r3_dok_riplay_4.txt",
+    "halaman": 1,
+    "karakter": 0,
+    "ukuran": 1267177
+   },
+   {
+    "url": "https://www.findaya.co.id/docs/riplay/RIPLAY%20-%20Gopay%20Pinjam%20Modal.pdf",
+    "ts": "20241223180319",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S049/riplay_20241223_RIPLAY_-_Gopay_Pinjam_Modal.pdf",
+    "teks": "S049__r3_dok_riplay_5.txt",
+    "halaman": 1,
+    "karakter": 0,
+    "ukuran": 6254703
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 32,
+  "kandidat": 22
+ },
+ "S050": {
+  "domain": "kreditplusteknologi.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S051": {
+  "domain": "invoila.co.id",
+  "dokumen": [
+   {
+    "url": "https://invoila.co.id/Content/invassets/docs/LaporanAuditPTSMF2025.pdf",
+    "ts": "20260607104625",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S051/lk_20260607_LaporanAuditPTSMF2025.pdf",
+    "teks": "S051__r3_dok_lk_1.txt",
+    "halaman": 1,
+    "karakter": 238,
+    "ukuran": 379959
+   },
+   {
+    "url": "http://invoila.co.id/Content/invassets/docs/LaporanAuditPTSMF2023.pdf",
+    "ts": "20241013020738",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S051/lk_20241013_LaporanAuditPTSMF2023.pdf",
+    "teks": "S051__r3_dok_lk_2.txt",
+    "halaman": 1,
+    "karakter": 1093,
+    "ukuran": 72569
+   },
+   {
+    "url": "https://invoila.co.id/Content/invassets/docs/LaporanAuditPTSMF2023.pdf",
+    "ts": "20240707030522",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S051/lk_20240707_LaporanAuditPTSMF2023.pdf",
+    "teks": "S051__r3_dok_lk_3.txt",
+    "halaman": 1,
+    "karakter": 1093,
+    "ukuran": 72569
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 8,
+  "kandidat": 8
+ },
+ "S052": {
+  "domain": "samakita.co.id",
+  "dokumen": [
+   {
+    "url": "https://www.samakita.co.id/files/RIPLAY-SSK.pdf",
+    "ts": "20260309032129",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S052/riplay_20260309_RIPLAY-SSK.pdf",
+    "teks": "S052__r3_dok_riplay_1.txt",
+    "halaman": 9,
+    "karakter": 11173,
+    "ukuran": 4868269
+   },
+   {
+    "url": "https://samakita.co.id/files/RIPLAY-SSK.pdf",
+    "ts": "20250810021334",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S052/riplay_20250810_RIPLAY-SSK.pdf",
+    "teks": "S052__r3_dok_riplay_2.txt",
+    "halaman": 6,
+    "karakter": 7765,
+    "ukuran": 3485808
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 2,
+  "kandidat": 2
+ },
+ "S053": {
+  "domain": "danacita.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S054": {
+  "domain": "fintag.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S055": {
+  "domain": "ukuindo.com",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 1,
+  "kandidat": 0
+ },
+ "S056": {
+  "domain": "kreditpro.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S057": {
+  "domain": "solusi-ku.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S058": {
+  "domain": "danasyariah.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 32,
+  "kandidat": 0
+ },
+ "S059": {
+  "domain": "qazwa.id",
+  "dokumen": [
+   {
+    "url": "https://qazwa.id/documents/FS_PT_Qazwa_2021_Audited_Final.pdf",
+    "ts": "20240605214913",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S059/lk_20240605_FS_PT_Qazwa_2021_Audited_Final.pdf",
+    "teks": "S059__r3_dok_lk_1.txt",
+    "halaman": 21,
+    "karakter": 26792,
+    "ukuran": 1126251
+   },
+   {
+    "url": "https://qazwa.id/public-file/laporan/Laporan_Audit_PT_Qazwa_Tahun_2021.pdf",
+    "ts": "20220702025232",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S059/lk_20220702_Laporan_Audit_PT_Qazwa_Tahun_2021.pdf",
+    "teks": "S059__r3_dok_lk_2.txt",
+    "halaman": 0,
+    "karakter": 0,
+    "ukuran": 1048576
+   },
+   {
+    "url": "https://qazwa.id/documents/Laporan_Audit_Final_PT_Qazwa_Tahun_2020.pdf",
+    "ts": "20240606013304",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S059/lk_20240606_Laporan_Audit_Final_PT_Qazwa_Tahun_2020.pdf",
+    "teks": "S059__r3_dok_lk_3.txt",
+    "halaman": 15,
+    "karakter": 22112,
+    "ukuran": 701410
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 7,
+  "kandidat": 4
+ },
+ "S060": {
+  "domain": "danai.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S061": {
+  "domain": "pinjamwinwin.com",
+  "dokumen": [
+   {
+    "url": "https://pinjamwinwin.com/assets/audited2023.pdf",
+    "ts": "20231211151605",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S061/lk_20231211_audited2023.pdf",
+    "teks": "S061__r3_dok_lk_1.txt",
+    "halaman": 0,
+    "karakter": 0,
+    "ukuran": 1048576
+   },
+   {
+    "url": "https://pinjamwinwin.com/assets/audited2022.pdf",
+    "ts": "20231211153123",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S061/lk_20231211_audited2022.pdf",
+    "teks": "S061__r3_dok_lk_2.txt",
+    "halaman": 0,
+    "karakter": 0,
+    "ukuran": 1048576
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 4,
+  "kandidat": 2
+ },
+ "S062": {
+  "domain": "igrow.asia",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S063": {
+  "domain": "danakredi.com",
+  "dokumen": [
+   {
+    "url": "https://danakredi.com/wp-content/uploads/2026/05/RIPLAY-DANRUP-update-20251126.pdf",
+    "ts": "20260812231153",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S063/riplay_20260812_RIPLAY-DANRUP-update-20251126.pdf",
+    "teks": "S063__r3_dok_riplay_1.txt",
+    "halaman": 4,
+    "karakter": 8406,
+    "ukuran": 346066
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 4,
+  "kandidat": 1
+ },
+ "S064": {
+  "domain": "adakami.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S065": {
+  "domain": "modalnasional.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S066": {
+  "domain": "bantufazz.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S067": {
+  "domain": "pijar.com",
+  "dokumen": [
+   {
+    "url": "https://pijar.com/wp-content/uploads/2026/04/Laporan-Keuangan-Audited-PT-IKI-Karunia-Indonesia-2025.pdf",
+    "ts": "20260720130352",
+    "status": "gagal/bukan PDF"
+   },
+   {
+    "url": "https://pijar.com/wp-content/uploads/2026/02/Laporan-Keuangan-Audited-PT-IKI-Karunia-Indonesia-2024.pdf",
+    "ts": "20260720134042",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S067/lk_20260720_Laporan-Keuangan-Audited-PT-IKI-Karunia-Indonesia-2024.pdf",
+    "teks": "S067__r3_dok_lk_1.txt",
+    "halaman": 55,
+    "karakter": 174034,
+    "ukuran": 1146410
+   },
+   {
+    "url": "https://pijar.com/wp-content/uploads/2026/02/Laporan-Keyangan-Audited-PT-IKI-Karunia-Indonesia-2023.pdf",
+    "ts": "20260720133029",
+    "status": "gagal/bukan PDF"
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 6,
+  "kandidat": 6
+ },
+ "S068": {
+  "domain": "minjem.com",
+  "dokumen": [
+   {
+    "url": "https://minjem.com/wp-content/uploads/2024/07/Report-audited-PT-Fidac-Inovasi-Teknologi-31-Des-2023.pdf",
+    "ts": "20240831204722",
+    "status": "gagal/bukan PDF"
+   },
+   {
+    "url": "https://minjem.com/wp-content/uploads/2023/05/Audited-Financial-Statement-PT.-Fidac-Inovasi-Teknologi-Tbk.-2022.pdf",
+    "ts": "20240706123808",
+    "status": "gagal/bukan PDF"
+   },
+   {
+    "url": "https://minjem.com/wp-content/uploads/2023/05/Audited-Financial-Statement-PT.-Fidac-Inovasi-Teknologi-2021.pdf",
+    "ts": "20240706102531",
+    "status": "gagal/bukan PDF"
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 10,
+  "kandidat": 5
+ },
+ "S069": {
+  "domain": "mekar.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S070": {
+  "domain": "kredinesia.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S071": {
+  "domain": "finmas.co.id",
+  "dokumen": [
+   {
+    "url": "https://www.finmas.co.id/media/editor/oris/Laporan%20Keuangan%20Audited%20-%2031%20Des%202020%20-%20PT%20Oriente%20Mas%20Sejahtera.pdf",
+    "ts": "20220121031431",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S071/lk_20220121_Laporan_Keuangan_Audited_-_31_Des_2020_-_PT_Oriente_Mas_Sejahtera.pdf",
+    "teks": "S071__r3_dok_lk_1.txt",
+    "halaman": 64,
+    "karakter": 236193,
+    "ukuran": 926215
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 2,
+  "kandidat": 1
+ },
+ "S072": {
+  "domain": "asetku.co.id",
+  "dokumen": [
+   {
+    "url": "https://www.asetku.co.id/static/ASETKU_Riplay_Loan-df78b3ac1078173015c9301b33482f3c.pdf",
+    "ts": "20260921022117",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S072/riplay_20260921_ASETKU_Riplay_Loan-df78b3ac1078173015c9301b33482f3c.pdf",
+    "teks": "S072__r3_dok_riplay_1.txt",
+    "halaman": 4,
+    "karakter": 6900,
+    "ukuran": 86641
+   },
+   {
+    "url": "https://www.asetku.co.id/static/ASETKU_Riplay_Loan-b6c0e19b70ebb4658e4fcf5cd7cb587c.pdf",
+    "ts": "20240923221325",
+    "status": "gagal/bukan PDF"
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 12,
+  "kandidat": 3
+ },
+ "S073": {
+  "domain": "pinjamango.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 6,
+  "kandidat": 0
+ },
+ "S074": {
+  "domain": "rpdana.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S075": {
+  "domain": "kreditpintar.com",
+  "dokumen": [
+   {
+    "url": "https://www.kreditpintar.com/Publikasi%20Laporan%20Keuangan%20Audited%20Tahun%202024.pdf",
+    "ts": "20250722054147",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S075/lk_20250722_Publikasi_Laporan_Keuangan_Audited_Tahun_2024.pdf",
+    "teks": "S075__r3_dok_lk_1.txt",
+    "halaman": 7,
+    "karakter": 1475,
+    "ukuran": 2257572
+   },
+   {
+    "url": "https://www.kreditpintar.com/Publikasi%20Laporan%20Keuangan%20Audited%20Tahun%202023.pdf",
+    "ts": "20250105032802",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S075/lk_20250105_Publikasi_Laporan_Keuangan_Audited_Tahun_2023.pdf",
+    "teks": "S075__r3_dok_lk_2.txt",
+    "halaman": 7,
+    "karakter": 5849,
+    "ukuran": 1847097
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 8,
+  "kandidat": 2
+ },
+ "S076": {
+  "domain": "aktivaku.com",
+  "dokumen": [
+   {
+    "url": "https://coba.aktivaku.com/doc/Audited_FS_Aktivaku_FY2020.pdf",
+    "ts": "20220809020804",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S076/lk_20220809_Audited_FS_Aktivaku_FY2020.pdf",
+    "teks": "S076__r3_dok_lk_1.txt",
+    "halaman": 0,
+    "karakter": 0,
+    "ukuran": 1048576
+   },
+   {
+    "url": "https://aktivaku.com/doc/Audited_FS_Aktivaku_FY2020.pdf",
+    "ts": "20211104141932",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S076/lk_20211104_Audited_FS_Aktivaku_FY2020.pdf",
+    "teks": "S076__r3_dok_lk_2.txt",
+    "halaman": 8,
+    "karakter": 7107,
+    "ukuran": 1790349
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 7,
+  "kandidat": 2
+ },
+ "S077": {
+  "domain": "cairin.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S078": {
+  "domain": "dompetkilat.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S079": {
+  "domain": "pinjammodal.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S080": {
+  "domain": "batumbu.id",
+  "dokumen": [
+   {
+    "url": "https://batumbu.id/wp-content/uploads/2023/05/20230502-AUDITED-FS-DEC-22-1.pdf",
+    "ts": "20230529182858",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S080/lk_20230529_20230502-AUDITED-FS-DEC-22-1.pdf",
+    "teks": "S080__r3_dok_lk_1.txt",
+    "halaman": 1,
+    "karakter": 614,
+    "ukuran": 124271
+   },
+   {
+    "url": "https://batumbu.id/wp-content/uploads/2022/05/20220531-AUDITED-FS-DEC-21.pdf",
+    "ts": "20220705192731",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S080/lk_20220705_20220531-AUDITED-FS-DEC-21.pdf",
+    "teks": "S080__r3_dok_lk_2.txt",
+    "halaman": 1,
+    "karakter": 552,
+    "ukuran": 122280
+   },
+   {
+    "url": "https://batumbu.id/wp-content/uploads/2021/08/20210819-AUDITED-FS-DEC-20.pdf",
+    "ts": "20210918071205",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S080/lk_20210918_20210819-AUDITED-FS-DEC-20.pdf",
+    "teks": "S080__r3_dok_lk_3.txt",
+    "halaman": 1,
+    "karakter": 321,
+    "ukuran": 109533
+   },
+   {
+    "url": "https://batumbu.id/RIPLAY-29092025-rev1.pdf",
+    "ts": "20251014122924",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S080/riplay_20251014_RIPLAY-29092025-rev1.pdf",
+    "teks": "S080__r3_dok_riplay_4.txt",
+    "halaman": 7,
+    "karakter": 538,
+    "ukuran": 3248677
+   },
+   {
+    "url": "https://batumbu.id/RIPLAY.pdf",
+    "ts": "20250616041638",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/S080/riplay_20250616_RIPLAY.pdf",
+    "teks": "S080__r3_dok_riplay_5.txt",
+    "halaman": 7,
+    "karakter": 4931,
+    "ukuran": 666360
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 10,
+  "kandidat": 5
+ },
+ "S081": {
+  "domain": "pinjamduit.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S082": {
+  "domain": "pinjamyuk.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S083": {
+  "domain": "kreditok.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S084": {
+  "domain": "kawancicil.co.id",
+  "dokumen": [
+   {
+    "url": "https://cdns.kawancicil.co.id/public/laporan/Laporan%20Audit%202020%20PT%20KAWAN%20CICIL%20TEKNOLOGI%20UTAMA.pdf",
+    "status": "PDF rusak Failed to open file 'E:/Download/draf skripsi fintech ai age"
+   },
+   {
+    "url": "https://kawancicil.co.id/wp-content/uploads/2021/05/Laporan-Keuangan-2020.pdf",
+    "ts": "20210623030617",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S084/lk_20210623_Laporan-Keuangan-2020.pdf",
+    "teks": "S084__r3_dok_lk_1.txt",
+    "halaman": 0,
+    "karakter": 0,
+    "ukuran": 1048576
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 10,
+  "kandidat": 2
+ },
+ "S085": {
+  "domain": "danamerdeka.co.id",
+  "dokumen": [
+   {
+    "url": "https://danamerdeka.co.id/downloads/LAPORAN_KEUANGAN_DANAMERDEKA_2024.pdf",
+    "ts": "20251214050054",
+    "status": "gagal/bukan PDF"
+   },
+   {
+    "url": "https://danamerdeka.co.id/downloads/LAPORAN_KEUANGAN_DANAMERDEKA_2023.pdf",
+    "ts": "20250504001815",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S085/lk_20250504_LAPORAN_KEUANGAN_DANAMERDEKA_2023.pdf",
+    "teks": "S085__r3_dok_lk_1.txt",
+    "halaman": 8,
+    "karakter": 7,
+    "ukuran": 2959580
+   },
+   {
+    "url": "https://danamerdeka.co.id/downloads/LAPORAN_KEUANGAN_DANAMERDEKA_2022.pdf",
+    "ts": "20250503041305",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/S085/lk_20250503_LAPORAN_KEUANGAN_DANAMERDEKA_2022.pdf",
+    "teks": "S085__r3_dok_lk_2.txt",
+    "halaman": 6,
+    "karakter": 2136,
+    "ukuran": 1422783
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 8,
+  "kandidat": 5
+ },
+ "S086": {
+  "domain": "danabagus.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 8,
+  "kandidat": 0
+ },
+ "S087": {
+  "domain": "danabijak.com",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S088": {
+  "domain": "komunal.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S089": {
+  "domain": "myboost.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "S090": {
+  "domain": "bantusaku.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 2,
+  "kandidat": 0
+ },
+ "G001": {
+  "domain": "uangteman.com",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G002": {
+  "domain": "danafix.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G003": {
+  "domain": "tanifund.com",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 5,
+  "kandidat": 0
+ },
+ "G004": {
+  "domain": "jembatanemas.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 3,
+  "kandidat": 0
+ },
+ "G005": {
+  "domain": "investree.id",
+  "dokumen": [
+   {
+    "url": "https://blog-oss.investree.id/wp-content/uploads/2022/03/Press-Release-Tenggara-Research-Findings_-Fintech-Lending-Platform-Supports-the-Sustainability-of-MSMEs-During-the-Covid-19-Pandemic.pdf",
+    "ts": "20220516173017",
+    "jenis": "tahunan",
+    "pdf": "dokumen_resmi/G005/tahunan_20220516_Press-Release-Tenggara-Research-Findings_-Fintech-Lending-Platform-Supports-the-Sustainabi.pdf",
+    "teks": "G005__r3_dok_tahunan_1.txt",
+    "halaman": 3,
+    "karakter": 7496,
+    "ukuran": 163349
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 220,
+  "kandidat": 1
+ },
+ "G006": {
+  "domain": "crowde.co",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G007": {
+  "domain": "ringan.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G008": {
+  "domain": "maucash.id",
+  "dokumen": [
+   {
+    "url": "https://maucash.id/wp-content/uploads/2024/09/Ringkasan-Informasi-Produk-dan-Layanan-Maumodal-1.pdf",
+    "ts": "20250804173125",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/G008/riplay_20250804_Ringkasan-Informasi-Produk-dan-Layanan-Maumodal-1.pdf",
+    "teks": "G008__r3_dok_riplay_1.txt",
+    "halaman": 1,
+    "karakter": 3729,
+    "ukuran": 131614
+   },
+   {
+    "url": "https://maucash.id/wp-content/uploads/2024/09/Ringkasan-Informasi-Produk-dan-Layanan-Maupaylater-1.pdf",
+    "ts": "20250726183854",
+    "jenis": "riplay",
+    "pdf": "dokumen_resmi/G008/riplay_20250726_Ringkasan-Informasi-Produk-dan-Layanan-Maupaylater-1.pdf",
+    "teks": "G008__r3_dok_riplay_2.txt",
+    "halaman": 2,
+    "karakter": 3298,
+    "ukuran": 125342
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 15,
+  "kandidat": 2
+ },
+ "G009": {
+  "domain": "finteksyariah.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G010": {
+  "domain": "danamart.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 1,
+  "kandidat": 0
+ },
+ "G011": {
+  "domain": "bbxfintech.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G012": {
+  "domain": "modalantara.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G013": {
+  "domain": "iternak.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G014": {
+  "domain": "treeplus.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G015": {
+  "domain": "kontanku.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G016": {
+  "domain": "prosperitree.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G017": {
+  "domain": "pinjamkan.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G018": {
+  "domain": "sgpindonesia.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G019": {
+  "domain": "bsalam.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G020": {
+  "domain": "tunaikita.com",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G021": {
+  "domain": "goena.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G022": {
+  "domain": "rupiahone.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G023": {
+  "domain": "ladangmodal.com",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G024": {
+  "domain": "tfa.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G025": {
+  "domain": "jayindo.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G026": {
+  "domain": "",
+  "dokumen": [],
+  "selesai": true,
+  "catatan": "tidak ada domain"
+ },
+ "G027": {
+  "domain": "mopinjam.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G028": {
+  "domain": "",
+  "dokumen": [],
+  "selesai": true,
+  "catatan": "tidak ada domain"
+ },
+ "G029": {
+  "domain": "ikredo.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "G030": {
+  "domain": "pinjamdisini.com",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "A001": {
+  "domain": "koinp2p.com",
+  "dokumen": [
+   {
+    "url": "https://koinp2p.com/wp-content/uploads/2025/07/Laporan-Keuangan-Juni-2025.pdf",
+    "ts": "20250905160357",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/A001/lk_20250905_Laporan-Keuangan-Juni-2025.pdf",
+    "teks": "A001__r3_dok_lk_1.txt",
+    "halaman": 1,
+    "karakter": 498,
+    "ukuran": 122619
+   },
+   {
+    "url": "https://koinp2p.com/wp-content/uploads/2025/07/Laporan-Keuangan-Februari-2025.pdf",
+    "ts": "20250905210759",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/A001/lk_20250905_Laporan-Keuangan-Februari-2025.pdf",
+    "teks": "A001__r3_dok_lk_2.txt",
+    "halaman": 1,
+    "karakter": 510,
+    "ukuran": 122641
+   },
+   {
+    "url": "https://koinp2p.com/wp-content/uploads/2025/07/Laporan-Keuangan-Maret-2025.pdf",
+    "ts": "20250902005532",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/A001/lk_20250902_Laporan-Keuangan-Maret-2025.pdf",
+    "teks": "A001__r3_dok_lk_3.txt",
+    "halaman": 1,
+    "karakter": 504,
+    "ukuran": 122619
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 35,
+  "kandidat": 35
+ },
+ "A002": {
+  "domain": "pendanaan.com",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 3,
+  "kandidat": 0
+ },
+ "A003": {
+  "domain": "pintek.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "A004": {
+  "domain": "awantunai.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 1,
+  "kandidat": 0
+ },
+ "X001": {
+  "domain": "kreditcepat.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X002": {
+  "domain": "argapro.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X003": {
+  "domain": "cankul.com",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X004": {
+  "domain": "kaching.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X005": {
+  "domain": "tolongku.asia",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X006": {
+  "domain": "assetkita.com",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X007": {
+  "domain": "kaspia.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X008": {
+  "domain": "bocil.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X009": {
+  "domain": "kotakkoin.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X010": {
+  "domain": "",
+  "dokumen": [],
+  "selesai": true,
+  "catatan": "tidak ada domain"
+ },
+ "X011": {
+  "domain": "danakoo.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X012": {
+  "domain": "danon.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X013": {
+  "domain": "digilend.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X014": {
+  "domain": "pasarpinjam.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X015": {
+  "domain": "tunasaku.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X016": {
+  "domain": "",
+  "dokumen": [],
+  "selesai": true,
+  "catatan": "tidak ada domain"
+ },
+ "X017": {
+  "domain": "asakita.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 1,
+  "kandidat": 0
+ },
+ "X018": {
+  "domain": "empatkali.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X019": {
+  "domain": "optimaapp.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X020": {
+  "domain": "finsy.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X021": {
+  "domain": "do-it.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X022": {
+  "domain": "modalusaha.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X023": {
+  "domain": "kapitalboost.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 2,
+  "kandidat": 0
+ },
+ "X024": {
+  "domain": "cashwagon.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 8,
+  "kandidat": 0
+ },
+ "X025": {
+  "domain": "kfund.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X026": {
+  "domain": "mikrokapital.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X027": {
+  "domain": "sayamodalin.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X028": {
+  "domain": "mitrapendanaan.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X029": {
+  "domain": "plazapinjaman.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X030": {
+  "domain": "okp2p.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 2,
+  "kandidat": 0
+ },
+ "X031": {
+  "domain": "danadidik.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X032": {
+  "domain": "smartcapital.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X033": {
+  "domain": "temanprima.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X034": {
+  "domain": "pundiku.net",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 3,
+  "kandidat": 0
+ },
+ "X035": {
+  "domain": "",
+  "dokumen": [],
+  "selesai": true,
+  "catatan": "tidak ada domain"
+ },
+ "X036": {
+  "domain": "",
+  "dokumen": [],
+  "selesai": true,
+  "catatan": "tidak ada domain"
+ },
+ "X037": {
+  "domain": "dhanapala.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X038": {
+  "domain": "danalaut.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X039": {
+  "domain": "kredible.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X040": {
+  "domain": "finanku.com",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X041": {
+  "domain": "sakuceria.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X042": {
+  "domain": "telefin.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X043": {
+  "domain": "syarfi.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X044": {
+  "domain": "onehope.co.id",
+  "dokumen": [
+   {
+    "url": "https://www.onehope.co.id/assets/templates/onehope/documents/laporan-audit-sheet2.pdf",
+    "ts": "20210804231744",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/X044/lk_20210804_laporan-audit-sheet2.pdf",
+    "teks": "X044__r3_dok_lk_1.txt",
+    "halaman": 2,
+    "karakter": 2093,
+    "ukuran": 78227
+   },
+   {
+    "url": "https://www.onehope.co.id/assets/templates/onehope/documents/laporan-audit-sheet1.pdf",
+    "ts": "20210804233705",
+    "jenis": "lk",
+    "pdf": "dokumen_resmi/X044/lk_20210804_laporan-audit-sheet1.pdf",
+    "teks": "X044__r3_dok_lk_2.txt",
+    "halaman": 2,
+    "karakter": 2605,
+    "ukuran": 81375
+   }
+  ],
+  "selesai": true,
+  "pdf_terarsip": 3,
+  "kandidat": 2
+ },
+ "X045": {
+  "domain": "vestia.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ },
+ "X046": {
+  "domain": "adakita.co.id",
+  "dokumen": [],
+  "selesai": true,
+  "pdf_terarsip": 0,
+  "kandidat": 0
+ }
+}

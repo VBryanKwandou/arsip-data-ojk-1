@@ -1,0 +1,79 @@
+{"dicari_pada":"2026-12-01","entitas":[
+{"perusahaan":"PT Ringan Teknologi Indonesia","merek":"Ringan",
+"fakta":{
+"tanggal_izin_usaha":null,
+"produk":null,
+"segmen":null,
+"wilayah":null,
+"saluran":null,
+"jenis_pendanaan":null,
+"pendapatan":null,
+"biaya":null,
+"rencana_gagal_bayar":null,
+"rencana_data":null,
+"badan_hukum":{"isi":"PT Ringan Teknologi Indonesia, penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI/P2P lending), kantor pusat Sequis Center, Jl. Jend. Sudirman No. 71, Jakarta Selatan","url":"https://ojk.go.id/en/berita-dan-kegiatan/pengumuman/Pages/Financial-Technology-P2P-Lending-Company-PT-Ringan-Teknologi-Indonesia-Business-License-Revocation.aspx","kutipan":"Financial Technology Peer to Peer Lending Company PT Ringan Teknologi Indonesia"},
+"modal_disetor":null,
+"rencana_sdm":null,
+"layanan":null,
+"calon_pelanggan_awal":null,
+"tenor_dan_plafon":null,
+"deskripsi_singkat":null
+},
+"catatan_peristiwa":"Izin usaha dicabut per 24 April 2025 melalui Keputusan Anggota Dewan Komisioner OJK KEP-17/D.06/2025 (sumber: pengumuman OJK, dipublikasikan 6 Mei 2025; Kontan). Pencabutan terjadi setelah perusahaan mengembalikan izin usahanya sebagai LPBBTI. Menurut Kontan, alasan pengembalian adalah proyeksi kerugian yang terus berlanjut, tetapi halaman OJK dan Kontan yang saya buka tidak menyebut alasan secara resmi. Akibat pencabutan: dilarang melakukan kegiatan usaha LPBBTI, dan perusahaan wajib menggelar RUPS untuk memutuskan pembubaran dan membentuk tim likuidasi. Nomor izin awal KEP-65/D.05/2021 dan tanggal 2 Agustus 2021 dari brief tidak ditemukan di halaman yang saya buka. Halaman OJK menautkan dokumen PENG-21.PL.02.2025 yang tidak saya buka. Tidak ada sumber yang saya buka tentang profil bisnis saat beroperasi, gagal bayar, atau sanksi lain (artikel Bisnis 2021 dan 2025 gagal dibuka, HTTP 403; domain ringan.co.id tidak terbaca).",
+"url_dibuka":[
+"https://ojk.go.id/en/berita-dan-kegiatan/pengumuman/Pages/Financial-Technology-P2P-Lending-Company-PT-Ringan-Teknologi-Indonesia-Business-License-Revocation.aspx",
+"https://keuangan.kontan.co.id/news/96-pinjol-legal-ojk-per-mei-2025-pasca-dicabutnya-izin-usaha-pt-ringan-teknologi"]
+},
+{"perusahaan":"PT Crowde Membangun Bangsa","merek":"Crowde",
+"fakta":{
+"tanggal_izin_usaha":{"isi":"Izin usaha tanggal 17 September 2021 (menurut halaman pencabutan OJK). Halaman yang sama mencantumkan nomor KEP-102/D.05/2025 sebagai keputusan izin awal, yang tidak konsisten dengan tahun 2021 sehingga perlu dicek ulang","url":"https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/Pencabutan-Izin-Usaha-Penyelenggara-LPBBTI-PT-Crowde-Membangun-Bangsa.aspx","kutipan":"17 September 2021"},
+"produk":{"isi":"Pembiayaan produktif tanpa agunan untuk petani berupa input produksi pertanian, disertai pendampingan (mentoring) dan akses teknologi; aplikasi Crowde untuk memantau masa panen","url":"https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya","kutipan":"Karena tidak membutuhkan agunan"},
+"segmen":{"isi":"Petani dan UMKM, dengan fokus UMKM perempuan dan muda di bidang pertanian dan pariwisata (melalui EIFIL)","url":"https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya","kutipan":"petani dan UMKM"},
+"wilayah":{"isi":"Prioritas Indonesia Timur; kerja sama dengan Bank Pembangunan Daerah (BPD)","url":"https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya","kutipan":"Indonesia Timur"},
+"saluran":{"isi":"Kemitraan dengan BPD dan 158 mitra off-taker yang menyalurkan panen ke ritel modern dan industri pengolahan; menyasar masyarakat unbanked","url":"https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya","kutipan":"158 off-taker partners"},
+"jenis_pendanaan":{"isi":"Produktif (pertanian dan UMKM)","url":"https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya","kutipan":"input produksi pertanian"},
+"pendapatan":null,
+"biaya":null,
+"rencana_gagal_bayar":{"isi":"Tidak ada skema penilaian kredit atau penanganan gagal bayar yang dirinci; detikInet hanya menyebut pendampingan (mentoring) dan akses teknologi","url":"https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya","kutipan":"mentoring"},
+"rencana_data":null,
+"badan_hukum":{"isi":"PT Crowde Membangun Bangsa, berkedudukan di Jakarta, penyelenggara LPBBTI","url":"https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/CIU-PT-Crowde-Membangun-Bangsa.aspx","kutipan":"PT Crowde Membangun Bangsa"},
+"modal_disetor":null,
+"rencana_sdm":{"isi":"CEO Yohanes Sugihtononugroho (menurut detikInet, 13 April 2022)","url":"https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya","kutipan":"CEO Yohanes Sugihtononugroho"},
+"layanan":{"isi":"Daring (aplikasi Crowde); lokasi luring tidak disebut di sumber yang dibuka","url":"https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya","kutipan":"aplikasi Crowde"},
+"calon_pelanggan_awal":{"isi":"37 ribu petani didanai sepanjang 2021 (angka realisasi, bukan calon pelanggan awal)","url":"https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya","kutipan":"37 thousand farmers"},
+"tenor_dan_plafon":null,
+"deskripsi_singkat":{"isi":"Crowde adalah platform P2P lending yang berfokus pada pembiayaan produktif pertanian dan UMKM tanpa agunan, disalurkan dalam bentuk input produksi pertanian. Perusahaan bekerja sama dengan bank pembangunan daerah dan mitra off-taker untuk menjangkau petani terutama di Indonesia Timur.","url":"https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya","kutipan":"agri-tech startup"}
+},
+"catatan_peristiwa":"Izin dicabut melalui Keputusan Anggota Dewan Komisioner OJK KEP-68/D.06/2025 tanggal 6 November 2025 (siaran pers SP 191/GKPB/OJK/XI/2025 tanggal 10 November 2025; pengumuman OJK tanggal 13 November 2025). Alasan resmi OJK: pelanggaran ketentuan ekuitas minimum dan ketentuan lain POJK 40/2024 tentang LPBBTI, kinerja yang memburuk sehingga memengaruhi layanan, serta kegagalan memenuhi persyaratan sampai batas waktu setelah peringatan dan sanksi bertahap termasuk penghentian usaha sementara. Akibat pencabutan: wajib menyelesaikan hak dan kewajiban kepada pemberi dana dan peminjam, menghentikan kegiatan P2P, membentuk satuan tugas layanan, dan menggelar RUPS dalam 30 hari kerja untuk membentuk tim likuidasi. Sumber OJK yang saya buka tidak menyebut detail gagal bayar atau dugaan penyalahgunaan dana.",
+"url_dibuka":[
+"https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/CIU-PT-Crowde-Membangun-Bangsa.aspx",
+"https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/Pencabutan-Izin-Usaha-Penyelenggara-LPBBTI-PT-Crowde-Membangun-Bangsa.aspx",
+"https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya"]
+},
+{"perusahaan":"PT Astra Welab Digital Arta","merek":"Maucash",
+"fakta":{
+"tanggal_izin_usaha":{"isi":"Izin usaha KEP 84/D.05/2019 berlaku per 30 September 2019. Perusahaan didirikan 25 Juli 2018 dan terdaftar di OJK 31 Agustus 2018; Maucash diluncurkan September 2018 (menurut Kontan 10 Oktober 2019)","url":"https://keuangan.kontan.co.id/news/kantongi-izin-penuh-p2p-lending-milik-astra-maucash-akan-garap-sektor-produktif","kutipan":"KEP 84/D.05/2019 ... per 30 September 2019"},
+"produk":{"isi":"Pinjaman multiguna (tunai tanpa agunan); rencana ekspansi ke pinjaman produktif dimulai dari ekosistem Grup Astra","url":"https://keuangan.kontan.co.id/news/kantongi-izin-penuh-p2p-lending-milik-astra-maucash-akan-garap-sektor-produktif","kutipan":"mulai penetrasi ke area produktif"},
+"segmen":{"isi":"Konsumen ritel (pinjaman tunai tanpa agunan). Rencana segmen produktif: ekosistem Grup Astra","url":"https://katadata.co.id/amp/digital/fintech/695e6303ac765/platform-pinjaman-online-besutan-astra-dan-welab-maucash-tutup/","kutipan":"pinjaman tunai tanpa agunan"},
+"wilayah":{"isi":"Jabodetabek, Denpasar, Surabaya, Yogyakarta, Semarang, Solo, Bandung, Balikpapan, Samarinda, Medan, Malang, Makassar, Cilegon; target seluruh Indonesia","url":"https://keuangan.kontan.co.id/news/kantongi-izin-penuh-p2p-lending-milik-astra-maucash-akan-garap-sektor-produktif","kutipan":"Jabodetabek, Denpasar, Surabaya"},
+"saluran":null,
+"jenis_pendanaan":{"isi":"Konsumtif (multiguna) saat izin; produktif direncanakan","url":"https://keuangan.kontan.co.id/news/kantongi-izin-penuh-p2p-lending-milik-astra-maucash-akan-garap-sektor-produktif","kutipan":"multiguna"},
+"pendapatan":null,
+"biaya":null,
+"rencana_gagal_bayar":null,
+"rencana_data":null,
+"badan_hukum":{"isi":"PT Astra Welab Digital Arta (AWDA), perusahaan patungan PT Sedaya Multi Investama (anak usaha Astra International) dan WeLab (Hong Kong)","url":"https://keuangan.kontan.co.id/news/kantongi-izin-penuh-p2p-lending-milik-astra-maucash-akan-garap-sektor-produktif","kutipan":"PT Sedaya Multi Investama"},
+"modal_disetor":null,
+"rencana_sdm":{"isi":"Presiden Direktur Rina Aprianan (ditulis Rina Apriana di badan artikel)","url":"https://keuangan.kontan.co.id/news/kantongi-izin-penuh-p2p-lending-milik-astra-maucash-akan-garap-sektor-produktif","kutipan":"Presiden Direktur"},
+"layanan":null,
+"calon_pelanggan_awal":null,
+"tenor_dan_plafon":null,
+"deskripsi_singkat":{"isi":"Maucash adalah platform P2P lending milik PT Astra Welab Digital Arta yang menyediakan pinjaman tunai multiguna tanpa agunan bagi konsumen ritel. Rencananya, Maucash memperluas ke pinjaman produktif dimulai dari ekosistem Grup Astra.","url":"https://keuangan.kontan.co.id/news/kantongi-izin-penuh-p2p-lending-milik-astra-maucash-akan-garap-sektor-produktif","kutipan":"akan garap sektor produktif"}
+},
+"catatan_peristiwa":"Pengembalian izin: OJK menyetujui permintaan sendiri AWDA melalui surat S-40/D.06/2025 tanggal 17 Desember 2025 (Katadata). Pencabutan resmi melalui KEP-11/D.06/2026 dengan tanggal 2 April 2026 (Kontan; artikel 9 April 2026 menyebut pengumuman OJK 8 Februari 2026, tanggal ini tidak dijelaskan sumber). Alasan: mengembalikan izin usaha sebagai penyelenggara fintech lending; Katadata menyebut langkah itu untuk memenuhi ketentuan POJK 40/2024, tanpa alasan bisnis dari manajemen (permintaan komentar tidak dijawab). Keputusan grup Astra/WeLab: sumber yang saya buka tidak menyatakan adanya keputusan grup; yang disebut hanya permintaan oleh PT Astra Welab Digital Arta. Penutupan: seluruh kegiatan pendanaan dihentikan; menurut Katadata saldo pinjaman tercatat Rp0, total penyaluran Rp5,5 triliun, dan 886 ribu peminjam. Sumber yang saya buka tidak memuat detail gagal bayar atau sanksi.",
+"url_dibuka":[
+"https://keuangan.kontan.co.id/news/kantongi-izin-penuh-p2p-lending-milik-astra-maucash-akan-garap-sektor-produktif",
+"https://katadata.co.id/amp/digital/fintech/695e6303ac765/platform-pinjaman-online-besutan-astra-dan-welab-maucash-tutup/",
+"https://keuangan.kontan.co.id/news/ojk-resmi-cabut-izin-usaha-fintech-lending-maucash"]
+}
+]}

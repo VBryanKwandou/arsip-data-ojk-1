@@ -1,0 +1,8 @@
+sumber 1820 bagian 455
+150 S019__live_pdf_02_ocr.txt asli
+180 S024__r3_dok_lk_1_ocr.txt cetak 0.03
+220 S035__p2_wb_20240412_publikasi_lk.txt cetak 0.97
+270 S049__live_pdf_06_ocr.txt asli
+440 X029_pt_nusantara_digital_techno.txt cetak 0.93
+450 X041__p2_ch_profil.txt cetak 0.69
+SELESAI 1/4 450 asli 93 cetak 355 teks 450

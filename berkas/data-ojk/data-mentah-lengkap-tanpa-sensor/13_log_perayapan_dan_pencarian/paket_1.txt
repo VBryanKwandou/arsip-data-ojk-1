@@ -1,0 +1,7 @@
+mentah {'01_dataset_90_sukses_30_gagal': 172, '02_populasi_170': 4, '03_profil_hasil_gabung': 14, '04_sumber_halaman_teks': 1738, '05_bukti_pdf': 2890, '06_dokumen_resmi_pdf': 223, '07_ojk_go_id': 405, '08_pse_komdigi': 511, '09_tangkapan_situs_resmi': 520, '10_arsip_situs_wayback': 323, '11_isian_agen_mentah_per_batch': 35, '12_tugas_dan_instruksi_agen': 29, '13_log_perayapan_dan_pencarian': 45, '14_skrip': 61, '15_aturan': 7, '16_data_uji_18_entitas': 1375, '17_kunci_uji_buta': 2} 123 detik
+tersensor {'buta_120': 122, 'data_uji_18': 18, 'buta_50': 52}
+berkas lama dihapus 1368
+data-mentah-lengkap-tanpa-sensor 6982 berkas 2039.3 MB
+uji-buta-tersensor 192 berkas 0.4 MB
+SELESAI 1302 detik
+ditulis C:\Users\arche\Documents\Referensi Usulan TA 2361021\data-ojk\00_BACA_DULU_PENGUJI.md txt 1738 pdf 2884 dok 223 aturan_pdf 234 pasal 237

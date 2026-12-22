@@ -1,0 +1,130 @@
+{
+  "dicari_pada": "2026-12-01",
+  "entitas": [
+    {
+      "perusahaan": "PT Pasar Dana Pinjaman",
+      "merek": "Danamas",
+      "tanggal_izin": "06 Juli 2017",
+      "fakta": {
+        "produk": {"isi": "Pinjaman Bisnis, Invoice Financing, Supplier Financing, Dana Usaha (powered by Bank Sinarmas), ABL, SCF", "url": "https://danamas.co.id/", "kutipan": "Pinjaman modal usaha dengan jaminan properti, tenor hingga 10 tahun."},
+        "segmen": {"isi": "UMKM (disebut dalam testimoni)", "url": "https://danamas.co.id/", "kutipan": "membantu UMKM mengembangkan usahanya"},
+        "wilayah": null,
+        "saluran": null,
+        "jenis_pendanaan": {"isi": "produktif (modal usaha)", "url": "https://danamas.co.id/", "kutipan": "Modal untuk mengembangkan usaha yang sudah berjalan."},
+        "pendapatan": null,
+        "biaya": null,
+        "rencana_gagal_bayar": {"isi": "Kelayakan usaha sebagai pertimbangan utama; penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana jika wanprestasi", "url": "https://danamas.co.id/", "kutipan": "Kelayakan usaha jadi pertimbangan utama."},
+        "rencana_data": {"isi": "Pemrosesan data pribadi setelah persetujuan pengguna; merujuk UU No. 27 Tahun 2022", "url": "https://danamas.co.id/", "kutipan": "setelah mendapatkan persetujuan dari Pengguna"},
+        "badan_hukum": {"isi": "PT Pasar Dana Pinjaman (izin OJK KEP-49/D.05/2017)", "url": "https://danamas.co.id/", "kutipan": "PT Pasar Dana Pinjaman adalah Layanan Pendanaan Bersama Berbasis Teknologi Informasi."},
+        "modal_disetor": null,
+        "rencana_sdm": null,
+        "layanan": {"isi": "Pendanaan melalui aplikasi Danamas; kantor tercantum di Jakarta Pusat dan Jakarta Barat", "url": "https://danamas.co.id/", "kutipan": "pendanaan melalui aplikasi Danamas"},
+        "calon_pelanggan_awal": null,
+        "tenor_dan_plafon": {"isi": "Tenor hingga 10 tahun (Pinjaman Bisnis); nilai plafon tidak disebutkan", "url": "https://danamas.co.id/", "kutipan": "Pinjaman modal usaha dengan jaminan properti, tenor hingga 10 tahun."},
+        "deskripsi_singkat": "PT Pasar Dana Pinjaman mengoperasikan Danamas, layanan pendanaan bersama berbasis teknologi informasi yang berizin OJK. Situs resminya menonjolkan pinjaman modal usaha dan pembiayaan rantai pasok untuk pelaku usaha."
+      },
+      "catatan_peristiwa": "Tidak ditemukan peristiwa status (pencabutan/sanksi/gagal bayar besar) pada laman yang dibuka. Halaman menyebut pemegang saham PT Sinar Mas Multiartha Tbk dan PT Digital Solusindo Nusantara per 29 Agustus 2023 (tidak dicatat sebagai peristiwa). Fakta produk, wilayah, dan layanan berasal dari situs saat ini, bukan snapshot awal.",
+      "url_dibuka": ["https://p2p.danamas.co.id/ (redirect 301 ke https://danamas.co.id/)", "https://danamas.co.id/"]
+    },
+    {
+      "perusahaan": "PT Mediator Komunitas Indonesia",
+      "merek": "Crowdo",
+      "tanggal_izin": "13 Desember 2019",
+      "fakta": {
+        "produk": {"isi": "Credit Line, Rekening Bank, dan Digitalisasi Supply Chain (solusi keuangan B2B)", "url": "https://crowdo.co.id/", "kutipan": "Solusi Keuangan B2B Terintegrasi"},
+        "segmen": {"isi": "UKM dan pemilik bisnis", "url": "https://crowdo.co.id/", "kutipan": "Pembukaan rekening yang cepat tanpa biaya bulanan untuk UKM."},
+        "wilayah": {"isi": "Jangkauan luas, halaman menyebut 30+ provinsi", "url": "https://crowdo.co.id/", "kutipan": "Provinsi dengan jangkaun layanan luas"},
+        "saluran": null,
+        "jenis_pendanaan": null,
+        "pendapatan": null,
+        "biaya": null,
+        "rencana_gagal_bayar": {"isi": "Risiko gagal bayar ditanggung Pemberi Pinjaman; penilaian memakai skor kredit total (metode tidak dirinci)", "url": "https://crowdo.co.id/", "kutipan": "ditanggung sepenuhnya oleh Pemberi Pinjaman"},
+        "rencana_data": {"isi": "Pemanfaatan data memerlukan persetujuan pengguna; detail kebijakan privasi tidak ada di halaman", "url": "https://crowdo.co.id/", "kutipan": "dengan persetujuan dari masing-masing Pengguna"},
+        "badan_hukum": {"isi": "PT Mediator Komunitas Indonesia (izin OJK KEP-133/D.05/2019)", "url": "https://crowdo.co.id/", "kutipan": "PT Mediator Komunitas Indonesia"},
+        "modal_disetor": null,
+        "rencana_sdm": {"isi": "Perwakilan pemegang saham Crowdo Holdings PTE. LTD.: Leo Shimada (CEO); Lia Arti Setiawati tercantum sebagai Direktur", "url": "https://crowdo.co.id/", "kutipan": "Perwakilan: LEO SHIMADA (CEO)"},
+        "layanan": null,
+        "calon_pelanggan_awal": null,
+        "tenor_dan_plafon": null,
+        "deskripsi_singkat": "PT Mediator Komunitas Indonesia mengoperasikan Crowdo, platform pendanaan bersama yang melayani UKM dengan produk credit line, rekening bank, dan digitalisasi rantai pasok. Situs resminya menampilkan angka penyaluran dan pinjaman outstanding dengan tahun berjalan bernilai nol."
+      },
+      "catatan_peristiwa": "Laman menampilkan NPL 100% dan kategori 'Macet' 100% per 30 September 2026. Ini angka status yang belum diverifikasi dari sumber independen dan tidak dimasukkan ke fakta. Penyaluran kumulatif dan jumlah peminjam ditampilkan di laman saat ini, bukan pada tahap awal.",
+      "url_dibuka": ["https://crowdo.co.id/"]
+    },
+    {
+      "perusahaan": "PT Julo Teknologi Finansial",
+      "merek": "JULO",
+      "tanggal_izin": "19 Mei 2020",
+      "fakta": {
+        "produk": {"isi": "Tahap awal: layanan pinjaman P2P (dikutip sebagai perusahaan P2P lending). Saat ini: limit kredit digital untuk tarik dana, dompet digital, paylater, tagihan, dan kredit HP/laptop/motor", "url": "https://www.julo.co.id/blog/JULO-OJK-Licensed", "kutipan": "providing responsibly-priced loans"},
+        "segmen": {"isi": "Tahap awal: orang yang kurang terlayani perbankan (underbanked). Saat ini: perorangan WNI 18-65 tahun dengan penghasilan minimal Rp3 juta per bulan", "url": "https://www.julo.co.id/blog/JULO-OJK-Licensed", "kutipan": "helping underbanked people with limited access to financial services"},
+        "wilayah": {"isi": "Seluruh Indonesia", "url": "https://www.julo.co.id/", "kutipan": "Bisa dipakai di seluruh Indonesia"},
+        "saluran": null,
+        "jenis_pendanaan": {"isi": "konsumtif (fitur yang ditawarkan saat ini; testimoni menyebut renovasi rumah)", "url": "https://www.julo.co.id/", "kutipan": "Limitnya langsung saya pakai buat renovasi rumah."},
+        "pendapatan": null,
+        "biaya": null,
+        "rencana_gagal_bayar": {"isi": "Limit dihitung algoritma berbasis big data dan machine learning; bunga bergantung skor kredit. Risiko gagal bayar ditanggung Pemberi Pinjaman", "url": "https://www.julo.co.id/", "kutipan": "limit sesuai algoritma berbasis big data dan machine learning"},
+        "rencana_data": {"isi": "Klaim sertifikasi ISO 27001:2022 dan ISO 27701:2019", "url": "https://www.julo.co.id/", "kutipan": "Tersertifikasi ISO 27001:2022 dan 27701:2019, data pribadimu aman terlindungi."},
+        "badan_hukum": {"isi": "PT Julo Teknologi Finansial", "url": "https://www.julo.co.id/", "kutipan": "PT Julo Teknologi Finansial merupakan perusahaan penyedia layanan pendanaan bersama"},
+        "modal_disetor": null,
+        "rencana_sdm": null,
+        "layanan": {"isi": "Daring: tarik dana ke rekening terdaftar, isi dompet digital, belanja e-commerce, bayar tagihan", "url": "https://www.julo.co.id/", "kutipan": "Tarik Dana ke rekening terdaftar."},
+        "calon_pelanggan_awal": null,
+        "tenor_dan_plafon": {"isi": "Limit Rp500.000 sampai Rp50.000.000; tenor hingga 12 bulan", "url": "https://www.julo.co.id/", "kutipan": "JULO menyediakan pinjaman online dengan limit Rp 500.000 hingga 50.000.000"},
+        "deskripsi_singkat": "PT Julo Teknologi Finansial mengoperasikan JULO, layanan pendanaan bersama berbasis teknologi informasi yang berizin OJK sejak 2020. Pada tahap awal JULO menargetkan masyarakat yang kurang terlayani perbankan, dan kini menawarkan limit kredit digital untuk kebutuhan konsumtif."
+      },
+      "catatan_peristiwa": "Laman saat ini memuat dua angka bunga berbeda (dari 0,1% per hari di FAQ dan 4%-9% per bulan di syarat) dan peringatan risiko tinggi; ini tidak dicatat sebagai peristiwa status. Nomor izin KEP-16/D.05/2020 ditemukan di pencarian namun sumber beritanya tidak dapat dibuka (HTTP 403), sehingga nomor izin tidak dimasukkan ke fakta.",
+      "url_dibuka": ["https://www.julo.co.id/", "https://www.julo.co.id/blog/JULO-OJK-Licensed", "https://selular.id/2020/05/siap-beri-pinjaman-bunga-rendah-julo-kantongi-izin-ojk/amp/ (tidak memuat fakta JULO; dibuka tanpa hasil)"]
+    },
+    {
+      "perusahaan": "PT Indonusa Bara Sejahtera",
+      "merek": "OVO Finansial (sebelumnya Taralite)",
+      "tanggal_izin": "19 Mei 2020",
+      "fakta": {
+        "produk": {"isi": "Pinjaman konsumen dan bisnis (sebelumnya Taralite)", "url": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2020-06-04/taralite-p2p-lending-grup-ovo-kantongi-lisensi-ojk/amp", "kutipan": "pinjaman konsumen dan bisnis, khususnya dari sektor UMKM"},
+        "segmen": {"isi": "UMKM pelaku e-commerce", "url": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2020-06-04/taralite-p2p-lending-grup-ovo-kantongi-lisensi-ojk/amp", "kutipan": "pinjaman konsumen dan bisnis, khususnya dari sektor UMKM"},
+        "wilayah": null,
+        "saluran": {"isi": "Pelaku UMKM di platform e-commerce (Tokopedia, Lazada, Shopee, Bukalapak)", "url": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2020-06-04/taralite-p2p-lending-grup-ovo-kantongi-lisensi-ojk/amp", "kutipan": "pelaku UMKM di platform e-commerce seperti Tokopedia, Lazada, Shopee, dan BukaLapak"},
+        "jenis_pendanaan": {"isi": "campuran (konsumen dan bisnis)", "url": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2020-06-04/taralite-p2p-lending-grup-ovo-kantongi-lisensi-ojk/amp", "kutipan": "pinjaman konsumen dan bisnis"},
+        "pendapatan": null,
+        "biaya": null,
+        "rencana_gagal_bayar": {"isi": "Skor kredit memakai riwayat aktivitas pengguna di OVO dan Grab, data biro kredit, dan histori transaksi QRIS (saat ini)", "url": "https://keuangan.kontan.co.id/news/ovo-finansial-manfaatkan-data-qris-untuk-perkuat-proses-credit-scoring", "kutipan": "riwayat aktivitas pengguna di platform OVO dan Grab, hingga data dari biro kredit."},
+        "rencana_data": null,
+        "badan_hukum": {"isi": "PT Indonusa Bara Sejahtera (izin KEP-19/D.05/2020, 19 Mei 2020)", "url": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2020-06-04/taralite-p2p-lending-grup-ovo-kantongi-lisensi-ojk/amp", "kutipan": "\"PT Indonusa Bara Sejahtera\" (pengelola Taralite)."},
+        "modal_disetor": null,
+        "rencana_sdm": {"isi": "Direktur Utama Taralite: Sharly Rungkat (anggota direksi lain tidak disebut)", "url": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2020-06-04/taralite-p2p-lending-grup-ovo-kantongi-lisensi-ojk/amp", "kutipan": "Direktur Utama Taralite, Sharly Rungkat"},
+        "layanan": null,
+        "calon_pelanggan_awal": null,
+        "tenor_dan_plafon": {"isi": "Pembiayaan UMKM online hingga Rp500 juta, tenor hingga 12 bulan", "url": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2020-06-04/taralite-p2p-lending-grup-ovo-kantongi-lisensi-ojk/amp", "kutipan": "Pembiayaan UMKM online mencapai Rp500 juta dengan tenor hingga 12 bulan."},
+        "deskripsi_singkat": "PT Indonusa Bara Sejahtera mengelola OVO Finansial, yang sebelumnya bernama Taralite, dan mendapat izin OJK pada 19 Mei 2020. Pada awal beroperasi layanannya menyasar pinjaman konsumen dan bisnis, terutama UMKM yang berjualan di e-commerce."
+      },
+      "catatan_peristiwa": "Detik.com (18 Sep 2025) melaporkan KPPU sedang mengusut 97 pinjol, termasuk OVO Finansial, atas dugaan kartel. Ini peristiwa status yang belum berkekuatan hukum (belum ada putusan yang dibuka). Laman resmi ovofinansial.com mengembalikan HTTP 404 saat diakses, sehingga tidak dipakai sebagai sumber fakta.",
+      "url_dibuka": ["https://www.bareksa.com/berita/berita-ekonomi-terkini/2020-06-04/taralite-p2p-lending-grup-ovo-kantongi-lisensi-ojk/amp", "https://keuangan.kontan.co.id/news/ovo-finansial-manfaatkan-data-qris-untuk-perkuat-proses-credit-scoring", "https://finance.detik.com/fintech/d-8118453/ovo-finansial-khawatir-dugaan-kartel-pinjol-bikin-investor-kabur", "https://ovofinansial.com (HTTP 404)"]
+    },
+    {
+      "perusahaan": "PT Indonesia Fintopia Technology",
+      "merek": "Easycash",
+      "tanggal_izin": "16 Oktober 2020",
+      "fakta": {
+        "produk": {"isi": "Layanan pinjam meminjam berbasis teknologi informasi (P2P lending); saat ini juga pinjaman tunai tanpa agunan", "url": "https://selular.id/2021/01/layanan-p2p-lending-fintopia-easycash-resmi-kantongi-izin-ojk/", "kutipan": "EasyCash, layanan pinjam meminjam berbasis teknologi informasi atau P2P lending."},
+        "segmen": {"isi": "UMKM", "url": "https://selular.id/2021/01/layanan-p2p-lending-fintopia-easycash-resmi-kantongi-izin-ojk/", "kutipan": "penyaluran pinjaman untuk membantu perkembangan UMKM di Indonesia"},
+        "wilayah": {"isi": "Indonesia secara umum (tanpa provinsi spesifik pada sumber awal)", "url": "https://selular.id/2021/01/layanan-p2p-lending-fintopia-easycash-resmi-kantongi-izin-ojk/", "kutipan": "penyaluran pinjaman untuk membantu perkembangan UMKM di Indonesia"},
+        "saluran": {"isi": "Aplikasi Easycash di Google Play Store", "url": "https://selular.id/2021/01/layanan-p2p-lending-fintopia-easycash-resmi-kantongi-izin-ojk/", "kutipan": "diakses melalui aplikasi Easycash di Google Play Store"},
+        "jenis_pendanaan": null,
+        "pendapatan": null,
+        "biaya": null,
+        "rencana_gagal_bayar": {"isi": "Saat ini: risiko pendanaan atau gagal bayar menjadi tanggung jawab Pemberi Dana; proses penilaian tidak dijelaskan", "url": "https://easycash.id/", "kutipan": "sepenuhnya menjadi tanggung jawab dari Pemberi Dana"},
+        "rencana_data": {"isi": "Pemanfaatan data pribadi berdasarkan persetujuan setiap pengguna (saat ini)", "url": "https://easycash.id/", "kutipan": "dengan persetujuan dari setiap Pengguna"},
+        "badan_hukum": {"isi": "PT Indonesia Fintopia Technology", "url": "https://selular.id/2021/01/layanan-p2p-lending-fintopia-easycash-resmi-kantongi-izin-ojk/", "kutipan": "Presiden Direktur PT.Indonesia Fintopia Technology"},
+        "modal_disetor": null,
+        "rencana_sdm": null,
+        "layanan": {"isi": "Daring: pengajuan pinjaman dalam tiga langkah (saat ini); kantor di Jakarta Selatan", "url": "https://easycash.id/", "kutipan": "dalam tiga langkah"},
+        "calon_pelanggan_awal": null,
+        "tenor_dan_plafon": {"isi": "Plafon maksimum hingga Rp100 juta (saat ini); tenor tidak disebutkan", "url": "https://easycash.id/", "kutipan": "Batas maksimum pinjaman hingga 100 juta rupiah."},
+        "deskripsi_singkat": "PT Indonesia Fintopia Technology mengoperasikan Easycash, layanan P2P lending berbasis teknologi informasi yang mendapat izin OJK pada 16 Oktober 2020. Pada awal beroperasi layanannya diarahkan untuk membantu perkembangan UMKM di Indonesia."
+      },
+      "catatan_peristiwa": "Tidak ditemukan peristiwa status (pencabutan/sanksi/gagal bayar besar) pada sumber yang dibuka. Pendaftaran OJK pertama 31 Juli 2018 disebut di selular.id, bukan tanggal izin. Laman easycash.id memuat fakta saat ini, bukan snapshot awal.",
+      "url_dibuka": ["https://selular.id/2021/01/layanan-p2p-lending-fintopia-easycash-resmi-kantongi-izin-ojk/", "https://easycash.id/"]
+    }
+  ]
+}

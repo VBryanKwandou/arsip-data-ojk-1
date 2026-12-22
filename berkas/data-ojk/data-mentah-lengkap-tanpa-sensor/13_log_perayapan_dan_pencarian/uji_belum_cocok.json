@@ -1,0 +1,632 @@
+[
+ {
+  "kode": "S001",
+  "isian": "jenis_pendanaan",
+  "isi": "Konsumtif (pinjaman tunai perorangan lewat ponsel, tenor 28 hari untuk konsumen lama dan 61 hari untuk konsumen baru) dan produktif (petani dan UMKM, tenor sampai 90 hari, bekerja sama dengan asosiasi atau koperasi)",
+  "kutipan": "dengan jangka waktu 28 Hari untuk konsumen lama dan 61 hari untuk konsumen baru. Kami juga memiliki pendanaan produktif untuk petani dan UMKM yang jangka waktunya mencapai 90 hari.",
+  "url": "https://afpi.or.id/profilemember/Cashcepat"
+ },
+ {
+  "kode": "S001",
+  "isian": "rencana_gagal_bayar",
+  "isi": "Calon peminjam dianalisa tim analis dan disetujui pemberi dana; pinjaman dicairkan lewat escrow dan virtual account. Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman (tanpa jaminan lembaga negara).",
+  "kutipan": "akan menerima persetujuan setelah dianalisa tim analis Cashcepat dan disetujui pemberi dana",
+  "url": "https://afpi.or.id/profilemember/Cashcepat"
+ },
+ {
+  "kode": "S001",
+  "isian": "tenor_dan_plafon",
+  "isi": "Plafon Rp1.000.000 sampai Rp50.000.000; tenor 91 sampai 180 hari (listing aplikasi terbaru). Versi lama aplikasi: Rp500.000 sampai Rp10.000.000, tenor 61 sampai 180 hari.",
+  "kutipan": "Pinjaman uang dengan pokok : Rp1.000.000 - Rp50.000.000 || Range Tenor : 91-180 hari",
+  "url": "https://apps.apple.com/id/app/id6673896257"
+ },
+ {
+  "kode": "S001",
+  "isian": "rencana_sdm",
+  "isi": "Jumlah karyawan 51-100 orang; CEO Indra Josepha",
+  "kutipan": "Company size 51-100 || (AFPI) CEO Indra Josepha",
+  "url": "https://id.jobstreet.com/companies/artha-permata-makmur-168559267846671"
+ },
+ {
+  "kode": "S001",
+  "isian": "biaya",
+  "isi": "Bunga maksimum 29,2% per tahun. Contoh di listing: pinjaman Rp2.000.000 selama 120 hari, bunga Rp192.000.",
+  "kutipan": "Maximum 29.2% per year",
+  "url": "https://apps.apple.com/id/app/id6673896257"
+ },
+ {
+  "kode": "S001",
+  "isian": "deskripsi_singkat",
+  "isi": "Cashcepat adalah layanan pinjaman daring berbasis aplikasi yang dioperasikan PT Artha Permata Makmur. Plafon dan tenor ditampilkan di listing App Store, sedangkan detail model bisnis awal belum dapat diverifikasi dari laman yang terbuka.",
+  "kutipan": "",
+  "url": ""
+ },
+ {
+  "kode": "S002",
+  "isian": "produk",
+  "isi": "Platform P2P lending pembiayaan UMKM berbasis aset dan inventori usaha.",
+  "kutipan": "P2P Lending pertama di Indonesia ... pembiayaan yang memakai aset dan inventori usaha sebagai jaminan",
+  "url": "https://www.restock.id"
+ },
+ {
+  "kode": "S002",
+  "isian": "segmen",
+  "isi": "UMKM ritel kreatif; juga usaha kecil hingga menengah (\"Rising Stars\").",
+  "kutipan": "UMKM ritel kreatif; \"Rising Stars\"",
+  "url": "https://www.restock.id"
+ },
+ {
+  "kode": "S002",
+  "isian": "wilayah",
+  "isi": "Indonesia secara umum; provinsi/kota tidak disebut.",
+  "kutipan": "Indonesia",
+  "url": "https://www.restock.id"
+ },
+ {
+  "kode": "S002",
+  "isian": "saluran",
+  "isi": "Website (pendaftaran sebagai Penerima atau Pemberi Pembiayaan), telepon (021) 5029 5555, email admin@restock.id (Senin-Jumat 10.00-18.00 WIB), media sosial.",
+  "kutipan": "(021) 5029 5555; admin@restock.id",
+  "url": "https://www.restock.id"
+ },
+ {
+  "kode": "S002",
+  "isian": "rencana_gagal_bayar",
+  "isi": "Penilaian kredit berbasis aset/inventori (tautan 'Penilaian Kredit', metode tidak dijelaskan). Risiko kredit/gagal bayar ditanggung sepenuhnya oleh Pemberi Pembiayaan; prosedur penagihan tidak dijelaskan.",
+  "kutipan": "risiko kredit atau gagal bayar 'ditanggung sepenuhnya oleh Pemberi Pembiayaan'",
+  "url": "https://www.restock.id"
+ },
+ {
+  "kode": "S002",
+  "isian": "rencana_data",
+  "isi": "Kebijakan Privasi dan Kebijakan Cookie; data dipakai dengan persetujuan; transaksi melalui escrow account dan virtual account sesuai POJK 40/2024. Standar keamanan teknis tidak dijelaskan.",
+  "kutipan": "escrow account dan virtual account sesuai POJK Nomor 40 Tahun 2024",
+  "url": "https://www.restock.id"
+ },
+ {
+  "kode": "S002",
+  "isian": "layanan",
+  "isi": "Daring (website dan aplikasi); alamat kantor fisik tidak tercantum.",
+  "kutipan": "Tentang Kami; kontak telepon dan email",
+  "url": "https://www.restock.id"
+ },
+ {
+  "kode": "S002",
+  "isian": "biaya",
+  "isi": "Total beban usaha tahun 2020 sebesar Rp3.522.358.368 (jumlah beban kelompok 5k, 5l, 5m dari laporan laba rugi 2020).",
+  "kutipan": "BEBAN ADMINISTRASI DAN UMUM 3.449.767.968 5m; RUGI USAHA (1.600.150.948)",
+  "url": "https://web.archive.org/web/20211017162425/https://restock.id/financial-report-download/Laporan%20Keuangan%20Restock%20-%2020210730161732142974.pdf"
+ },
+ {
+  "kode": "S002",
+  "isian": "deskripsi_singkat",
+  "isi": "Restock.ID adalah platform P2P lending dari grup Restock Tech yang menyalurkan pembiayaan produktif UMKM dengan jaminan aset dan inventori. Model bisnis awal (TKB90, kanal bank Ganesha 2022) tidak dapat diverifikasi karena artikel Bisnis.com 2022 mengembalikan 403.",
+  "kutipan": "",
+  "url": ""
+ },
+ {
+  "kode": "S003",
+  "isian": "produk",
+  "isi": "Pembiayaan rantai pasok (Supply Chain Financing) dan pembiayaan ekosistem (Ecosystem Financing).",
+  "kutipan": "Main products: Supply Chain Financing and Ecosystem Financing",
+  "url": "https://www.jawapos.com/finance/2510100297/langkah-transformasi-cicil-dorong-pertumbuhan-ekonomi-melalui-pendanaan-produktif"
+ },
+ {
+  "kode": "S003",
+  "isian": "segmen",
+  "isi": "UMKM dan bisnis lain yang belum banyak dilayani bank konvensional.",
+  "kutipan": "micro, small, and medium enterprises (UMKM) and other businesses that conventional banks often don't serve",
+  "url": "https://www.jawapos.com/finance/2510100297/langkah-transformasi-cicil-dorong-pertumbuhan-ekonomi-melalui-pendanaan-produktif"
+ },
+ {
+  "kode": "S003",
+  "isian": "jenis_pendanaan",
+  "isi": "Produktif (fokus pembiayaan produktif, bukan pinjaman konsumtif jangka pendek).",
+  "kutipan": "transformasi strategis; funds real economic activity",
+  "url": "https://www.jawapos.com/finance/2510100297/langkah-transformasi-cicil-dorong-pertumbuhan-ekonomi-melalui-pendanaan-produktif"
+ },
+ {
+  "kode": "S003",
+  "isian": "biaya",
+  "isi": "Beban tahun 2025 (Rp): Beban Pokok Pendapatan 1.312.404.119; Beban Usaha: Pemasaran 5.865.137.887 dan Umum dan administrasi 20.726.897.581; Jumlah Beban Usaha 26.592.035.468. Pembanding 2024: beban pokok 1.456.647.651; pemasaran 725.092.369; umum dan administrasi 11.299.208.677; jumlah beban usaha 12.024.301.046. Sumber: Laporan Laba Rugi dan Penghasilan Komprehensif Lain tahun 2025 (hal. 3 cetakan, PDF hal. 14), tautan dari https://cicil.co.id/about-us.",
+  "kutipan": "BEBAN USAHA: Pemasaran 5.865.137.887 (2024: 725.092.369); Umum dan administrasi 20.726.897.581 (2024: 11.299.208.677); Jumlah Beban Usaha 26.592.035.468 (2024: 12.024.301.046)",
+  "url": "https://prod-b2b-cicil-1323082902.cos.ap-jakarta.myqcloud.com/financial_report/Laporan%20keuangan%20PT%20Cicil%20Solusi%20Mitra%20Teknologi%20-%2031%20Desember%202025.pdf"
+ },
+ {
+  "kode": "S003",
+  "isian": "deskripsi_singkat",
+  "isi": "Cicil adalah penyelenggara pinjaman daring berizin OJK yang kini memfokuskan pembiayaan produktif untuk rantai pasok dan ekosistem UMKM. Data model bisnis tahap awal (misalnya sejarah pinjaman pendidikan) tidak dapat diverifikasi karena laman tentang dan artikel Bisnis.com tidak terbuka.",
+  "kutipan": "",
+  "url": ""
+ },
+ {
+  "kode": "S004",
+  "isian": "produk",
+  "isi": "Pembiayaan syariah online: multiguna untuk membeli barang atau jasa, pembiayaan umrah dan wisata halal, dan pembiayaan produktif. Tidak menyediakan pinjaman tunai.",
+  "kutipan": "The app does not provide cash loans; multipurpose financing, umrah and halal tourism, productive financing",
+  "url": "https://ekonomi.republika.co.id/berita/qda9ot383/duha-syariah-tawarkan-pembiayaan-online-bebas-riba"
+ },
+ {
+  "kode": "S004",
+  "isian": "saluran",
+  "isi": "Aplikasi di Google Play dan App Store; pendaftaran dengan nomor ponsel, unggah dokumen, lalu persetujuan oleh admin. Mitra marketplace: Duniahalal.com, Bhinneka.com, Ralali.com, Qasir, Tjetak, Moodah.",
+  "kutipan": "Users log in with a phone number... An admin then processes approval",
+  "url": "https://ekonomi.republika.co.id/berita/qda9ot383/duha-syariah-tawarkan-pembiayaan-online-bebas-riba"
+ },
+ {
+  "kode": "S004",
+  "isian": "jenis_pendanaan",
+  "isi": "Campuran: multiguna konsumtif dan pembiayaan produktif.",
+  "kutipan": "multipurpose financing ... and productive financing",
+  "url": "https://ekonomi.republika.co.id/berita/qda9ot383/duha-syariah-tawarkan-pembiayaan-online-bebas-riba"
+ },
+ {
+  "kode": "S004",
+  "isian": "pendapatan",
+  "isi": "Ujrah/margin flat 1,5% per bulan untuk semua jenis pembiayaan (disebut rendah oleh pendiri).",
+  "kutipan": "Margin or ujrah starts at 1.5% flat per month",
+  "url": "https://ekonomi.republika.co.id/berita/qda9ot383/duha-syariah-tawarkan-pembiayaan-online-bebas-riba"
+ },
+ {
+  "kode": "S004",
+  "isian": "rencana_sdm",
+  "isi": "Komisaris: Chairul Aslam. Direksi dan tim TI tidak disebut.",
+  "kutipan": "Chairul Aslam is named as commissioner",
+  "url": "https://ekonomi.republika.co.id/berita/qda9ot383/duha-syariah-tawarkan-pembiayaan-online-bebas-riba"
+ },
+ {
+  "kode": "S004",
+  "isian": "layanan",
+  "isi": "Daring (aplikasi). Lokasi kantor tidak disebut; dateline Jakarta.",
+  "kutipan": "Jakarta",
+  "url": "https://ekonomi.republika.co.id/berita/qda9ot383/duha-syariah-tawarkan-pembiayaan-online-bebas-riba"
+ },
+ {
+  "kode": "S004",
+  "isian": "tenor_dan_plafon",
+  "isi": "Tenor 3 sampai 24 bulan. Peminjam Rp1 juta sampai Rp2 miliar per transaksi; pemberi dana mulai Rp100.000 per transaksi.",
+  "kutipan": "Lenders can fund from Rp 100,000 per transaction... Rp 1 million to Rp 2 billion",
+  "url": "https://ekonomi.republika.co.id/berita/qda9ot383/duha-syariah-tawarkan-pembiayaan-online-bebas-riba"
+ },
+ {
+  "kode": "S005",
+  "isian": "produk",
+  "isi": "Layanan pinjam meminjam berbasis teknologi informasi (P2P lending); saat ini juga pinjaman tunai tanpa agunan",
+  "kutipan": "EasyCash, layanan pinjam meminjam berbasis teknologi informasi atau P2P lending.",
+  "url": "https://selular.id/2021/01/layanan-p2p-lending-fintopia-easycash-resmi-kantongi-izin-ojk/"
+ },
+ {
+  "kode": "S005",
+  "isian": "segmen",
+  "isi": "UMKM",
+  "kutipan": "penyaluran pinjaman untuk membantu perkembangan UMKM di Indonesia",
+  "url": "https://selular.id/2021/01/layanan-p2p-lending-fintopia-easycash-resmi-kantongi-izin-ojk/"
+ },
+ {
+  "kode": "S005",
+  "isian": "wilayah",
+  "isi": "Indonesia secara umum (tanpa provinsi spesifik pada sumber awal)",
+  "kutipan": "penyaluran pinjaman untuk membantu perkembangan UMKM di Indonesia",
+  "url": "https://selular.id/2021/01/layanan-p2p-lending-fintopia-easycash-resmi-kantongi-izin-ojk/"
+ },
+ {
+  "kode": "S005",
+  "isian": "saluran",
+  "isi": "Aplikasi Easycash di Google Play Store",
+  "kutipan": "diakses melalui aplikasi Easycash di Google Play Store",
+  "url": "https://selular.id/2021/01/layanan-p2p-lending-fintopia-easycash-resmi-kantongi-izin-ojk/"
+ },
+ {
+  "kode": "S006",
+  "isian": "saluran",
+  "isi": "Pelaku UMKM di platform e-commerce (Tokopedia, Lazada, Shopee, Bukalapak)",
+  "kutipan": "pelaku UMKM di platform e-commerce seperti Tokopedia, Lazada, Shopee, dan BukaLapak",
+  "url": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2020-06-04/taralite-p2p-lending-grup-ovo-kantongi-lisensi-ojk/amp"
+ },
+ {
+  "kode": "S006",
+  "isian": "tenor_dan_plafon",
+  "isi": "Pembiayaan UMKM online hingga Rp500 juta, tenor hingga 12 bulan",
+  "kutipan": "Pembiayaan UMKM online mencapai Rp500 juta dengan tenor hingga 12 bulan.",
+  "url": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2020-06-04/taralite-p2p-lending-grup-ovo-kantongi-lisensi-ojk/amp"
+ },
+ {
+  "kode": "S007",
+  "isian": "jenis_pendanaan",
+  "isi": "campuran: konsumtif (KTA) dan produktif (modal kerja pengusaha mikro, program UNCDF)",
+  "kutipan": "mereka menggunakan pinjaman tersebut digunakan untuk membeli bahan baku dan modal kerja",
+  "url": "https://web.archive.org/web/20200107191914/http://julo.co.id:80/blog/bantu-dorong-inklusi-keuangan-julo-undcf-telah-membantu-505-pengusaha-mikro-wanita/"
+ },
+ {
+  "kode": "S007",
+  "isian": "biaya",
+  "isi": "Lemah, tanpa angka beban: JULO Impact Report 2023 memuat 1.417 karyawan (2023) dan menyatakan perusahaan membayar upah awal 5,6% di atas UMR, bonus berbasis kinerja, BPJS, tunjangan hari raya, bonus tahunan. Laporan hanya memuat total Direct Economic Value Distributed Rp574.950.260.533 (2023) tanpa rincian komponen. Dianggap disimpulkan; boleh dibuang bila dinilai kurang.",
+  "kutipan": "Our starting salaries are 5.6% higher than regional minimum wage. To acknowledge and reward our employees' achievements, we offer significant performance-based bonuses in addition to regular compensation.",
+  "url": "https://cdnc.heyzine.com/flip-book/pdf/91a7d6bc76a07c54ab8cde63db9c7deeecdcb153.pdf"
+ },
+ {
+  "kode": "S007",
+  "isian": "rencana_sdm",
+  "isi": "Susunan manajemen tercantum di laman Tim JULO: Harri Suhendra (President Director), Martijn Wieriks (Director), dan Adrianus Hitijahubessy (Commissioner). Jumlah karyawan tidak ditemukan di sumber yang dibuka.",
+  "kutipan": "Harri Suhendra PRESIDENT DIRECTOR Martijn Wieriks DIRECTOR Adrianus Hitijahubessy COMMISIONER",
+  "url": "https://www.julo.co.id/about"
+ },
+ {
+  "kode": "S007",
+  "isian": "deskripsi_singkat",
+  "isi": "PT Julo Teknologi Finansial mengoperasikan JULO, layanan pendanaan bersama berbasis teknologi informasi yang berizin OJK sejak 2020. Pada tahap awal JULO menargetkan masyarakat yang kurang terlayani perbankan, dan kini menawarkan limit kredit digital untuk kebutuhan konsumtif.",
+  "kutipan": "",
+  "url": ""
+ },
+ {
+  "kode": "S008",
+  "isian": "wilayah",
+  "isi": "Indonesia; provinsi/kota tidak disebut.",
+  "kutipan": "Indonesia",
+  "url": "https://klikcair.com"
+ },
+ {
+  "kode": "S008",
+  "isian": "saluran",
+  "isi": "Aplikasi (App Store dan Google Play) dan website; pendaftaran, pengajuan, dan pencairan seluruhnya digital.",
+  "kutipan": "Registration, application, and disbursement are all handled digitally",
+  "url": "https://www.cnbcindonesia.com/mymoney/20260130113243-72-706653/klikcair-hadirkan-produk-kliknano"
+ },
+ {
+  "kode": "S008",
+  "isian": "jenis_pendanaan",
+  "isi": "Campuran: kebutuhan rumah tangga, operasional usaha, dan pribadi.",
+  "kutipan": "Household needs, business operations, and personal expenses",
+  "url": "https://www.cnbcindonesia.com/mymoney/20260130113243-72-706653/klikcair-hadirkan-produk-kliknano"
+ },
+ {
+  "kode": "S008",
+  "isian": "rencana_gagal_bayar",
+  "isi": "Risiko kredit dan kerugian gagal bayar ditanggung Pemberi Dana, tidak ada lembaga yang bertanggung jawab. Penilaian kredit tidak dijelaskan.",
+  "kutipan": "credit risk and default losses are borne by the funder (Pemberi Dana)",
+  "url": "https://klikcair.com"
+ },
+ {
+  "kode": "S008",
+  "isian": "rencana_data",
+  "isi": "Data diakses dengan persetujuan; dibagikan ke OJK, Pusat Data Fintech (FDC), dan pihak ketiga; transaksi lewat escrow account dan virtual account; badge ISO 27001, Komdigi, PSE; Whistle Blowing System.",
+  "kutipan": "ISO 27001, Komdigi, and PSE",
+  "url": "https://klikcair.com"
+ },
+ {
+  "kode": "S008",
+  "isian": "rencana_sdm",
+  "isi": "Presiden direktur: Andreaw. Tim TI, audit internal, dan direksi lain tidak disebut.",
+  "kutipan": "Its president director is Andreaw",
+  "url": "https://www.cnbcindonesia.com/mymoney/20260130113243-72-706653/klikcair-hadirkan-produk-kliknano"
+ },
+ {
+  "kode": "S008",
+  "isian": "layanan",
+  "isi": "Daring (aplikasi dan website). Kantor: Wisma Presisi Lt. 7, Jl. Taman Aries, Meruya Utara, Kembangan, Jakarta Barat 11620; Senin-Jumat 09.00-18.00 WIB.",
+  "kutipan": "Wisma Presisi, Lt. 7, Jl. Taman Aries, Meruya Utara",
+  "url": "https://klikcair.com"
+ },
+ {
+  "kode": "S008",
+  "isian": "biaya",
+  "isi": "Beban operasi tahun 2023 (Rp): Beban Gaji dan Tunjangan 3.176.706.114; Beban Umum dan Administrasi 878.315.505; Beban Penyusutan 92.486.565; Jumlah Beban Operasi 4.147.508.184. Beban langsung 2023: 3.692.931.277. Angka 2022 sebagai pembanding: gaji 2.595.256.104; umum dan administrasi 944.350.530; penyusutan 105.430.356; jumlah 3.645.036.990. Sumber: Laporan Keuangan 31 Desember 2023 (audit Jojo Sunarjo & Rekan), laporan laba rugi, hal. 3 cetakan (PDF hal. 10), dengan tautan dari halaman resmi kinerja-perusahaan.",
+  "kutipan": "Beban Gaji dan Tunjangan (3.176.706.114) (2.595.256.104); Beban Umum dan Adminstrasi (878.315.505) (944.350.530); Beban Penyusutan (92.486.565) (105.430.356); Jumlah Beban Operasi (4.147.508.184) (3.645.036.990)",
+  "url": "https://klikcair.com/kinerja-perusahaan (tautan PDF: https://cms.klikcair.id/uploads/financial_reports/m9tdgyqw75pjfql5ok7hnxatq.pdf)"
+ },
+ {
+  "kode": "S008",
+  "isian": "deskripsi_singkat",
+  "isi": "KlikCair adalah layanan pinjaman daring PT Klikcair Magga Jaya yang beroperasi sejak 2018 dan berizin OJK sebagai LPBBTI. Produk utama KlikNano menawarkan tenor dan cicilan fleksibel, tetapi angka bunga dan plafon tidak disebut di sumber yang dibuka.",
+  "kutipan": "",
+  "url": ""
+ },
+ {
+  "kode": "S009",
+  "isian": "segmen",
+  "isi": "UKM dan pemilik bisnis",
+  "kutipan": "Pembukaan rekening yang cepat tanpa biaya bulanan untuk UKM.",
+  "url": "https://crowdo.co.id/"
+ },
+ {
+  "kode": "S009",
+  "isian": "biaya",
+  "isi": "Beban administrasi dan umum Rp14.914.593.470 dan beban usaha Rp1.820.935.201 tahun 2023, serta beban pokok pendapatan Rp1.386.215.373 (laporan keuangan 31 Desember 2023)",
+  "kutipan": "Beban usaha (1.820.935.201) (14.914.593.470) BEBAN POKOK PENDAPATAN 1.386.215.373",
+  "url": "https://web.archive.org/web/20240602034921/https://crowdo.co.id/financial-report/2023/Financial-Report-01.pdf"
+ },
+ {
+  "kode": "S009",
+  "isian": "deskripsi_singkat",
+  "isi": "PT Mediator Komunitas Indonesia mengoperasikan Crowdo, platform pendanaan bersama yang melayani UKM dengan produk credit line, rekening bank, dan digitalisasi rantai pasok. Situs resminya menampilkan angka penyaluran dan pinjaman outstanding dengan tahun berjalan bernilai nol.",
+  "kutipan": "",
+  "url": ""
+ },
+ {
+  "kode": "S010",
+  "isian": "wilayah",
+  "isi": "Jakarta Pusat dan Jakarta Barat (lokasi kantor)",
+  "kutipan": "Kantor Pusat Sinar Mas Land Plaza Tower I ... Jakarta Pusat 10350; Kantor Operasional ... Jakarta Barat 11450",
+  "url": "https://web.archive.org/web/20181114183325/https://danamas.co.id/web/HomeAction_home.action"
+ },
+ {
+  "kode": "S010",
+  "isian": "rencana_gagal_bayar",
+  "isi": "Kelayakan usaha sebagai agunan utama; risiko gagal bayar ditanggung Pemberi Pinjaman",
+  "kutipan": "Kelayakan usaha yang menjadi agunan utama; Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman",
+  "url": "https://web.archive.org/web/20181114183325/https://danamas.co.id/web/HomeAction_home.action"
+ },
+ {
+  "kode": "S010",
+  "isian": "pendapatan",
+  "isi": "Pendapatan usaha tahun 2017 sebesar Rp511.905.760 dari jasa layanan pinjam meminjam uang",
+  "kutipan": "PENDAPATAN USAHA 511.905.760",
+  "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2017.pdf"
+ },
+ {
+  "kode": "S010",
+  "isian": "deskripsi_singkat",
+  "isi": "PT Pasar Dana Pinjaman mengoperasikan Danamas, layanan pendanaan bersama berbasis teknologi informasi yang berizin OJK. Situs resminya menonjolkan pinjaman modal usaha dan pembiayaan rantai pasok untuk pelaku usaha.",
+  "kutipan": "",
+  "url": ""
+ },
+ {
+  "kode": "G001",
+  "isian": "calon_pelanggan_awal",
+  "isi": "WNI berusia 21 hingga 55 tahun yang memiliki pekerjaan atau penghasilan",
+  "kutipan": "Usia 21 hingga 55 Tahun; Punya pekerjaan atau penghasilan",
+  "url": "https://web.archive.org/web/20191213054830/https://uangteman.com/"
+ },
+ {
+  "kode": "G001",
+  "isian": "layanan",
+  "isi": "Publikasi TKB90 (tingkat keberhasilan penyelesaian pinjaman 90 hari), tertulis 95,74%",
+  "kutipan": "TKB90 95.74%",
+  "url": "https://web.archive.org/web/20191213054830/https://uangteman.com/"
+ },
+ {
+  "kode": "G001",
+  "isian": "deskripsi_singkat",
+  "isi": "Penyelenggara pinjaman online tunai berbasis aplikasi mobile untuk pengguna perorangan (snapshot Wayback Desember 2019, situs resmi uangteman.com).",
+  "kutipan": "",
+  "url": ""
+ },
+ {
+  "kode": "G002",
+  "isian": "segmen",
+  "isi": "Pelanggan baru; sosialisasi edukasi juga ditujukan untuk generasi muda.",
+  "kutipan": "Pelanggan baru",
+  "url": "https://timesindonesia.co.id/ekonomi/227994/hadirkan-pinjaman-berbasis-online-danafix-telah-terdaftar-ojk"
+ },
+ {
+  "kode": "G002",
+  "isian": "wilayah",
+  "isi": "Kantor pusat di Menara Dea, Kawasan Mega Kuningan, Jakarta Selatan. Sosialisasi direncanakan di 12 kota.",
+  "kutipan": "Menara Dea, Tower 2, Lantai 2, Suite 202, Kawasan Mega Kuningan, Jakarta Selatan",
+  "url": "https://infobanknews.com/ojk-cabut-izin-usaha-danafix-online-ini-dia-profil-perusahaannya/"
+ },
+ {
+  "kode": "G002",
+  "isian": "saluran",
+  "isi": "Aplikasi Danafix di Google Play sejak 18 Juni 2019; kegiatan sosialisasi tatap muka di beberapa kota.",
+  "kutipan": "Google Playstore sejak 18 Juni 2019",
+  "url": "https://timesindonesia.co.id/ekonomi/227994/hadirkan-pinjaman-berbasis-online-danafix-telah-terdaftar-ojk"
+ },
+ {
+  "kode": "G002",
+  "isian": "biaya",
+  "isi": "Bunga pinjaman 15% per bulan dibebankan kepada peminjam (bunga, bukan biaya platform; sumber pendapatan platform tidak disebut).",
+  "kutipan": "Bunga: 15% per bulan",
+  "url": "https://infobanknews.com/ojk-cabut-izin-usaha-danafix-online-ini-dia-profil-perusahaannya/"
+ },
+ {
+  "kode": "G002",
+  "isian": "layanan",
+  "isi": "Daring: aplikasi dan sistem elektronik (website dan aplikasi).",
+  "kutipan": "Google Playstore sejak 18 Juni 2019",
+  "url": "https://timesindonesia.co.id/ekonomi/227994/hadirkan-pinjaman-berbasis-online-danafix-telah-terdaftar-ojk"
+ },
+ {
+  "kode": "G002",
+  "isian": "tenor_dan_plafon",
+  "isi": "Plafon Rp500.000 hingga Rp15 juta; tenor 91 hingga 180 hari.",
+  "kutipan": "Rp500.000 hingga Rp15 juta; tenor 91 hingga 180 hari",
+  "url": "https://infobanknews.com/ojk-cabut-izin-usaha-danafix-online-ini-dia-profil-perusahaannya/"
+ },
+ {
+  "kode": "G003",
+  "isian": "rencana_sdm",
+  "isi": "Tim direksi dan komisaris ditampilkan di halaman Tentang Kami (2021).",
+  "kutipan": "DIREKTUR / KOMISARIS; TaniFund terdiri dari orang-orang yang berpengalaman di bidang pertanian",
+  "url": "https://web.archive.org/web/20210508140052/https://tanifund.com/about-us"
+ },
+ {
+  "kode": "G003",
+  "isian": "wilayah",
+  "isi": "Gudang dan cabang di Jakarta, Bogor, Bandung, Yogyakarta, Surabaya, dan Denpasar (Kontan, 2019). Rencana ekspansi ke luar Pulau Jawa (Industry.co.id, 2021).",
+  "kutipan": "Gudang dan cabang tersebar di Jakarta, Bogor, Bandung, Yogyakarta, Surabaya, dan Denpasar",
+  "url": "https://keuangan.kontan.co.id/news/tanifund-telah-salurkan-pinjaman-sebesar-rp-868-miliar-kepada-1500-petani"
+ },
+ {
+  "kode": "G003",
+  "isian": "saluran",
+  "isi": "Platform P2P TaniFund yang terhubung dengan platform TaniHub (induk TaniHub Group). Program dipublikasikan di website TaniFund setelah survei kelayakan usaha.",
+  "kutipan": "Platform peer to peer lending TaniFund, yang terhubung dengan platform TaniHub",
+  "url": "https://keuangan.kontan.co.id/news/tanifund-telah-salurkan-pinjaman-sebesar-rp-868-miliar-kepada-1500-petani"
+ },
+ {
+  "kode": "G003",
+  "isian": "jenis_pendanaan",
+  "isi": "Produktif (pembiayaan budidaya dan transaksi penjualan petani), skema bagi hasil menurut SWA.",
+  "kutipan": "Skemanya produktif berbasis bagi hasil",
+  "url": "https://swa.co.id/read/170501/tanifund-dukung-permodalan-petani-melalui-crowdlending"
+ },
+ {
+  "kode": "G003",
+  "isian": "layanan",
+  "isi": "Daring (online), platform peer to peer lending.",
+  "kutipan": "Saluran utamanya online",
+  "url": "https://swa.co.id/read/170501/tanifund-dukung-permodalan-petani-melalui-crowdlending"
+ },
+ {
+  "kode": "G003",
+  "isian": "biaya",
+  "isi": "Beban umum dan administrasi 2021 Rp13.461.836.437, terdiri atas gaji dan tunjangan Rp5.397.311.828; jasa profesional Rp1.837.538.551; perbaikan dan pemeliharaan Rp1.601.034.933; penyusutan aset hak guna Rp1.190.145.607; amortisasi aset tak berwujud Rp1.116.706.941; pemasaran Rp673.719.617; perjalanan dinas Rp401.882.266; imbalan pascakerja Rp224.268.908; penyusutan aset tetap Rp219.392.627; sewa Rp195.368.584; biaya bank Rp92.631.361; beban lainnya Rp511.835.214. Beban bunga 2021 Rp297.872.045 (Catatan laba rugi).",
+  "kutipan": "15. BEBAN UMUM DAN ADMINISTRASI / 15. GENERAL AND ADMINISTRATIVE EXPENSES / 2021 2020 / Gaji dan tunjangan 5.397.311.828 3.064.903.681 / Salaries and allowance / Jasa profesional 1.837.538.551 217.265.652 / Pemasaran 673.719.617 165.208.207 / Total 13.461.836.437 6.446.912.940 ; Beban bunga (297.872.045) 2 (400.323.123) / Interest expense",
+  "url": "https://id.scribd.com/document/863449083/KAP-CROWE-INDONESIA-Kasus-TaniFund-Rekayasa-Laporan-Keuangan-Perusahaan"
+ },
+ {
+  "kode": "G004",
+  "isian": "biaya",
+  "isi": "Beban administrasi dan umum tahun 2022 sebesar Rp2.814.578.027 (2021: Rp2.887.625.076), beban terbesar pada laporan laba rugi; beban pokok pendapatan Rp17.769.762; pendapatan 2022 Rp435.559.319",
+  "kutipan": "Beban administrasi dan umum 15 (2.814.578.027) (2.887.625.076)",
+  "url": "https://web.archive.org/web/20230610143828/https://www.jembatanemas.id/wp-content/uploads/2023/05/PT-ADA_2022_FINAL_.pdf"
+ },
+ {
+  "kode": "G004",
+  "isian": "pendapatan",
+  "isi": "Biaya Platform 4% sampai 6% tergantung grade, dikenakan saat pinjaman dicairkan",
+  "kutipan": "Biaya Platform akan dikenakan sebesar 4% - 6% tergantung pada Grade yang diberikan kepada setiap transaksi pinjaman yang disetujui.",
+  "url": "https://web.archive.org/web/20221130094942/https://www.jembatanemas.id/"
+ },
+ {
+  "kode": "G004",
+  "isian": "rencana_gagal_bayar",
+  "isi": "Fasilitas perlindungan dana untuk pokok pendanaan bagi pemberi pinjaman",
+  "kutipan": "menyediakan fasilitas perlindungan dana untuk pokok pendanaan",
+  "url": "https://web.archive.org/web/20221130094942/https://www.jembatanemas.id/"
+ },
+ {
+  "kode": "G004",
+  "isian": "tenor_dan_plafon",
+  "isi": "Nominal pinjaman Rp1.000.000 sampai Rp2.000.000.000; tenor 1 sampai 24 bulan (simulator laman)",
+  "kutipan": "Nominal pinjaman Rp. 1.000.000 - Rp. 2.000.000.000",
+  "url": "https://web.archive.org/web/20221130094942/https://www.jembatanemas.id/"
+ },
+ {
+  "kode": "G005",
+  "isian": "pendapatan",
+  "isi": "Biaya peminjam berupa origination fee dari selisih bagian peminjam dan hak pemberi pinjaman; termasuk dalam bunga.",
+  "kutipan": "The Borrower's fee is derived from the marginal difference ... and is called the origination fee. This fee is included in the interest rate",
+  "url": "https://web.archive.org/web/20191214050035/https://www.investree.id/en/about-us"
+ },
+ {
+  "kode": "G005",
+  "isian": "rencana_sdm",
+  "isi": "CEO Adrian Gunadi (menurut CNN Indonesia, 2018).",
+  "kutipan": "CEO Adrian Gunadi",
+  "url": "https://www.cnnindonesia.com/ekonomi/20180312120159-84-282290/investree-cicip-bisnis-pinjam-meminjam-berbasis-syariah"
+ },
+ {
+  "kode": "G005",
+  "isian": "calon_pelanggan_awal",
+  "isi": "Peminjam: UKM menengah dan ritel. Pemberi pinjaman ritel: mayoritas milenial 25-30 tahun; target institusi bank syariah, BPD, dan multifinance (2018).",
+  "kutipan": "mayoritas milenial berusia 25-30 tahun",
+  "url": "https://www.cnnindonesia.com/ekonomi/20180312120159-84-282290/investree-cicip-bisnis-pinjam-meminjam-berbasis-syariah"
+ },
+ {
+  "kode": "G006",
+  "isian": "segmen",
+  "isi": "Petani dan UMKM, dengan fokus UMKM perempuan dan muda di bidang pertanian dan pariwisata (melalui EIFIL)",
+  "kutipan": "petani dan UMKM",
+  "url": "https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya"
+ },
+ {
+  "kode": "G006",
+  "isian": "saluran",
+  "isi": "Kemitraan dengan BPD dan 158 mitra off-taker yang menyalurkan panen ke ritel modern dan industri pengolahan; menyasar masyarakat unbanked",
+  "kutipan": "158 off-taker partners",
+  "url": "https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya"
+ },
+ {
+  "kode": "G006",
+  "isian": "jenis_pendanaan",
+  "isi": "Produktif (pertanian dan UMKM)",
+  "kutipan": "input produksi pertanian",
+  "url": "https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya"
+ },
+ {
+  "kode": "G006",
+  "isian": "rencana_gagal_bayar",
+  "isi": "Tidak ada skema penilaian kredit atau penanganan gagal bayar yang dirinci; detikInet hanya menyebut pendampingan (mentoring) dan akses teknologi",
+  "kutipan": "mentoring",
+  "url": "https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya"
+ },
+ {
+  "kode": "G006",
+  "isian": "rencana_sdm",
+  "isi": "CEO Yohanes Sugihtononugroho (menurut detikInet, 13 April 2022)",
+  "kutipan": "CEO Yohanes Sugihtononugroho",
+  "url": "https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya"
+ },
+ {
+  "kode": "G006",
+  "isian": "calon_pelanggan_awal",
+  "isi": "37 ribu petani didanai sepanjang 2021 (angka realisasi, bukan calon pelanggan awal)",
+  "kutipan": "37 thousand farmers",
+  "url": "https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya"
+ },
+ {
+  "kode": "G006",
+  "isian": "deskripsi_singkat",
+  "isi": "Crowde adalah platform P2P lending yang berfokus pada pembiayaan produktif pertanian dan UMKM tanpa agunan, disalurkan dalam bentuk input produksi pertanian. Perusahaan bekerja sama dengan bank pembangunan daerah dan mitra off-taker untuk menjangkau petani terutama di Indonesia Timur.",
+  "kutipan": "agri-tech startup",
+  "url": "https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya"
+ },
+ {
+  "kode": "G007",
+  "isian": "produk",
+  "isi": "Kredit multiguna: pinjaman tanpa jaminan yang bersifat multiguna",
+  "kutipan": "Produk utamanya berupa pinjaman tanpa jaminan yang bersifat multiguna",
+  "url": "https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna"
+ },
+ {
+  "kode": "G007",
+  "isian": "segmen",
+  "isi": "Warga negara Indonesia berusia 21 sampai 55 tahun dengan penghasilan minimal Rp4 juta selama 3 bulan, atau pengusaha dengan usaha berjalan minimal 1 tahun",
+  "kutipan": "Merupakan WNI (Warga Negara Indonesia), dan berusia 21 - 55 tahun",
+  "url": "https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna"
+ },
+ {
+  "kode": "G007",
+  "isian": "wilayah",
+  "isi": "Jabodetabek (syarat pengajuan memakai KTP Jabodetabek)",
+  "kutipan": "Ber-KTP Jabodetabek",
+  "url": "https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna"
+ },
+ {
+  "kode": "G007",
+  "isian": "saluran",
+  "isi": "Aplikasi Ringan di Google Play dan App Store, daftar dengan nomor ponsel lalu lengkapi data dan verifikasi identitas",
+  "kutipan": "Unduh aplikasi Ringan di PlayStore atau AppStore.",
+  "url": "https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna"
+ },
+ {
+  "kode": "G007",
+  "isian": "jenis_pendanaan",
+  "isi": "Campuran: kredit multiguna tanpa batasan tujuan (konsumtif); sejak September 2021 juga RinganKTA untuk UMKM (produktif, menurut youngster.id)",
+  "kutipan": "tanpa terbatas tujuan tertentu saja",
+  "url": "https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna"
+ },
+ {
+  "kode": "G007",
+  "isian": "layanan",
+  "isi": "Daring melalui aplikasi; kantor luring di Sequis Center Lt. 2 Unit 2-08, Jl. Jend. Sudirman No. 71, Jakarta Selatan",
+  "kutipan": "berkantor offline di Sequis Center, Lt. 2 Unit 2-08",
+  "url": "https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna"
+ },
+ {
+  "kode": "G007",
+  "isian": "calon_pelanggan_awal",
+  "isi": "Sasaran awal: siapa pun yang membutuhkan dana tunai tanpa batasan profesi atau latar belakang",
+  "kutipan": "boleh diakses oleh siapa pun, tanpa batasan profesi",
+  "url": "https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna"
+ },
+ {
+  "kode": "G008",
+  "isian": "jenis_pendanaan",
+  "isi": "Konsumtif (multiguna) saat izin; produktif direncanakan",
+  "kutipan": "multiguna",
+  "url": "https://keuangan.kontan.co.id/news/kantongi-izin-penuh-p2p-lending-milik-astra-maucash-akan-garap-sektor-produktif"
+ }
+]

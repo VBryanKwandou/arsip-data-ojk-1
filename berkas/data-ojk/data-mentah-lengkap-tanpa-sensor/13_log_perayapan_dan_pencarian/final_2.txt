@@ -1,0 +1,13 @@
+== gabung 120
+audit {'lolos': 2554, 'ditolak_belum_ada_pdf': 294, 'kutipan_tidak_ditemukan': 20}
+gagal 30 rerata isian 9.7 >=7 isian: 22 0 isian: 0
+sukses 90 rerata isian 12.7 >=7 isian: 89 0 isian: 0
+== gabung 50
+audit {'lolos': 2554, 'ditolak_belum_ada_pdf': 294, 'kutipan_tidak_ditemukan': 20}
+aktif_tambahan 4 rerata isian 5.8 >=7 isian: 2 0 isian: 0
+keluar_tambahan 46 rerata isian 4.2 >=7 isian: 12 0 isian: 4
+== buta 120
+ringkasan 120 kebocoran tersisa 0
+== buta 50
+ringkasan 50 kebocoran tersisa 0
+JALANKAN_FINAL_SELESAI 07:59:47

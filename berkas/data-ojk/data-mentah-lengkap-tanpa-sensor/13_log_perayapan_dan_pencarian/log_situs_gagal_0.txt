@@ -1,0 +1,14 @@
+G001 uangteman.com halaman 4 pdf 0
+G003 www.tanifund.com halaman 1 pdf 0
+G004 www.jembatanemas.id halaman 0 pdf 0
+G005 www.investree.id halaman 1 pdf 0
+G006 crowde.co halaman 3 pdf 0
+G008 maucash.id halaman 1 pdf 0
+G009 www.finteksyariah.co.id halaman 9 pdf 0
+G010 danamart.id halaman 9 pdf 0
+G012 www.modalantara.id halaman 1 pdf 0
+G014 www.treeplus.id halaman 1 pdf 0
+G018 www.sgpindonesia.co.id halaman 1 pdf 0
+G027 mopinjam.id halaman 1 pdf 0
+G030 www.pinjamdisini.com halaman 2 pdf 0
+SELESAI gagal 34 halaman 0 pdf

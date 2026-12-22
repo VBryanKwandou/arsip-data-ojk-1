@@ -1,0 +1,29 @@
+sumber 666 bagian 333
+0 G001__live_03.txt cetak 0.97
+10 G004__p2_uji_24c23e51.txt cetak 0.88
+20 G007__p2_uji_be0f38a0.txt cetak 0.95
+30 G011_pt_bbx_digital_teknologi.txt cetak 0.83
+40 G015__contact_us.txt cetak 0.96
+50 G021__p2_ojk_batal_2018.txt cetak 0.36
+60 G030__live_01.txt cetak 0.98
+70 S003__p2_uji_ac92338c.txt cetak 0.88
+80 S007__live_14.txt cetak 0.58
+90 S010__live_01.txt cetak 0.72
+100 S013__layanan_papitupi.txt cetak 0.99
+110 S015__live_pdf_02.txt asli
+120 S018__blog_faq_produk_edufund.txt cetak 0.96
+130 S020__live_09.txt cetak 0.95
+140 S023__live_01.txt cetak 0.46
+150 S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt cetak 1.0
+160 S029__tambahan_1.txt cetak 0.99
+170 S031__webofficial_privasi.txt cetak 1.0
+180 S034__live_09.txt cetak 0.97
+190 S037_pt_amartha_mikro_fintek.txt cetak 0.13
+200 S043__tambahan_1.txt cetak 0.17
+210 S046__live_pdf_01.txt asli
+220 S049_pt_mapan_global_reksa.txt cetak 0.6
+230 S053__live_04.txt cetak 0.96
+Traceback (most recent call last):
+  File "E:\Download\draf skripsi fintech ai agentic multiagent 18 nov 2026\13_penelitian_skripsi_des2026\04_data_lengkap\alat\bukti_pdf.py", line 164, in <module>
+    page.close()
+  File "C:\Users\arche\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\sync_api\_generated.py", line 16321, in close

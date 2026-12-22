@@ -1,0 +1,89 @@
+fakta 228 url 87
+S001 OK S001__p2_uji_03d1c4e8.txt
+S001 GAGAL KOSONG/terlalu pendek: https://afpi.or.id/profilemember/Cashcepat (26 karakter)
+S001 OK S001__p2_uji_b710ca9c.txt
+S001 OK S001__p2_uji_d1636664.txt
+S001 OK S001__p2_uji_127c3e72.txt
+S001 OK S001__p2_uji_906d2f8c.txt
+S001 OK S001__p2_uji_9ab2a88d.txt
+S002 OK S002__p2_uji_be2c7445.txt
+S002 OK S002__p2_uji_3698caf8.txt
+S002 OK S002__p2_uji_659ba933.txt
+S002 OK S002__p2_uji_350a1905.txt
+S003 OK S003__p2_uji_ac92338c.txt
+S003 OK S003__p2_uji_88a079d7.txt
+S003 OK S003__p2_uji_b4053160.txt
+S003 OK S003__p2_uji_7288ada4.txt
+S003 OK S003__p2_uji_97c7237d.txt
+S003 OK S003__p2_uji_65799de0.txt
+S004 OK S004__p2_uji_e999fd67.txt
+S005 OK S005__p2_uji_b020978e.txt
+S005 GAGAL GAGAL ambil https://selular.id/2021/01/layanan-p2p-lending-fintopia-easycash-resmi-kantongi-izin-ojk/ : Page.goto: net::
+S005 OK S005__p2_uji_411f04fd.txt
+S006 OK S006__p2_uji_f99b1378.txt
+S006 OK S006__p2_uji_fa5b2d89.txt
+S007 OK S007__p2_uji_4c8be1ad.txt
+S007 OK S007__p2_uji_67f60517.txt
+S007 OK S007__p2_uji_6d2b71de.txt
+S007 OK S007__p2_uji_18cc0c87.txt
+S007 OK S007__p2_uji_86dd6e03.txt
+S007 OK S007__p2_uji_df675566.txt
+S007 OK S007__p2_uji_f82c4389.txt
+S007 OK S007__p2_uji_079ff6b5.txt
+S008 OK S008__p2_uji_b113aa20.txt
+S008 OK S008__p2_uji_ef4bd92b.txt
+S008 OK S008__p2_uji_4c216832.txt
+S008 OK S008__p2_uji_599875b5.txt
+S008 OK S008__p2_uji_94dbf5fd.txt
+S008 OK S008__p2_uji_5f78d70d.txt
+S009 OK S009__p2_uji_26a15795.txt
+S009 OK S009__p2_uji_4904e098.txt
+S009 GAGAL KOSONG/terlalu pendek: https://web.archive.org/web/20240602034921/https://crowdo.co.id/financial-report/2023/Financial-R
+S010 OK S010__p2_uji_5df97de1.txt
+S010 OK S010__p2_uji_16a617c1.txt
+S010 OK S010__p2_uji_5e5c5a08.txt
+G001 OK G001__p2_uji_27f6ce35.txt
+G001 OK G001__p2_uji_91508621.txt
+G001 OK G001__p2_uji_e9edfe0f.txt
+G002 OK G002__p2_uji_72c69151.txt
+G002 OK G002__p2_uji_de1caa26.txt
+G002 OK G002__p2_uji_9ff6bec8.txt
+G002 OK G002__p2_uji_dd7f86da.txt
+G002 OK G002__p2_uji_711b427d.txt
+G002 OK G002__p2_uji_1ee02757.txt
+G002 OK G002__p2_uji_2554533b.txt
+G003 OK G003__p2_uji_ce615286.txt
+G003 OK G003__p2_uji_f04b53b9.txt
+G003 OK G003__p2_uji_91aa99dc.txt
+G003 OK G003__p2_uji_78e7ddca.txt
+G003 OK G003__p2_uji_1a47da68.txt
+G003 OK G003__p2_uji_273fcca2.txt
+G004 OK G004__p2_uji_9c75fc3e.txt
+G004 OK G004__p2_uji_24c23e51.txt
+G004 OK G004__p2_uji_e83310a7.txt
+G004 OK G004__p2_uji_78616c70.txt
+G004 GAGAL KOSONG/terlalu pendek: https://web.archive.org/web/20230610143828/https://www.jembatanemas.id/wp-content/uploads/2023/05
+G004 GAGAL GAGAL ambil https://web.archive.org/web/20221130094942/https://www.jembatanemas.id/ : Page.goto: Timeout 60000ms exceede
+G005 OK G005__p2_uji_8df57acd.txt
+G005 OK G005__p2_uji_dd55f787.txt
+G005 OK G005__p2_uji_7ced21d0.txt
+G005 OK G005__p2_uji_a3e3f28b.txt
+G005 OK G005__p2_uji_b80b1fe1.txt
+G005 OK G005__p2_uji_3a2e8486.txt
+G005 OK G005__p2_uji_2eedfaa3.txt
+G006 OK G006__p2_uji_e71371f8.txt
+G006 OK G006__p2_uji_d8b64e03.txt
+G006 OK G006__p2_uji_b09dc693.txt
+G006 OK G006__p2_uji_08b67042.txt
+G007 GAGAL KOSONG/terlalu pendek: https://afpi.or.id/articles/detail/ringan-platform-kredit-multiguna (26 karakter)
+G007 OK G007__p2_uji_be0f38a0.txt
+G007 OK G007__p2_uji_f03e8d9e.txt
+G008 OK G008__p2_uji_c60fd091.txt
+G008 OK G008__p2_uji_935b4c15.txt
+G008 OK G008__p2_uji_8b8f0315.txt
+G008 OK G008__p2_uji_5cd1da8e.txt
+G008 OK G008__p2_uji_e8b22729.txt
+G008 OK G008__p2_uji_984d9cbb.txt
+G008 OK G008__p2_uji_1e0c0814.txt
+G008 OK G008__p2_uji_e9e87faa.txt
+HASIL {'cocok_url_sama': 133, 'cocok_berkas_lain': 5, 'tidak_cocok': 90, 'tanpa_url': 8} entitas 17

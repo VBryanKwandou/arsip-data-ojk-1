@@ -1,0 +1,28 @@
+sumber 666 bagian 333
+0 G001__live_01.txt cetak 0.98
+10 G004__p2_berita_kompas_tutup.txt cetak 0.34
+20 G007__p2_ojk_peng22_cabut.txt asli
+30 G011__mobile_aboutus.txt cetak 0.71
+40 G015__borrower_start.txt cetak 0.94
+50 G021__p2_newall_riwayat.txt cetak 0.06
+60 G029__p2_bareksa_ojk.txt cetak 0.63
+70 S003__p2_uji_97c7237d.txt cetak 0.39
+80 S007__live_10.txt cetak 0.54
+90 S009__p2_uji_4904e098.txt cetak 0.75
+100 S012_pt_kredit_utama_fintech_indonesia.txt cetak 0.57
+110 S015__live_pdf_01.txt asli
+120 S018__about_team.txt cetak 0.9
+130 S020__live_07.txt cetak 0.55
+140 S022_pt_lentera_dana_nusantara.txt cetak 0.93
+150 S025_pt_ammana_fintek_syariah.txt cetak 0.3
+160 S029__live_pdf_02.txt asli
+170 S031__webofficial_layanan_pengaduan.txt cetak 1.0
+180 S034__live_04.txt cetak 0.99
+190 S037__live_06.txt cetak 0.99
+200 S043__live_01.txt cetak 0.26
+210 S046__live_05.txt cetak 0.98
+220 S049__syarat_ketentuan.txt cetak 1.0
+230 S053__live_02.txt cetak 0.96
+240 S055__riplay.txt cetak 0.95
+Traceback (most recent call last):
+  File "E:\Download\draf skripsi fintech ai agentic multiagent 18 nov 2026\13_penelitian_skripsi_des2026\04_data_lengkap\alat\bukti_pdf.py", line 164, in <module>

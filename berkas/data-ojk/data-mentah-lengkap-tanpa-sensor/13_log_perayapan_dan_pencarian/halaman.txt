@@ -1,0 +1,50 @@
+A001 5 38 url di arsip
+A002 0 cdx gagal HTTPError
+A003 2 934 url di arsip
+A004 0 cdx gagal HTTPError
+X001 5 1376 url di arsip
+X002 5 31 url di arsip
+X003 0 8 url di arsip
+X004 0 cdx gagal HTTPError
+X005 0 cdx gagal HTTPError
+X006 2 46 url di arsip
+X007 5 336 url di arsip
+X008 1 17 url di arsip
+X009 4 26 url di arsip
+X010 0 tanpa situs
+X011 3 66 url di arsip
+X012 0 2 url di arsip
+X013 1 10 url di arsip
+X014 0 cdx gagal HTTPError
+X015 0 1 url di arsip
+X016 0 tanpa situs
+X017 0 cdx gagal HTTPError
+X018 0 cdx gagal HTTPError
+X019 0 cdx gagal HTTPError
+X020 5 290 url di arsip
+X021 5 35 url di arsip
+X022 3 12 url di arsip
+X023 4 59 url di arsip
+X024 4 331 url di arsip
+X025 1 23 url di arsip
+X026 0 cdx gagal HTTPError
+X027 4 12 url di arsip
+X028 1 5 url di arsip
+X029 0 cdx gagal HTTPError
+X030 2 14 url di arsip
+X031 2 235 url di arsip
+X032 0 cdx gagal HTTPError
+X033 0 57 url di arsip
+X034 3 35 url di arsip
+X035 0 tanpa situs
+X036 0 tanpa situs
+X037 5 159 url di arsip
+X038 0 cdx gagal HTTPError
+X039 6 35 url di arsip
+X040 0 cdx gagal HTTPError
+X041 0 1 url di arsip
+X042 0 cdx gagal HTTPError
+X043 2 46 url di arsip
+X044 2 13 url di arsip
+X045 0 11 url di arsip
+X046 0 3 url di arsip
