@@ -6,10 +6,12 @@
 # (baris 1 "Sumber: <url>", baris 2 cara akses + SHA-256). PDF bukti dibuat pipeline (bukti_pdf.py) seperti sumber lain.
 # Halaman captcha / akses ditolak yang tersimpan tidak diserap.
 # Pakai: python -I alat_agen/serap_manual.py [--uji]   (--uji: hanya tampilkan yang akan diserap)
-import sys, os, re, json, time, html, shutil, hashlib, urllib.parse, msvcrt, email
+import sys, os, re, json, time, html, shutil, hashlib, urllib.parse, msvcrt, email, glob
 sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 K = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(K, 'unduhan_manual'); FJ = os.path.join(D, 'permintaan.json'); FL = os.path.join(D, 'serapan.json')
+FOG = os.path.join(D, 'ocr_gagal.json')  # PDF yang OCR-nya tidak menghasilkan teks (tidak diulang tiap putaran)
+FSB = os.path.join(D, 'sumber_berkas.json')  # ditulis alat_agen/bantu_captcha.py: nama berkas -> {url asal, cara akses}
 SH = os.path.join(K, 'sumber_halaman'); MENTAH = os.path.join(K, 'mentah')
 UNDUHAN = os.path.join(os.environ.get('USERPROFILE', r'C:\Users\arche'), 'Downloads')
 UJI = '--uji' in sys.argv
@@ -83,6 +85,44 @@ def cocokkan(p, minta, url_tertanam):
     return None
 
 
+def baris_ocr(kata):  # sama dengan alat/ocr_pdf.py: susun kata OCR menjadi baris menurut posisi
+    ks = sorted(kata, key=lambda w: w[2] + w[4] / 2); L = []
+    for w in ks:
+        c = w[2] + w[4] / 2
+        if L and abs(c - L[-1][0]) < max(7, w[4] * 0.55):
+            L[-1][1].append(w); L[-1][0] = (L[-1][0] * (len(L[-1][1]) - 1) + c) / len(L[-1][1])
+        else:
+            L.append([c, [w]])
+    out = []
+    for _, ws in L:
+        ws.sort(key=lambda w: w[1]); t = ''; ujung = None
+        for w in ws:
+            t += ('' if ujung is None else '   ' if w[1] - ujung > w[4] * 1.6 else ' ') + w[0]; ujung = w[1] + w[3]
+        out.append(t)
+    return '\n'.join(out)
+
+
+def ocr_pdf(p, maks=60):
+    """PDF hasil pindai: OCR bawaan Windows (luring, alat/ocr_windows.ps1). Kembalikan (teks, jumlah karakter OCR)."""
+    import fitz, tempfile, subprocess
+    d = fitz.open(p); tmp = tempfile.mkdtemp(prefix='ocr_serap_'); n = min(len(d), maks)
+    for i in range(n):
+        r = d[i].rect; z = min(220 / 72, 4200 / max(r.width, r.height))
+        d[i].get_pixmap(matrix=fitz.Matrix(z, z), colorspace=fitz.csGRAY).save(os.path.join(tmp, '%04d.png' % i))
+    subprocess.run(['powershell', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', os.path.join(K, 'alat', 'ocr_windows.ps1'), '-Folder', tmp],
+                   capture_output=True, timeout=1500)
+    bag = []; jml = 0
+    for i in range(n):
+        js = os.path.join(tmp, '%04d.json' % i); t = ''
+        if os.path.isfile(js):
+            kt = json.load(open(js, encoding='utf-8-sig')).get('kata', [])
+            kt = [kt] if kt and isinstance(kt[0], str) else kt
+            t = baris_ocr(kt); jml += len(t.strip())
+        bag.append('--- Halaman %d ---\n%s' % (i + 1, t))
+    d.close(); shutil.rmtree(tmp, ignore_errors=True)
+    return '\n\n'.join(bag), jml
+
+
 def main():
     os.makedirs(os.path.join(D, 'asli'), exist_ok=True)
     k = open(os.path.join(D, 'permintaan.kunci'), 'a+b')
@@ -96,6 +136,12 @@ def main():
     try:
         daftar = json.load(open(FJ, encoding='utf-8')) if os.path.exists(FJ) else []
         ledger = json.load(open(FL, encoding='utf-8')) if os.path.exists(FL) else {}
+        sumber_b = {}  # sumber_berkas.json (bantu_captcha.py) dan sumber_berkas_*.json (klik_dokumen.py)
+        for fsb in sorted(glob.glob(os.path.join(D, 'sumber_berkas*.json'))):
+            try:
+                sumber_b.update(json.load(open(fsb, encoding='utf-8')))
+            except Exception:
+                pass
         if not daftar:
             print('Belum ada permintaan.'); return
         mulai = min(time.mktime(time.strptime(r['waktu'], '%Y-%m-%d %H:%M:%S')) for r in daftar) - 3600
@@ -112,6 +158,7 @@ def main():
                     p = os.path.join(r0, n)
                     if n != 'DAFTAR_PERMINTAAN.html' and os.path.splitext(n)[1].lower() in EXT and os.path.getmtime(p) >= batas_waktu:
                         calon.append(p)
+        gagal_ocr = json.load(open(FOG, encoding='utf-8')) if os.path.exists(FOG) else {}
         diserap = 0
         for p in calon:
             sha = hashlib.sha256(open(p, 'rb').read()).hexdigest()
@@ -129,10 +176,27 @@ def main():
                 if not p.startswith(UNDUHAN):
                     print('LEWATI (tidak cocok dengan permintaan mana pun):', os.path.relpath(p, K))
                 continue
+            ocr = False
+            if len(teks.strip()) < 100 and jenis == 'pdf' and sha not in gagal_ocr:
+                try:
+                    t_ocr, jml = ocr_pdf(p)
+                except Exception as e:
+                    t_ocr, jml = '', 0
+                if jml >= 100:
+                    teks, ocr = t_ocr, True
+                else:
+                    gagal_ocr[sha] = time.strftime('%Y-%m-%d %H:%M:%S')
+                    json.dump(gagal_ocr, open(FOG, 'w', encoding='utf-8'), indent=1)
             if len(teks.strip()) < 100:
-                print('LEWATI #%d %s: teks hanya %d karakter (PDF gambar perlu OCR, atau halaman kosong)' % (r['id'], os.path.basename(p), len(teks.strip())))
+                print('LEWATI #%d %s: teks hanya %d karakter (OCR juga tidak menemukan teks, atau halaman kosong)' % (r['id'], os.path.basename(p), len(teks.strip())))
                 continue
-            if len(teks) < 4000 and re.search(BLOK, teks, re.I):
+            # cetakan halaman yang isinya belum termuat hanya berisi kepala (URL) dan kaki ("Disimpan ..."): bukan dokumen
+            inti = re.sub(r'(?m)^\s*(https?://\S+|Disimpan [^\n]*|Memuat\.*|Loading\.*)\s*$', '', teks)
+            if len(re.sub(r'\s+', '', inti)) < 80:
+                print('LEWATI #%d %s: cetakan hanya berisi kepala/kaki halaman, isi halaman tidak termuat' % (r['id'], os.path.basename(p)))
+                continue
+            # kaki cetakan buatan alat ("Disimpan ... dari browser fisik ...") bukan isi halaman, jadi tidak ikut diperiksa
+            if len(teks) < 4000 and re.search(BLOK, re.sub(r'Disimpan [^\n]*dari browser fisik[^\n]*', '', teks), re.I):
                 print('LEWATI #%d %s: yang tersimpan halaman captcha/akses ditolak, bukan dokumennya' % (r['id'], os.path.basename(p)))
                 continue
             # Berkas ini akan ikut diterbitkan sebagai bukti; halaman yang memuat akun/email pengguna (tersimpan saat login) tidak diserap.
@@ -146,6 +210,13 @@ def main():
             while os.path.exists(os.path.join(SH, nama + '.txt')):
                 n += 1; nama = '%s_%d' % (r['nama_saran'], n)
             url = url_t if (url_t and r['url'] and norm(url_t).startswith(norm(r['url'])[:20]) and '…' not in url_t) else r['url']
+            sb = sumber_b.get(os.path.basename(p)) if not p.startswith(UNDUHAN) else None
+            if sb and sb.get('url'):
+                url = sb['url']
+            cara = sb['cara'] if sb and sb.get('cara') else 'Diunduh manual oleh pengguna dengan browser fisik'
+            if ocr:
+                cara += '; teks di bawah hasil OCR Windows (luring) dari PDF hasil pindai'
+                jenis = 'pdf, OCR'
             print('%s #%d %s <- %s (%s, %d karakter) | %s' % ('AKAN' if UJI else 'SERAP', r['id'], nama, os.path.basename(p) if not p.startswith(UNDUHAN) else 'Unduhan/' + os.path.basename(p), jenis, len(teks), url))
             if UJI:
                 continue
@@ -153,8 +224,8 @@ def main():
             shutil.copy2(p, os.path.join(D, 'asli', nama + ext))
             shutil.copy2(p, os.path.join(MENTAH, r['kode'], nama + ext))
             open(os.path.join(SH, nama + '.txt'), 'w', encoding='utf-8').write(
-                'Sumber: %s\nDiunduh manual oleh pengguna dengan browser fisik (permintaan #%d dari %s): %s (%s); bahan mentah: mentah/%s/%s%s sha256 %s\n\n%s\n'
-                % (url, r['id'], r['agen'], time.strftime('%Y-%m-%d', time.localtime(os.path.getmtime(p))), jenis, r['kode'], nama, ext, sha, teks.strip()))
+                'Sumber: %s\n%s (permintaan #%d dari %s): %s (%s); bahan mentah: mentah/%s/%s%s sha256 %s\n\n%s\n'
+                % (url, cara, r['id'], r['agen'], time.strftime('%Y-%m-%d', time.localtime(os.path.getmtime(p))), jenis, r['kode'], nama, ext, sha, teks.strip()))
             ledger[sha] = {'permintaan': r['id'], 'berkas': nama + '.txt', 'asal': os.path.basename(p), 'waktu': time.strftime('%Y-%m-%d %H:%M:%S')}
             r['status'] = 'selesai'; r.setdefault('berkas', []).append(nama + '.txt')
             diserap += 1
