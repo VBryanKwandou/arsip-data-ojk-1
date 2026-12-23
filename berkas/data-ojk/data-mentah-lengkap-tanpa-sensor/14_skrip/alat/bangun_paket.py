@@ -99,6 +99,11 @@ n16 += folder(ENTU, os.path.join(T16, 'riset_entitas_uji_1-5des2026'))
 J['16_data_uji_18_entitas'] = n16
 T17 = os.path.join(M, '17_kunci_uji_buta')
 J['17_kunci_uji_buta'] = sum(berkas(f, T17) for f in glob.glob(os.path.join(PF, 'buta*', 'KUNCI_*.xlsx')))
+# 18: bahan mentah asli per entitas (HTML/PDF persis seperti diterima tab agen, ambil.py, atau unduhan manual)
+J['18_bahan_mentah_asli_html_pdf'] = folder(os.path.join(K, 'mentah'), os.path.join(M, '18_bahan_mentah_asli_html_pdf'))
+# 19: antrean dan hasil unduhan manual pengguna (browser fisik) untuk situs yang memblokir otomatisasi
+J['19_unduhan_manual_browser_fisik'] = folder(os.path.join(K, 'unduhan_manual'), os.path.join(M, '19_unduhan_manual_browser_fisik'),
+                                              ('*.json', '*.html', '*.txt', '*.pdf', '*.htm', '*.mhtml', '*.png', '*.jpg'))
 print('mentah', J, round(time.time() - t0), 'detik', flush=True)
 
 # ---- versi tersensor (tanpa kunci) ----

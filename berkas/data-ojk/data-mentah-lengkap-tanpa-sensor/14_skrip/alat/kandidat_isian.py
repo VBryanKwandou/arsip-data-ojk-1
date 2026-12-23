@@ -31,16 +31,20 @@ POLA = {
  'mitra_kerja_sama': r'(bekerja ?sama|kerja ?sama|bermitra|partner|mitra) (dengan|resmi|strategis|kami)|didukung oleh|bank mitra|mitra (bank|asuransi|penyalur)',
  'kontak_pengaduan': r'pengaduan|layanan konsumen|customer (service|care)|hubungi kami|call ?center|\bcs@|whatsapp|\b(021|0\d{2,3})[- ]?\d{3,}',
  'riwayat_perusahaan': r'dicabut|pencabutan|membatalkan|dibatalkan|berhenti (beroperasi|beroperasi)|tutup|pailit|pkpu|gagal bayar|kasus|diblokir|sanksi|merger|diakuisisi|berganti nama',
+ # isian dokumen resmi: catatan "Umum" laporan keuangan audit memuat akta pendirian + pengesahan AHU; halaman manajemen memuat direksi
+ 'direksi_komisaris': r'direktur utama|presiden direktur|komisaris utama|dewan (direksi|komisaris)|board of (directors|commissioners)|president (director|commissioner)|susunan (direksi|pengurus)',
+ 'akta_pendirian': r'akta (pendirian|notaris|no\.?|nomor)|didirikan berdasarkan akta|deed of establishment|notarial deed|\bahu-\d|menteri hukum dan hak asasi|surat keputusan menteri kehakiman',
 }
 RX = {k: re.compile(v, re.I) for k, v in POLA.items()}
 TAMBAH = ['tahun_berdiri', 'alamat_kantor', 'pemegang_saham', 'modal_disetor_aktual', 'laporan_keuangan', 'kinerja_penyaluran', 'tkb90',
-          'sertifikasi', 'keanggotaan_asosiasi', 'mitra_kerja_sama', 'kontak_pengaduan']
+          'sertifikasi', 'keanggotaan_asosiasi', 'mitra_kerja_sama', 'kontak_pengaduan', 'direksi_komisaris', 'akta_pendirian']
 prof = json.load(open(PROF, encoding='utf-8'))['entitas']
 stat = collections.Counter()
 for e in prof:
     k = e['kode']; fk = e['fakta']
     target = list(e.get('masih_kosong', [])) + [t for t in TAMBAH if t not in fk]
     if e.get('label') == 'gagal' and 'riwayat_perusahaan' not in fk: target.append('riwayat_perusahaan')
+    target = [t for t in dict.fromkeys(target) if t in RX]
     files = sorted(glob.glob(os.path.join(SH, k + '__*.txt')))
     # sumber resmi dulu: RIPLAY/LK/PDF situs, lalu halaman langsung, lalu arsip
     files.sort(key=lambda p: (0 if re.search(r'__(r3_dok|live_pdf|p2_.*(riplay|lk|keuangan))', p) else 1 if '__live_' in p or '__p2_' in p else 2, p))

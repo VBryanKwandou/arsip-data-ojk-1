@@ -186,10 +186,10 @@ ARGS_HEMAT = ['--renderer-process-limit=2', '--disable-extensions', '--disable-b
 
 
 def jatah_chrome(K, maks=None, tunggu_detik=900):
-    """Ambil satu jatah Chrome global, berbagi antaragen (default 2 sekaligus, AGEN_MAKS_CHROME).
+    """Ambil satu jatah Chrome global, berbagi antaragen (default 1 sekaligus, AGEN_MAKS_CHROME).
     Nilai kembaliannya berkas terkunci; jatah lepas saat berkas ditutup atau proses selesai. None bila waktu habis."""
     import msvcrt
-    maks = maks or int(os.environ.get('AGEN_MAKS_CHROME', '2') or 2)
+    maks = maks or int(os.environ.get('AGEN_MAKS_CHROME', '1') or 1)
     d = os.path.join(K, 'tugas', 'jatah_chrome'); os.makedirs(d, exist_ok=True)
     akhir = time.time() + tunggu_detik
     while True:
