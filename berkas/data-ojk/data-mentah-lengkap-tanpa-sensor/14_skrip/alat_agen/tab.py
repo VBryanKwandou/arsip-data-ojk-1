@@ -19,7 +19,7 @@
 #                                    - mentah/<KODE>/<nama>__cetak_tab.pdf (cetakan halaman seperti terlihat)
 #   status                           tampilkan tab milikmu dan jumlah tab agen yang hidup
 #   tutup                            tutup tab dan konteks milik agen ini (agen lain tidak terpengaruh)
-# Batas sumber daya (laptop sedang dipakai presentasi): paling banyak AGEN_MAKS_TAB (default 3) tab agen hidup
+# Batas sumber daya (laptop sedang dipakai presentasi): paling banyak AGEN_MAKS_TAB (default 5) tab agen hidup
 # bersamaan. Tab yang menganggur lebih dari 5 menit dilepas otomatis; tab agen yang sedang menjalankan perintah tidak
 # pernah dilepas. Bila tabmu dilepas, perintah berikutnya membuka tab baru milikmu di URL terakhirmu.
 import sys, os, re, time, json, glob, socket, hashlib, html, base64, subprocess, urllib.request, urllib.parse
@@ -39,7 +39,7 @@ DREG = os.path.join(K, 'tugas', 'profil_browser')
 FREG = os.path.join(DREG, AID + '.json')
 FBR = os.path.join(DREG, '_bersama.json')
 DPROF_BR = os.path.join(DREG, '_bersama')
-MAKS = max(1, int(os.environ.get('AGEN_MAKS_TAB', '3') or 3))
+MAKS = max(1, int(os.environ.get('AGEN_MAKS_TAB', '5') or 5))
 DIAM = 300
 HARI = time.strftime('%Y-%m-%d')
 BLOK = (r'captcha|cf-browser-verification|just a moment|access denied|akses ditolak|request rejected|'
@@ -240,7 +240,7 @@ def ambil_slot(c):
         if time.time() > akhir:
             sys.exit('Antrean tab agen penuh lebih dari 25 menit. Coba lagi nanti.')
         if not pesan:
-            print('[menunggu giliran tab: %d tab agen lain sedang bekerja]' % MAKS); pesan = True
+            print('[menunggu giliran tab: %d tab agen lain sedang bekerja; perintah ini menunggu sampai 25 menit, jalankan dengan timeout 600000 ms]' % MAKS, flush=True); pesan = True
         time.sleep(1.0)
 
 
