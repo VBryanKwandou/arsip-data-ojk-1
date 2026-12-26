@@ -1,0 +1,95 @@
+{
+ "dicari_pada": "2026-12-05",
+ "kode": "L8e",
+ "entitas": [
+  {
+   "merek": "Maucash",
+   "perusahaan": "PT Astra Welab Digital Arta",
+   "fakta": {
+    "biaya": {
+     "isi": "Laporan keuangan PT Astra Welab Digital Arta (diaudit KAP Rintis, Jumadi, Rianto & Rekan, dalam jutaan Rupiah): beban pokok pendapatan dan beban usaha 2021 Rp234.424 juta, 2022 Rp496.400 juta (pendapatan 306.461), 2023 Rp141.477 juta (pendapatan 52.648), 2024 Rp45.585 juta (pendapatan 49.077). Hanya satu baris gabungan, tanpa rincian gaji/pemasaran/teknologi.",
+     "url": "https://web.archive.org/web/20260314022015id_/https://maucash.id/wp-content/uploads/2026/03/Financial_Information_of_PT_Astra_Welab_Digital_Arta_2024.pdf",
+     "kutipan": "Beban pokok pendapatan dan beban usaha (45,585) (141,477)",
+     "tanggal_sumber": "2025-02-19",
+     "jenis": "langsung",
+     "berkas_cache": [
+      "cache_api/L8e/Financial_Information_of_PT_Astra_Welab_Digital_Arta_2022.txt",
+      "cache_api/L8e/Financial_Information_of_PT_Astra_Welab_Digital_Arta_2023.txt",
+      "cache_api/L8e/Financial_Information_of_PT_Astra_Welab_Digital_Arta_2024.txt"
+     ],
+     "url_2022": "https://web.archive.org/web/20260314033408id_/https://maucash.id/wp-content/uploads/2026/03/Financial_Information_of_PT_Astra_Welab_Digital_Arta_2022.pdf",
+     "kutipan_2022": "Beban pokok pendapatan dan (496,400) (234,424) beban usaha"
+    }
+   }
+  },
+  {
+   "merek": "JULO",
+   "perusahaan": "PT Julo Teknologi Finansial",
+   "fakta": {
+    "biaya": {
+     "isi": "Lemah, tanpa angka beban: JULO Impact Report 2023 memuat 1.417 karyawan (2023) dan menyatakan perusahaan membayar upah awal 5,6% di atas UMR, bonus berbasis kinerja, BPJS, tunjangan hari raya, bonus tahunan. Laporan hanya memuat total Direct Economic Value Distributed Rp574.950.260.533 (2023) tanpa rincian komponen. Dianggap disimpulkan; boleh dibuang bila dinilai kurang.",
+     "url": "https://cdnc.heyzine.com/flip-book/pdf/91a7d6bc76a07c54ab8cde63db9c7deeecdcb153.pdf",
+     "kutipan": "Our starting salaries are 5.6% higher than regional minimum wage. To acknowledge and reward our employees' achievements, we offer significant performance-based bonuses in addition to regular compensation.",
+     "tanggal_sumber": "2024-09-30",
+     "jenis": "disimpulkan",
+     "berkas_cache": [
+      "cache_api/L8e/julo_impact2023.txt"
+     ]
+    }
+   },
+   "masih_kosong": {
+    "biaya_rincian": "Tabel Direct Economic Value Generated and Distributed hanya A/B/C total (hal. 29), tanpa gaji/biaya operasional. julo.co.id/financial-statement dan /about-us: 403 dari curl."
+   }
+  },
+  {
+   "merek": "OVO Finansial",
+   "perusahaan": "PT Indonusa Bara Sejahtera",
+   "fakta": {},
+   "masih_kosong": {
+    "biaya": "CDX 5 Des: ovofinansial.com 503 (Wayback offline lagi untuk sebagian kueri); taralite.com PDF hanya faq.pdf; taralite.com/report 2022 tanpa PDF. Arsip ovofinansial.com 2024 tanpa tautan laporan. WebSearch pendiri/direksi OVO/Taralite: hanya soal OVO dompet digital (biaya top-up, promo), bukan PT Indonusa Bara Sejahtera; tidak dipakai."
+   }
+  },
+  {
+   "merek": "UangTeman",
+   "perusahaan": "PT Digital Alpha Indonesia",
+   "fakta": {},
+   "masih_kosong": {
+    "biaya": "uangteman.com tidak terjangkau (DNS/Cloudflare); Wayback uangteman.com/laporan-keuangan: tidak terarsip; CDX 503. KrASIA wawancara (WebFetch): tidak menyebut biaya. Search wawancara Aidil Zulkifli: hanya pertumbuhan dan bunga 1% per hari (pendapatan)."
+   }
+  },
+  {
+   "merek": "Danafix",
+   "perusahaan": "PT Danafix Online Indonesia",
+   "fakta": {},
+   "masih_kosong": {
+    "biaya": "Wayback danafix.id/annualreport2020.pdf tahun 2021-2024 id_: semua halaman error HTML 4,5 KB (PDF tidak terarsip); halaman annualreport2020 hanya tautan /annualreport2020.pdf; CDX 503; danafix.com tidak ada arsip PDF; WebSearch 123dok/laporan tahunan Danafix: tidak ada hasil."
+   }
+  },
+  {
+   "merek": "Crowde",
+   "perusahaan": "PT Crowde Membangun Bangsa",
+   "fakta": {},
+   "masih_kosong": {
+    "biaya": "crowde.co live sekarang dibajak halaman judi (juragan69), tidak dipakai; CDX crowde.co kata kunci hanya privacyPolicy js; crowde.id kosong/503. WebSearch wawancara CEO/Google Startup story/Jakarta Post: tidak ada penyebutan komponen biaya. Pencarian salinan Scribd/123dok tidak menemukan laporan keuangan Crowde."
+   }
+  },
+  {
+   "merek": "Ringan",
+   "perusahaan": "PT Ringan Teknologi Indonesia",
+   "fakta": {},
+   "masih_kosong": {
+    "biaya": "Wayback ringan.co.id: SPA Vue, Playwright pada arsip menghasilkan teks kosong; CDX 503. Tidak ada laporan keuangan terindeks.",
+    "rencana_data": "Wayback /privacy-policy, /kebijakan-privasi: halaman 'tidak terarsip' (4,6 KB). WebSearch tidak menemukan kebijakan privasinya.",
+    "deskripsi_singkat": "Satu-satunya teks resmi terambil: title arsip 'Ringan – Pinjaman Online Bunga Rendah Resmi Berizin OJK' (cache_api/L8e/ringan_home.html); belum cukup untuk deskripsi."
+   }
+  },
+  {
+   "merek": "Cashcepat",
+   "perusahaan": "PT Artha Permata Makmur",
+   "fakta": {},
+   "masih_kosong": {
+    "biaya": "cashcepat.id (live, Playwright): beranda, footer hanya tautan Tentang Kami (/about, 404 saat dibuka langsung) dan Kebijakan Privasi; /laporan-keuangan dan /financial-report 404. Tidak ada tautan laporan keuangan."
+   }
+  }
+ ]
+}

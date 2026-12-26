@@ -1,0 +1,263 @@
+{
+  "dicari_pada": "2026-12-01",
+  "entitas": [
+    {
+      "perusahaan": "PT Tani Fund Madani Indonesia",
+      "merek": "TaniFund",
+      "fakta": {
+        "tanggal_izin_usaha": {
+          "isi": "Izin OJK awal 18 Juli 2017 (menurut SWA). Izin khusus fintech P2P lending sektor agrikultur: KEP-64/D.05/2021 tanggal 2 Agustus 2021 (menurut Industry.co.id, artikel 21 Agustus 2021).",
+          "url": "https://swa.co.id/read/170501/tanifund-dukung-permodalan-petani-melalui-crowdlending",
+          "kutipan": "secara resmi telah mengantongi izin dari Otoritas Jasa Keuangan (OJK) pada 18 Juli 2017"
+        },
+        "produk": {
+          "isi": "Crowdlending online: pinjaman untuk proyek budidaya pertanian dan pembiayaan transaksi penjualan, dengan imbal hasil 12%-18% (Kontan, 20 Desember 2019).",
+          "url": "https://keuangan.kontan.co.id/news/tanifund-telah-salurkan-pinjaman-sebesar-rp-868-miliar-kepada-1500-petani",
+          "kutipan": "imbal hasil 12%-18%"
+        },
+        "segmen": {
+          "isi": "Petani, termasuk kelompok tani, pada bidang pertanian, perikanan, dan peternakan.",
+          "url": "https://swa.co.id/read/170501/tanifund-dukung-permodalan-petani-melalui-crowdlending",
+          "kutipan": "fintech yang fokus pada bidang produksi seperti pertanian, perikanan, dan peternakan"
+        },
+        "wilayah": {
+          "isi": "Gudang dan cabang di Jakarta, Bogor, Bandung, Yogyakarta, Surabaya, dan Denpasar (Kontan, 2019). Rencana ekspansi ke luar Pulau Jawa (Industry.co.id, 2021).",
+          "url": "https://keuangan.kontan.co.id/news/tanifund-telah-salurkan-pinjaman-sebesar-rp-868-miliar-kepada-1500-petani",
+          "kutipan": "Gudang dan cabang tersebar di Jakarta, Bogor, Bandung, Yogyakarta, Surabaya, dan Denpasar"
+        },
+        "saluran": {
+          "isi": "Platform P2P TaniFund yang terhubung dengan platform TaniHub (induk TaniHub Group). Program dipublikasikan di website TaniFund setelah survei kelayakan usaha.",
+          "url": "https://keuangan.kontan.co.id/news/tanifund-telah-salurkan-pinjaman-sebesar-rp-868-miliar-kepada-1500-petani",
+          "kutipan": "Platform peer to peer lending TaniFund, yang terhubung dengan platform TaniHub"
+        },
+        "jenis_pendanaan": {
+          "isi": "Produktif (pembiayaan budidaya dan transaksi penjualan petani), skema bagi hasil menurut SWA.",
+          "url": "https://swa.co.id/read/170501/tanifund-dukung-permodalan-petani-melalui-crowdlending",
+          "kutipan": "Skemanya produktif berbasis bagi hasil"
+        },
+        "pendapatan": null,
+        "biaya": null,
+        "rencana_gagal_bayar": null,
+        "rencana_data": null,
+        "badan_hukum": {
+          "isi": "PT Tani Fund Madani Indonesia, beralamat di GoWork Menara Standard Chartered, Jakarta Selatan.",
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/OJK-Cabut-Izin-Usaha-Penyelenggara-LPBBTI-PT-Tani-Fund-Madani-Indonesia.aspx",
+          "kutipan": "PT Tani Fund Madani Indonesia"
+        },
+        "modal_disetor": null,
+        "rencana_sdm": null,
+        "layanan": {
+          "isi": "Daring (online), platform peer to peer lending.",
+          "url": "https://swa.co.id/read/170501/tanifund-dukung-permodalan-petani-melalui-crowdlending",
+          "kutipan": "Saluran utamanya online"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Petani yang tidak memiliki akses ke lembaga keuangan formal (1.500 petani tercatat pada penyaluran 2019).",
+          "url": "https://keuangan.kontan.co.id/news/tanifund-telah-salurkan-pinjaman-sebesar-rp-868-miliar-kepada-1500-petani",
+          "kutipan": "petani yang mungkin tidak memiliki akses kepada institusi keuangan formal"
+        },
+        "tenor_dan_plafon": null,
+        "deskripsi_singkat": {
+          "isi": "TaniFund adalah penyelenggara layanan pendanaan bersama berbasis teknologi informasi yang menghubungkan petani dengan pemberi dana secara daring. Pembiayaannya berupa pinjaman budidaya dan pembiayaan transaksi penjualan dengan imbal hasil 12%-18%.",
+          "url": "https://keuangan.kontan.co.id/news/tanifund-telah-salurkan-pinjaman-sebesar-rp-868-miliar-kepada-1500-petani",
+          "kutipan": "imbal hasil 12%-18%"
+        }
+      },
+      "catatan_peristiwa": "Izin dicabut melalui KEP-19/D.06/2024 tanggal 3 Mei 2024 (pengumuman 13 Mei 2024), alasan: tidak memenuhi ekuitas minimum dan tidak melaksanakan rekomendasi OJK (penegakan kepatuhan). Perusahaan dilarang berusaha dan wajib RUPS pembubaran serta membentuk tim likuidasi. Catatan: sumber pencarian lain menyebut pencabutan 2 Agustus 2024 dan tim likuidasi Oktober 2024, dan kasus pidana diserahkan ke penegak hukum; yang terakhir ini belum saya buka langsung (lihat url_dibuka). Tidak ada data gagal bayar yang diambil di tahap ini.",
+      "url_dibuka": [
+        "https://swa.co.id/read/170501/tanifund-dukung-permodalan-petani-melalui-crowdlending",
+        "https://keuangan.kontan.co.id/news/tanifund-telah-salurkan-pinjaman-sebesar-rp-868-miliar-kepada-1500-petani",
+        "https://www.industry.co.id/read/91617/tanifund-kantongi-lisensi-ojk-targetkan1-juta-mitra-petani-dan-umkm",
+        "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/OJK-Cabut-Izin-Usaha-Penyelenggara-LPBBTI-PT-Tani-Fund-Madani-Indonesia.aspx"
+      ]
+    },
+    {
+      "perusahaan": "PT Investree Radhika Jaya",
+      "merek": "Investree",
+      "fakta": {
+        "tanggal_izin_usaha": {
+          "isi": "Izin usaha 13 Mei 2019, nomor Kep-45/D.05/2019, berlaku untuk unit konvensional dan unit syariah.",
+          "url": "https://keuangan.kontan.co.id/news/investree-kantongi-izin-usaha-p2p-lending-konvensional-dan-syariah-dari-ojk",
+          "kutipan": "Kep-45/D.05/2019"
+        },
+        "produk": {
+          "isi": "Invoice Financing, Online Seller Financing, Buyer Financing, dan Working Capital Term Loan. Pada 2018 juga pinjaman P2P berbasis syariah dengan tarif sekitar 12-20 persen.",
+          "url": "https://keuangan.kontan.co.id/news/investree-kantongi-izin-usaha-p2p-lending-konvensional-dan-syariah-dari-ojk",
+          "kutipan": "Invoice Financing, Online Seller Financing, Buyer Financing, dan Working Capital Term Loan"
+        },
+        "segmen": {
+          "isi": "UKM, baik perusahaan kelas menengah maupun ritel. Pada 2018, sekitar 95 persen peminjam berskala menengah dengan omzet rata-rata sekitar Rp15 miliar per tahun.",
+          "url": "https://keuangan.kontan.co.id/news/investree-kantongi-izin-usaha-p2p-lending-konvensional-dan-syariah-dari-ojk",
+          "kutipan": "UKM baik perusahaan kelas menengah maupun ritel"
+        },
+        "wilayah": {
+          "isi": "Jabodetabek, Jawa Barat, Jawa Tengah, Jawa Timur, hingga Bali.",
+          "url": "https://keuangan.kontan.co.id/news/investree-kantongi-izin-usaha-p2p-lending-konvensional-dan-syariah-dari-ojk",
+          "kutipan": "Jabodetabek, Jawa Barat, Jawa Tengah, Jawa Timur, hingga Bali"
+        },
+        "saluran": null,
+        "jenis_pendanaan": {
+          "isi": "Produktif (modal kerja, invoice financing, dan pembiayaan penjual/pembeli daring).",
+          "url": "https://keuangan.kontan.co.id/news/investree-kantongi-izin-usaha-p2p-lending-konvensional-dan-syariah-dari-ojk",
+          "kutipan": "Working Capital Term Loan"
+        },
+        "pendapatan": null,
+        "biaya": null,
+        "rencana_gagal_bayar": null,
+        "rencana_data": null,
+        "badan_hukum": {
+          "isi": "PT Investree Radhika Jaya",
+          "url": "https://ojk.go.id/en/berita-dan-kegiatan/siaran-pers/Pages/OJK-Revokes-Business-License-PT-Investree-Radhika-Jaya.aspx",
+          "kutipan": "PT Investree Radhika Jaya"
+        },
+        "modal_disetor": null,
+        "rencana_sdm": {
+          "isi": "CEO Adrian Gunadi (menurut CNN Indonesia, 2018).",
+          "url": "https://www.cnnindonesia.com/ekonomi/20180312120159-84-282290/investree-cicip-bisnis-pinjam-meminjam-berbasis-syariah",
+          "kutipan": "CEO Adrian Gunadi"
+        },
+        "layanan": null,
+        "calon_pelanggan_awal": {
+          "isi": "Peminjam: UKM menengah dan ritel. Pemberi pinjaman ritel: mayoritas milenial 25-30 tahun; target institusi bank syariah, BPD, dan multifinance (2018).",
+          "url": "https://www.cnnindonesia.com/ekonomi/20180312120159-84-282290/investree-cicip-bisnis-pinjam-meminjam-berbasis-syariah",
+          "kutipan": "mayoritas milenial berusia 25-30 tahun"
+        },
+        "tenor_dan_plafon": null,
+        "deskripsi_singkat": {
+          "isi": "PT Investree Radhika Jaya adalah penyelenggara layanan pendanaan bersama berbasis teknologi informasi yang mempertemukan pemberi dana dengan pelaku UKM. Produknya mencakup invoice financing, pembiayaan penjual dan pembeli daring, serta term loan modal kerja.",
+          "url": "https://keuangan.kontan.co.id/news/investree-kantongi-izin-usaha-p2p-lending-konvensional-dan-syariah-dari-ojk",
+          "kutipan": "Invoice Financing, Online Seller Financing, Buyer Financing, dan Working Capital Term Loan"
+        }
+      },
+      "catatan_peristiwa": "Izin dicabut melalui KEP-53/D.06/2024 tanggal 21 Oktober 2024 (OJK), alasan utama pelanggaran ketentuan ekuitas minimum dan ketentuan lain POJK 10/POJK.05/2022, serta kinerja yang memburuk sehingga mengganggu operasional dan layanan kepada publik. Lender dan borrower disebut dalam pengumuman. Pembubaran dan kasus pidana (dugaan penghimpunan dana tanpa izin, mantan direksi ditahan 2025) berasal dari hasil pencarian yang belum saya buka langsung; tidak dimasukkan ke field.",
+      "url_dibuka": [
+        "https://keuangan.kontan.co.id/news/investree-kantongi-izin-usaha-p2p-lending-konvensional-dan-syariah-dari-ojk",
+        "https://www.cnnindonesia.com/ekonomi/20180312120159-84-282290/investree-cicip-bisnis-pinjam-meminjam-berbasis-syariah",
+        "https://ojk.go.id/en/berita-dan-kegiatan/siaran-pers/Pages/OJK-Revokes-Business-License-PT-Investree-Radhika-Jaya.aspx",
+        "https://katadata.co.id/berita/2019/05/16/usai-danamas-ojk-umumkan-empat-fintech-yang-kantongi-izin-final"
+      ]
+    },
+    {
+      "perusahaan": "PT Akur Dana Abadi",
+      "merek": "Jembatan Emas",
+      "fakta": {
+        "tanggal_izin_usaha": {
+          "isi": "Termasuk daftar fintech yang baru menerima izin OJK, dalam daftar status 5 April 2019 (106 fintech berizin). Nomor izin awal tidak ditemukan pada sumber yang dibuka.",
+          "url": "https://www.cnnindonesia.com/ekonomi/20190410190058-78-385103/ojk-rilis-daftar-106-fintech-berizin",
+          "kutipan": "PT Akur Dana Abadi (Jembatan Emas)"
+        },
+        "produk": {
+          "isi": "Pinjaman produktif (fokus pada pinjaman produktif). Pernah bermitra dengan Bank BJB untuk penyaluran kredit melalui fintech lending (tidak dibuka langsung).",
+          "url": "https://insight.kontan.co.id/news/pinjaman-fintech-lending-ke-sektor-produktif-masih-menantang",
+          "kutipan": "fokus ke pinjaman produktif"
+        },
+        "segmen": null,
+        "wilayah": null,
+        "saluran": null,
+        "jenis_pendanaan": {
+          "isi": "Produktif.",
+          "url": "https://insight.kontan.co.id/news/pinjaman-fintech-lending-ke-sektor-produktif-masih-menantang",
+          "kutipan": "fokus ke pinjaman produktif"
+        },
+        "pendapatan": null,
+        "biaya": null,
+        "rencana_gagal_bayar": null,
+        "rencana_data": null,
+        "badan_hukum": {
+          "isi": "PT Akur Dana Abadi",
+          "url": "https://www.cnnindonesia.com/ekonomi/20190410190058-78-385103/ojk-rilis-daftar-106-fintech-berizin",
+          "kutipan": "PT Akur Dana Abadi (Jembatan Emas)"
+        },
+        "modal_disetor": null,
+        "rencana_sdm": null,
+        "layanan": null,
+        "calon_pelanggan_awal": null,
+        "tenor_dan_plafon": null,
+        "deskripsi_singkat": {
+          "isi": "PT Akur Dana Abadi melalui platform Jembatan Emas adalah penyelenggara layanan pendanaan bersama berbasis teknologi informasi yang berfokus pada pinjaman produktif. Platform ini termasuk daftar fintech berizin OJK pada 2019.",
+          "url": "https://insight.kontan.co.id/news/pinjaman-fintech-lending-ke-sektor-produktif-masih-menantang",
+          "kutipan": "fokus ke pinjaman produktif"
+        }
+      },
+      "catatan_peristiwa": "Berhenti menerima pendaftaran dan pencairan pinjaman (dilaporkan Bisnis.com, 2023, belum dibuka langsung; artikel 403). Izin dicabut melalui KEP-33/D.06/2024 tanggal 3 Juli 2024 dan pengembalian izin disetujui OJK; alasan: belum mampu memenuhi persyaratan permodalan (ekuitas minimum dan jumlah direksi). Pengembalian izin disetujui 12 Juli 2024 menurut hasil pencarian (belum dibuka langsung).",
+      "url_dibuka": [
+        "https://www.cnnindonesia.com/ekonomi/20190410190058-78-385103/ojk-rilis-daftar-106-fintech-berizin",
+        "https://insight.kontan.co.id/news/pinjaman-fintech-lending-ke-sektor-produktif-masih-menantang",
+        "https://www.kabarbursa.com/makro/ojk-cabut-izin-usaha-dua-pinjaman-online"
+      ]
+    },
+    {
+      "perusahaan": "PT Danafix Online Indonesia",
+      "merek": "Danafix",
+      "fakta": {
+        "tanggal_izin_usaha": {
+          "isi": "Nomor registrasi OJK S-1111/NB.213/2018 (sesuai POJK 77/POJK.01/2016). Tanggal izin tidak disebutkan di sumber yang dibuka.",
+          "url": "https://infobanknews.com/ojk-cabut-izin-usaha-danafix-online-ini-dia-profil-perusahaannya/",
+          "kutipan": "S-1111/NB.213/2018"
+        },
+        "produk": {
+          "isi": "Pinjaman online tunai melalui aplikasi Danafix, dengan promo First Loan For Free bagi pelanggan baru.",
+          "url": "https://timesindonesia.co.id/ekonomi/227994/hadirkan-pinjaman-berbasis-online-danafix-telah-terdaftar-ojk",
+          "kutipan": "First Loan For Free"
+        },
+        "segmen": {
+          "isi": "Pelanggan baru; sosialisasi edukasi juga ditujukan untuk generasi muda.",
+          "url": "https://timesindonesia.co.id/ekonomi/227994/hadirkan-pinjaman-berbasis-online-danafix-telah-terdaftar-ojk",
+          "kutipan": "Pelanggan baru"
+        },
+        "wilayah": {
+          "isi": "Kantor pusat di Menara Dea, Kawasan Mega Kuningan, Jakarta Selatan. Sosialisasi direncanakan di 12 kota.",
+          "url": "https://infobanknews.com/ojk-cabut-izin-usaha-danafix-online-ini-dia-profil-perusahaannya/",
+          "kutipan": "Menara Dea, Tower 2, Lantai 2, Suite 202, Kawasan Mega Kuningan, Jakarta Selatan"
+        },
+        "saluran": {
+          "isi": "Aplikasi Danafix di Google Play sejak 18 Juni 2019; kegiatan sosialisasi tatap muka di beberapa kota.",
+          "url": "https://timesindonesia.co.id/ekonomi/227994/hadirkan-pinjaman-berbasis-online-danafix-telah-terdaftar-ojk",
+          "kutipan": "Google Playstore sejak 18 Juni 2019"
+        },
+        "jenis_pendanaan": null,
+        "pendapatan": null,
+        "biaya": {
+          "isi": "Bunga pinjaman 15% per bulan dibebankan kepada peminjam (bunga, bukan biaya platform; sumber pendapatan platform tidak disebut).",
+          "url": "https://infobanknews.com/ojk-cabut-izin-usaha-danafix-online-ini-dia-profil-perusahaannya/",
+          "kutipan": "Bunga: 15% per bulan"
+        },
+        "rencana_gagal_bayar": null,
+        "rencana_data": null,
+        "badan_hukum": {
+          "isi": "PT Danafix Online Indonesia",
+          "url": "https://infobanknews.com/ojk-cabut-izin-usaha-danafix-online-ini-dia-profil-perusahaannya/",
+          "kutipan": "PT (Perseroan Terbatas)"
+        },
+        "modal_disetor": null,
+        "rencana_sdm": null,
+        "layanan": {
+          "isi": "Daring: aplikasi dan sistem elektronik (website dan aplikasi).",
+          "url": "https://timesindonesia.co.id/ekonomi/227994/hadirkan-pinjaman-berbasis-online-danafix-telah-terdaftar-ojk",
+          "kutipan": "Google Playstore sejak 18 Juni 2019"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Pelanggan baru pinjaman pertama (promo First Loan For Free).",
+          "url": "https://timesindonesia.co.id/ekonomi/227994/hadirkan-pinjaman-berbasis-online-danafix-telah-terdaftar-ojk",
+          "kutipan": "First Loan For Free"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Plafon Rp500.000 hingga Rp15 juta; tenor 91 hingga 180 hari.",
+          "url": "https://infobanknews.com/ojk-cabut-izin-usaha-danafix-online-ini-dia-profil-perusahaannya/",
+          "kutipan": "Rp500.000 hingga Rp15 juta; tenor 91 hingga 180 hari"
+        },
+        "deskripsi_singkat": {
+          "isi": "PT Danafix Online Indonesia adalah penyelenggara pinjaman daring berbasis aplikasi. Produknya pinjaman tunai Rp500.000 hingga Rp15 juta dengan tenor 91 sampai 180 hari.",
+          "url": "https://infobanknews.com/ojk-cabut-izin-usaha-danafix-online-ini-dia-profil-perusahaannya/",
+          "kutipan": "Rp500.000 hingga Rp15 juta"
+        }
+      },
+      "catatan_peristiwa": "Izin dicabut melalui KEP-6/D.06/2023 tanggal 29 Agustus 2023 (pengumuman 2023) atas permohonan pengembalian izin dari perusahaan. Perusahaan dilarang berusaha sebagai penyelenggara P2P dan wajib RUPS pembubaran serta tim likuidasi yang menyelesaikan hak dan kewajiban lender dan borrower. Tanggal berhenti operasi (April 2023) dan nama direktur utama berasal dari hasil pencarian yang belum saya buka langsung; tidak dimasukkan ke field.",
+      "url_dibuka": [
+        "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/OJK-Cabut-Izin-Usaha-Perusahaan-Penyelenggara-Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi-PT-Danafix-Online-Indo.aspx",
+        "https://infobanknews.com/ojk-cabut-izin-usaha-danafix-online-ini-dia-profil-perusahaannya/",
+        "https://timesindonesia.co.id/ekonomi/227994/hadirkan-pinjaman-berbasis-online-danafix-telah-terdaftar-ojk"
+      ]
+    }
+  ]
+}

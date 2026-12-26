@@ -1,0 +1,67 @@
+{"dicari_pada":"2026-12-01","metode":"cari_api.py (Wayback, DuckDuckGo, ambil langsung) + WebSearch","entitas":[
+{"merek":"Danamas","perusahaan":"PT Pasar Dana Pinjaman",
+ "fakta":{
+  "produk":{"isi":"Pinjaman modal kerja (sisi peminjam); pendanaan kepada reseller pulsa (sisi pemberi)","url":"https://web.archive.org/web/20181114183325/https://danamas.co.id/web/HomeAction_home.action","kutipan":"Pinjaman modal kerja mulai dari Rp. 500,000","keadaan_terbaru":false},
+  "segmen":{"isi":"Pelaku usaha (penerima pinjaman untuk usaha produktif)","url":"https://web.archive.org/web/20181114183325/https://danamas.co.id/web/HomeAction_home.action","kutipan":"Saatnya mengembangkan usaha yang produktif","keadaan_terbaru":false},
+  "layanan":{"isi":"Daring: unduh aplikasi Danamas dan web; kantor pusat Jakarta Pusat, kantor operasional Jakarta Barat","url":"https://web.archive.org/web/20181114183325/https://danamas.co.id/web/HomeAction_home.action","kutipan":"Download GRATIS Aplikasinya","keadaan_terbaru":false},
+  "wilayah":{"isi":"Jakarta Pusat dan Jakarta Barat (lokasi kantor)","url":"https://web.archive.org/web/20181114183325/https://danamas.co.id/web/HomeAction_home.action","kutipan":"Kantor Pusat Sinar Mas Land Plaza Tower I ... Jakarta Pusat 10350; Kantor Operasional ... Jakarta Barat 11450","keadaan_terbaru":false},
+  "jenis_pendanaan":{"isi":"produktif (pinjaman modal kerja)","url":"https://web.archive.org/web/20181114183325/https://danamas.co.id/web/HomeAction_home.action","kutipan":"Pinjaman modal kerja mulai dari Rp. 500,000","keadaan_terbaru":false},
+  "rencana_gagal_bayar":{"isi":"Kelayakan usaha sebagai agunan utama; risiko gagal bayar ditanggung Pemberi Pinjaman","url":"https://web.archive.org/web/20181114183325/https://danamas.co.id/web/HomeAction_home.action","kutipan":"Kelayakan usaha yang menjadi agunan utama; Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman","keadaan_terbaru":false},
+  "tenor_dan_plafon":{"isi":"Tenor 1 minggu sampai 1 tahun; plafon mulai Rp500.000 (batas atas tidak disebut)","url":"https://web.archive.org/web/20181114183325/https://danamas.co.id/web/HomeAction_home.action","kutipan":"Jangka waktu mulai dari 1 minggu hingga 1 tahun","keadaan_terbaru":false}
+ },
+ "masih_kosong":{
+  "pendapatan":"Wayback help/UMUM 2019 (hanya deskripsi umum, tanpa angka biaya); beranda 2018 (kata 'Biaya yang terjangkau' tanpa angka); WebSearch menemukan PDF laporan di danamas.co.id, tetapi hasil wb PDF berupa biner dan tidak bisa dicari teksnya",
+  "biaya":"Sama seperti pendapatan; tidak ada angka biaya utama di snapshot yang terbaca",
+  "modal_disetor":"WebSearch menemukan PDF Laporan Tahunan 2018-2021 dan Pernyataan Keuangan 2017-2023 di danamas.co.id; ambil gagal (404 / URL bermasalah), wb PDF 2019 terambil tetapi teks biner tidak memuat kata 'disetor' yang terbaca",
+  "rencana_sdm":"Beranda 2018 dan halaman bantuan tidak memuat direksi/komisaris; WebSearch menyebut pemegang saham PT Sinar Mas Multiartha Tbk 66,66% dan Itochu 33,34% (laporan 2020), tanpa daftar direksi",
+  "calon_pelanggan_awal":"Beranda 2018 hanya memuat angka pinjaman terealisasi (bukan tahap awal)"
+ },
+ "catatan_peristiwa":"Tidak ada peristiwa status pada sumber yang dibuka."},
+{"merek":"Crowdo","perusahaan":"PT Mediator Komunitas Indonesia",
+ "fakta":{
+  "produk":{"isi":"Credit Line, Rekening Bank, Digitalisasi Supply Chain (B2B)","url":"https://crowdo.co.id/","kutipan":"Solusi Keuangan B2B Terintegrasi","keadaan_terbaru":true},
+  "wilayah":{"isi":"Jangkauan 30+ provinsi","url":"https://crowdo.co.id/","kutipan":"30+ Provinsi dengan jangkaun layanan luas","keadaan_terbaru":true},
+  "layanan":{"isi":"Kantor Sona Topas Lantai 12, Jl. Jend. Sudirman Kav 26, Jakarta Selatan (keadaan terbaru)","url":"https://crowdo.co.id/","kutipan":"Sona Topas Lantai 12, Jl. Jend. Sudirman Kav 26, Jakarta Selatan","keadaan_terbaru":true}
+ },
+ "masih_kosong":{
+  "modal_disetor":"Wayback crowdo.co.id 2019-2021: 0 snapshot (cdx kosong, wb tidak menemukan); WebSearch: tidak ada angka modal disetor, hanya izin dan kantor",
+  "biaya":"Halaman 'Biaya & Mata Uang' ada di menu situs 2026 tetapi isinya tidak terbaca; Wayback 2019-2021 kosong",
+  "pendapatan":"Sama seperti biaya; tidak ada snapshot awal",
+  "saluran":"Tidak ada snapshot awal; situs 2026 tidak merinci kanal",
+  "jenis_pendanaan":"Tidak ada snapshot awal; produk 2026 belum menjelaskan jenis",
+  "calon_pelanggan_awal":"Tidak ditemukan pada snapshot awal",
+  "tenor_dan_plafon":"Tidak ditemukan angka pada situs 2026"
+ },
+ "catatan_peristiwa":"Situs 2026 memuat NPL 100% dan kategori Macet 100% per 30 September 2026; tidak dimasukkan ke fakta."},
+{"merek":"JULO","perusahaan":"PT JULO Teknologi Finansial",
+ "fakta":{
+  "produk":{"isi":"Kredit Tanpa Agunan (KTA): JULO Cicil dan JULO Mini","url":"https://www.julo.co.id/faq.html","kutipan":"Pinjaman JULO adalah Kredit Tanpa Agunan (KTA) yang ditawarkan secara eksklusif kepada pengguna smartphone Android di Indonesia","keadaan_terbaru":false},
+  "segmen":{"isi":"Pengguna smartphone Android; masyarakat yang tidak memiliki rekening bank atau ditolak bank; pengusaha mikro (program UNCDF 2019)","url":"https://www.julo.co.id/about.html","kutipan":"mereka yang tak memiliki rekening bank, mereka yang tidak memiliki sejarah kredit dan ditolak oleh bank","keadaan_terbaru":false},
+  "wilayah":{"isi":"Seluruh Indonesia (berbasis di Jakarta)","url":"https://www.julo.co.id/about.html","kutipan":"JULO kini melayani akses pinjaman di seluruh Indonesia","keadaan_terbaru":false},
+  "layanan":{"isi":"Daring: pengajuan dan pencairan lewat aplikasi smartphone; keputusan dan pencairan 1-2 hari kerja","url":"https://www.julo.co.id/faq.html","kutipan":"Anda akan menerima keputusan dan pencairan dana dalam waktu 1 - 2 hari kerja.","keadaan_terbaru":false},
+  "jenis_pendanaan":{"isi":"campuran: konsumtif (KTA) dan produktif (modal kerja pengusaha mikro, program UNCDF)","url":"https://web.archive.org/web/20200107191914/http://julo.co.id:80/blog/bantu-dorong-inklusi-keuangan-julo-undcf-telah-membantu-505-pengusaha-mikro-wanita/","kutipan":"mereka menggunakan pinjaman tersebut digunakan untuk membeli bahan baku dan modal kerja","keadaan_terbaru":false},
+  "pendapatan":{"isi":"Biaya provisi 5% dari pinjaman, dikenakan di awal sebelum dana cair","url":"https://www.julo.co.id/faq.html","kutipan":"Biaya provisi sebesar 5% dari pinjaman dikenakan diawal sebelum dana dicairkan","keadaan_terbaru":false},
+  "biaya":{"isi":"Bunga JULO Cicil 3% sampai 6% per bulan; JULO Mini 0,33% per hari; biaya keterlambatan sesuai ketentuan","url":"https://www.julo.co.id/faq.html","kutipan":"Untuk produk JULO Cicil adalah 3% hingga 6% per bulan; Untuk produk JULO Mini adalah 0.33% per hari","keadaan_terbaru":false},
+  "tenor_dan_plafon":{"isi":"Pinjaman 1,9 juta sampai 4 juta dengan durasi 3-6 bulan (program UNCDF 2019)","url":"https://web.archive.org/web/20200107191914/http://julo.co.id:80/blog/bantu-dorong-inklusi-keuangan-julo-undcf-telah-membantu-505-pengusaha-mikro-wanita/","kutipan":"Pinjaman yang diterima oleh nasabah JULO berkisar antara 1,9 juta hingga 4 juta rupiah dengan durasi pengembalian 3 hingga 6 bulan.","keadaan_terbaru":false}
+ },
+ "masih_kosong":{
+  "modal_disetor":"WebSearch: tidak ada angka modal disetor; hanya investor (Credit Saison, Skystar, Saratoga, East Ventures, dll.) dan izin KEP-16/D.05/2020; Wayback about/faq 2020 tidak memuat modal; laporan keuangan tidak ditemukan",
+  "rencana_sdm":"Wayback about 2020 tidak memuat direksi; WebSearch belum menemukan nama direksi di sumber yang terbaca",
+  "saluran":"Aplikasi Android (Google Play) disebut di beranda dan FAQ 2020; kanal lain tidak ditemukan",
+  "calon_pelanggan_awal":"Tahap awal menargetkan masyarakat tanpa rekening bank (about 2020); angka jumlah calon pelanggan awal tidak ada"
+ },
+ "catatan_peristiwa":"Snapshot 2020 memuat dua tarif bunga berbeda dan peringatan risiko; tidak dicatat sebagai peristiwa status."},
+{"merek":"OVO Finansial (sebelumnya Taralite)","perusahaan":"PT Indonusa Bara Sejahtera",
+ "fakta":{
+  "segmen":{"isi":"Merchant online (pelaku usaha online)","url":"https://web.archive.org/web/20200803225750/https://www.taralite.com/","kutipan":"Taralite - Pinjaman Untuk Merchant Online Tanpa Agunan","keadaan_terbaru":false}
+ },
+ "masih_kosong":{
+  "modal_disetor":"WebSearch: tidak ditemukan; hasil hanya PT Indowana Bara Mining Coal yang namanya mirip dan tidak terkait; wbdaftar ovofinansial.com 2020-2021 kosong; wbdaftar taralite.com 2020 menghasilkan 15 laman tanpa halaman tentang atau laporan",
+  "rencana_sdm":"wbdaftar taralite.com 2020 tidak memuat halaman tentang atau manajemen; ovofinansial.com tidak ada snapshot",
+  "wilayah":"Tidak ditemukan pada snapshot taralite 2020",
+  "layanan":"Tidak ada halaman kantor pada snapshot taralite 2020 yang terbaca",
+  "pendapatan":"Tidak ditemukan; halaman tarif tidak ada di snapshot",
+  "biaya":"Tidak ditemukan; halaman tarif tidak ada di snapshot"
+ },
+ "catatan_peristiwa":"KPPU mengusut dugaan kartel 97 pinjol termasuk OVO Finansial (detik, 18 Sep 2025), belum berkekuatan hukum; tidak dimasukkan ke fakta."}
+]}

@@ -1,0 +1,84 @@
+{
+ "dicari_pada": "2026-12-03",
+ "entitas": [
+  {
+   "merek": "OVO Finansial",
+   "perusahaan": "PT Indonusa Bara Sejahtera",
+   "fakta": {
+    "wilayah": {
+     "isi": "Seluruh Indonesia (sebelumnya Taralite, layanan untuk merchant online dan UMKM).",
+     "url": "https://web.archive.org/web/20221126080854/https://www.taralite.com/assets/documents/faq.pdf",
+     "kutipan": "Bisa, Taralite menyediakan pinjaman untuk masyarakat di seluruh Indonesia.",
+     "tanggal_sumber": "2022-11-26",
+     "jenis": "langsung"
+    },
+    "pendapatan": {
+     "isi": "Biaya provisi dari pengajuan pinjaman, mulai dari 2% dari total pengajuan (minimum Rp100.000).",
+     "url": "https://web.archive.org/web/20221126080854/https://www.taralite.com/assets/documents/faq.pdf",
+     "kutipan": "Biaya provisi yang kami kenakan mulai dari 2% dari total pengajuan pinjaman (minimum Rp 100.000).",
+     "tanggal_sumber": "2022-11-26",
+     "jenis": "langsung"
+    },
+    "rencana_data": {
+     "isi": "Data pribadi hanya dipakai untuk verifikasi kredit, tidak dijual atau dibagikan demi kepentingan komersil; data disimpan di peladen di Indonesia.",
+     "url": "https://web.archive.org/web/20230315085750/https://static.taralite.com/lending/taralite-com/assets/files/privacy-policy.pdf",
+     "kutipan": "Kami tidak memberikan atau menjual data Anda kepada pihak ketiga tanpa adanya persetujuan dari anda serta tujuan yang jelas.",
+     "tanggal_sumber": "2023-03-15",
+     "jenis": "langsung"
+    },
+    "layanan": {
+     "isi": "Daring: layanan pinjaman melalui situs web taralite.com (data disimpan di peladen Indonesia); alamat kantor fisik tidak ditemukan di sumber yang dibuka.",
+     "url": "https://web.archive.org/web/20230315085750/https://static.taralite.com/lending/taralite-com/assets/files/privacy-policy.pdf",
+     "kutipan": "Semua informasi yang Anda berikan kepada kami disimpan dengan aman di peladen di negara Indonesia.",
+     "tanggal_sumber": "2023-03-15",
+     "jenis": "langsung"
+    }
+   },
+   "masih_kosong": {
+    "biaya": "Dicoba: laman OVO (ovofinansial.com, arsip 2023 hanya judul), FAQ dan kebijakan privasi Taralite (arsip 2022-2023, tidak memuat beban), OJK direktori fintech dan daftar penyelenggara (tanpa laporan keuangan), Bareksa dan Kontan (2020, tanpa angka beban), pencarian web laporan keuangan PT Indonusa Bara Sejahtera (tidak ada hasil relevan), arsip PDF Wayback ovofinansial.com dan taralite.com (tidak ada hasil dari cdx)."
+   }
+  },
+  {
+   "merek": "Restock.ID",
+   "perusahaan": "PT Cerita Teknologi Indonesia",
+   "fakta": {
+    "pendapatan": {
+     "isi": "Pendapatan PT Cerita Teknologi Indonesia tahun 2020 sebesar Rp1.922.207.420 (laporan keuangan audit tahun 2020; tahun 2019 Rp332.578.000). Platform memungut biaya layanan platform dalam skema pembiayaan.",
+     "url": "https://web.archive.org/web/20211017162425/https://restock.id/financial-report-download/Laporan%20Keuangan%20Restock%20-%2020210730161732142974.pdf",
+     "kutipan": "PENDAPATAN                          1.922.207.420               5j                332.578.000",
+     "tanggal_sumber": "2020-12-31",
+     "jenis": "langsung"
+    },
+    "biaya": {
+     "isi": "Total beban usaha tahun 2020 sebesar Rp3.522.358.368 (jumlah beban kelompok 5k, 5l, 5m dari laporan laba rugi 2020).",
+     "url": "https://web.archive.org/web/20211017162425/https://restock.id/financial-report-download/Laporan%20Keuangan%20Restock%20-%2020210730161732142974.pdf",
+     "kutipan": "BEBAN ADMINISTRASI DAN UMUM 3.449.767.968 5m; RUGI USAHA (1.600.150.948)",
+     "tanggal_sumber": "2020-12-31",
+     "jenis": "disimpulkan"
+    },
+    "rencana_sdm": {
+     "isi": "Anggota Direksi: Muhammad Farid Andika (Direktur Utama/CEO), Rega Prasidhagiwa Sardjono (Chief Sales Officer), Muhammad Audi Vialdo (Chief Risk Officer). Dewan Komisaris dicantumkan di laman tim.",
+     "url": "https://web.archive.org/web/20210116035048/https://restock.id/about",
+     "kutipan": "Muhammad Farid Andika (Warga Negara Indonesia) merupakan Direktur Utama",
+     "tanggal_sumber": "2021-01-16",
+     "jenis": "langsung"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Pelaku UMKM yang membutuhkan pembiayaan untuk mengembangkan usaha, dengan pemberi pembiayaan sebagai mitra dana.",
+     "url": "https://web.archive.org/web/20210116035048/https://restock.id/about",
+     "kutipan": "RESTOCK adalah peer-to-peer lending platform di Indonesia yang menghubungkan pelaku UMKM yang",
+     "tanggal_sumber": "2021-01-16",
+     "jenis": "langsung"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Tenor 1 sampai 24 bulan (simulasi pembiayaan). Plafon maksimal tidak tercantum; pembiayaan di luar Jabodetabek, Banten, dan Bandung harus di atas Rp200 juta.",
+     "url": "https://web.archive.org/web/20210116021158/https://restock.id/borrower/product",
+     "kutipan": "Minimal 1 bulan dan maksimal 24 bulan.",
+     "tanggal_sumber": "2021-01-16",
+     "jenis": "langsung"
+    }
+   },
+   "masih_kosong": {}
+  }
+ ]
+}

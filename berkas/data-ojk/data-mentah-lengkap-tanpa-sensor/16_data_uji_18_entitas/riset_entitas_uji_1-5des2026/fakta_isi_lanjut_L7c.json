@@ -1,0 +1,36 @@
+{
+ "dicari_pada": "2026-12-03",
+ "kode": "L7c",
+ "entitas": [
+  {
+   "merek": "TaniFund",
+   "perusahaan": "PT Tani Fund Madani Indonesia",
+   "fakta": {},
+   "masih_kosong": {
+    "biaya": "Laporan keuangan PT Tani Fund Madani Indonesia 2021 (diunggah pihak ketiga di id.scribd.com/document/863449083, 131 halaman): cache hanya memuat halaman 1 (surat pernyataan direksi, total aset Rp 17.664.293.219 dan total liabilitas Rp 15.278.855.535 dari ringkasan halaman, tanpa baris beban). Laporan laba rugi tidak terbaca. Arsip tanifund.com (about-us 2020, blog, regulasi, daftar PDF wbpdf) tidak memuat laporan keuangan perusahaan. Berita pencabutan izin (kontan, antaranews, tempo, OJK) tidak memuat angka beban. Pencarian ddg 'laporan keuangan PT Tani Fund Madani Indonesia' dan 'laba rugi beban umum dan administrasi 2021' tidak menghasilkan halaman laba rugi."
+   }
+  },
+  {
+   "merek": "Jembatan Emas",
+   "perusahaan": "PT Akur Dana Abadi",
+   "fakta": {
+    "biaya": {
+     "isi": "Total beban usaha tahun 2022 sekitar Rp2.668.161.723, dihitung dari pendapatan Rp435.559.319 ditambah rugi sebelum pajak Rp2.232.602.404 (rumus: beban = pendapatan + rugi sebelum pajak; disimpulkan). Pembagian rinci beban tidak tercantum jelas pada teks laporan yang terbaca.",
+     "url": "https://web.archive.org/web/20230610143828/https://www.jembatanemas.id/wp-content/uploads/2023/05/PT-ADA_2022_FINAL_.pdf",
+     "kutipan": "Rugi usaha sebelum pajak penghasilan (2.232.602.404)",
+     "tanggal_sumber": "2022",
+     "jenis": "disimpulkan"
+    }
+   },
+   "masih_kosong": {}
+  },
+  {
+   "merek": "Danafix",
+   "perusahaan": "PT Danafix Online Indonesia",
+   "fakta": {},
+   "masih_kosong": {
+    "biaya": "Laporan posisi keuangan 2020 (danafix.id/annualreport2020, arsip 20210927041207): tautan PDF '/annualreport2020.pdf' tidak punya snapshot Wayback (wb dan wbpdf danafix.id 2019-2023 kosong). Salinan 123dok.com (dokumen 'Annual Report Danafix Indonesia', memuat laporan laba rugi 2020) diblokir Cloudflare (HTTP 403 dan halaman tantangan), tidak terbaca. Arsip danafix.id lain (about-danafix, faq, privacy policy, loan repayment, kebijakan privasi) tidak memuat laporan keuangan. Pencarian ddg 'laporan keuangan PT Danafix Online Indonesia' dan pemberitaan/OJK (pencabutan izin) tidak memuat angka beban."
+   }
+  }
+ ]
+}

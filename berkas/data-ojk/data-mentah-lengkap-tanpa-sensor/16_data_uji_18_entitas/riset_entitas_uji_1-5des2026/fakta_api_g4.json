@@ -1,0 +1,82 @@
+{
+ "dicari_pada": "2026-12-01",
+ "metode": "cari_api.py (Wayback, DuckDuckGo, ambil langsung) + WebSearch",
+ "entitas": [
+  {
+   "merek": "Danafix",
+   "perusahaan": "PT Danafix Online Indonesia",
+   "fakta": {
+    "pendapatan": {
+     "isi": "Biaya platform 3% per bulan (dipotong dari dana pemberi pinjaman), menurut halaman Danafix tahun 2020",
+     "url": "https://web.archive.org/web/20200814131028/https://danafix.id/about-danafix",
+     "kutipan": "Biaya platform : Rp. 3% per bulan",
+     "keadaan_terbaru": false
+    }
+   },
+   "masih_kosong": {
+    "jenis_pendanaan": "wb about-danafix, faq (2020), annualreport2020 (2021), ddg gagal; WebSearch: tidak ada istilah produktif/konsumtif. Produknya disebut 'Pinjaman Dana Tunai' tetapi tidak dinyatakan konsumtif, jadi tidak ditebak.",
+    "modal_disetor": "WebSearch 'laporan keuangan PT Danafix Online Indonesia modal disetor' (hanya OJK, Jobstreet); wb annualreport2020 hanya memuat tautan PDF 'Laporan Posisi Keuangan 2020' yang URL PDF-nya belum tertangkap di cache",
+    "rencana_gagal_bayar": "wb about-danafix, faq, loan-repayment: hanya biaya keterlambatan Rp100.000 dan pembayaran saat jatuh tempo, tidak ada credit scoring/asuransi/agunan/penagihan/dana proteksi",
+    "rencana_data": "wb kebijakan-privasi (2022) dicoba, hasil grep kosong; privacy_policy_web (2020) belum diperiksa",
+    "rencana_sdm": "WebSearch: Jobstreet memuat ukuran 51-100 karyawan (tautan id.jobstreet.com/companies/danafix-online-indonesia-168550277638015) tetapi ambil langsung tidak memuat kutipan yang bisa diverifikasi; direksi/komisaris tidak ditemukan"
+   },
+   "catatan_peristiwa": "Izin dicabut KEP-6/D.06/2023 tanggal 29 Agustus 2023 setelah perusahaan mengembalikan izin (OJK PENG-19/PL.02/2023). Peristiwa ini tidak dimasukkan ke isian."
+  },
+  {
+   "merek": "Ringan",
+   "perusahaan": "PT Ringan Teknologi Indonesia",
+   "fakta": {},
+   "masih_kosong": {
+    "semua isian bisnis (produk, segmen, wilayah, saluran, jenis_pendanaan, pendapatan, biaya, rencana_gagal_bayar, rencana_data, modal_disetor, rencana_sdm, layanan, calon_pelanggan_awal, tenor_dan_plafon, deskripsi_singkat)": "wb ringan.id 2022 dan wb ringan.id/contact (2023) dicoba: snapshot 2022 ternyata portal berita 'Ringan.iD' (entitas lain, tidak dipakai). WebSearch 'PT Ringan Teknologi Indonesia LPBBTI modal disetor pemegang saham' hanya memberi info pencabutan izin dan likuidasi (Bisnis.com 2026). Domain ringan.id tidak menghasilkan halaman bisnis dari OJK/Wayback."
+   },
+   "catatan_peristiwa": "Izin dicabut KEP-17/D.06/2025 berlaku 24 April 2025 setelah perusahaan mengembalikan izin (OJK PENG-21.PL.02.2025). Kontan dan Katadata menyebut alasan proyeksi kerugian berkelanjutan. Sekarang dalam tahap akhir likuidasi (Bisnis.com, 8 Oktober 2026). Peristiwa ini tidak dimasukkan ke isian."
+  },
+  {
+   "merek": "Crowde",
+   "perusahaan": "PT Crowde Membangun Bangsa",
+   "fakta": {
+    "rencana_data": {
+     "isi": "Data pengguna dilindungi dengan perangkat keamanan teruji; cookie disimpan dalam data terenkripsi (kebijakan privasi, snapshot Mei 2021)",
+     "url": "https://web.archive.org/web/20210516061339/https://www.crowde.co/privacy-policy",
+     "kutipan": "akan dilindungi dengan upaya terbaik CROWDE melalui perangkat keamanan teruji",
+     "keadaan_terbaru": false
+    }
+   },
+   "masih_kosong": {
+    "pendapatan": "wb ourStory (2021) dan help (2021) tidak memuat persentase biaya platform; WebSearch hanya memberi kenaikan pendapatan penjualan 2024 dari EMIS (bukan biaya platform)",
+    "biaya": "wb ourStory (2021): 'Affordable fees starting from - % per Month' kosong, tidak ada angka",
+    "modal_disetor": "WebSearch 'laporan keuangan PT Crowde Membangun Bangsa modal disetor' tidak menemukan angka (EMIS berbayar; OJK pencabutan tidak memuat modal)",
+    "tenor_dan_plafon": "wb ourStory dan help (2021) dicoba, tidak ada tenor atau plafon"
+   },
+   "catatan_peristiwa": "Izin dicabut KEP-68/D.06/2025 tanggal 6 November 2025 (OJK PENG-54.PL.02.2025). Penyidikan tindak pidana selesai 28 Januari 2026. Tidak dimasukkan ke isian."
+  },
+  {
+   "merek": "Maucash",
+   "perusahaan": "PT Astra Welab Digital Arta",
+   "fakta": {
+    "layanan": {
+     "isi": "Daring (aplikasi) dengan kantor di Menara FIF lt 16, Jl. TB Simatupang Kav 15, Jakarta Selatan, halaman arsip Oktober 2019",
+     "url": "https://web.archive.org/web/20191028070841/https://maucash.id/",
+     "kutipan": "Menara FIF lt 16. Jl TB Simatupang kav 15 Cilandak, Kota Jakarta Selatan",
+     "keadaan_terbaru": false
+    },
+    "saluran": {
+     "isi": "Layanan telepon Halo Maucash 1500-396 dan email halo@maucash.id; pengaduan melalui telepon dan media lain (halaman Bantuan, 2019)",
+     "url": "https://web.archive.org/web/20190718212806/https://maucash.id/bantuan.html",
+     "kutipan": "melalui layanan Halo Maucash di 1500-396",
+     "keadaan_terbaru": false
+    }
+   },
+   "masih_kosong": {
+    "pendapatan": "wb beranda 2019 dan bantuan 2019 tidak memuat biaya platform; WebSearch tidak menemukan persentase",
+    "biaya": "wb beranda 2019 dicari, hanya klausul umum tentang bunga dan biaya lainnya, tanpa angka",
+    "rencana_gagal_bayar": "wb beranda 2019: hanya klausul risiko gagal bayar ditanggung pemberi pinjaman; tidak ada credit scoring/asuransi/agunan/penagihan",
+    "rencana_data": "wb beranda 2019 hanya klausul pemanfaatan data dengan persetujuan; tidak ada enkripsi/ISO/kebijakan privasi yang dikutip",
+    "modal_disetor": "WebSearch: hanya laba bersih 2021 Rp658 juta dan nilai investasi awal US$21 juta (2018), tidak ada modal disetor",
+    "calon_pelanggan_awal": "tidak ditemukan di arsip 2019-2021 yang dibuka",
+    "tenor_dan_plafon": "wb beranda 2019 dan bantuan 2019 tidak memuat tenor atau plafon; arsip FAQ 2021 (faq) belum dibaca"
+   },
+   "catatan_peristiwa": "Izin dicabut oleh OJK (PENG-6.PL.02.2026) setelah permohonan penyerahan izin 17 Desember 2025. Tidak dimasukkan ke isian."
+  }
+ ]
+}
