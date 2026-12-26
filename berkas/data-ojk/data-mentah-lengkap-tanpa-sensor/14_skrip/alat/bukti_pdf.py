@@ -59,6 +59,13 @@ for f in glob.glob(os.path.join(K, 'browser', 'log_situs_*.json')):
             if x.get('teks') and x.get('pdf'): asli[x['teks']] = os.path.join(K, x['pdf'])
 for p in glob.glob(os.path.join(K, 'mentah', '*', '*.pdf')):
     asli.setdefault(os.path.splitext(os.path.basename(p))[0] + '.txt', p)
+# teks OCR: PDF asli tercatat di kepala berkas ("dari PDF asli: <path>")
+for p in glob.glob(os.path.join(K, 'sumber_halaman', '*_ocr.txt')):
+    if os.path.basename(p) in asli: continue
+    try: h_ = open(p, encoding='utf-8', errors='ignore').read(1500)
+    except Exception: continue
+    m_ = re.search(r'dari PDF asli: (\S+?\.pdf)', h_, re.I)
+    if m_ and os.path.isfile(os.path.join(K, m_.group(1))): asli[os.path.basename(p)] = os.path.join(K, m_.group(1))
 
 def kepala(p):
     t = open(p, encoding='utf-8', errors='ignore').read(1500).split('\n')

@@ -36,7 +36,7 @@ def pdf_dari(rec):
     return rec.get('pdf_asli') or rec.get('cetak_halaman') or rec.get('cetak_teks') or ''
 def prio(f):
     b=os.path.basename(f)
-    for i,awal in enumerate(['isian_U','isian_K7','isian_P8','isian_P4','isian_P3','isian_P2','isian_A','isian_B','isian_C','isian_D','isian_E','isian_F','isian_G','isian_R','isian_P1']):
+    for i,awal in enumerate(['isian_U','isian_K7','isian_P11','isian_P10','isian_P9','isian_P8','isian_P4','isian_P3','isian_P2','isian_A','isian_B','isian_C','isian_D','isian_E','isian_F','isian_G','isian_R','isian_P1']):
         if b.startswith(awal): return (i,b)
     return (99,b)
 for f in sorted(glob.glob(os.path.join(SP,'isian_profil','isian_*.json')),key=prio):

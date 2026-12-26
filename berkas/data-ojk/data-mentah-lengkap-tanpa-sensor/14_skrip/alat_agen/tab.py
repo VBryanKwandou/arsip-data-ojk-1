@@ -92,7 +92,7 @@ def tulis(fp, d):
 
 # ---------- Chrome bersama ----------
 def http_json(port, jalur):
-    with urllib.request.urlopen('http://127.0.0.1:%d%s' % (port, jalur), timeout=5) as r:
+    with urllib.request.urlopen('http://127.0.0.1:%d%s' % (port, jalur), timeout=10) as r:
         return json.loads(r.read().decode('utf-8'))
 
 
@@ -101,12 +101,34 @@ def hidup(port):
     except Exception: return False
 
 
+def pid_hidup(pid):
+    # True bila proses Chrome bersama masih berjalan (jangan memulai Chrome kedua dengan profil yang sama).
+    if not pid:
+        return False
+    import ctypes
+    h = ctypes.windll.kernel32.OpenProcess(0x1000, False, int(pid))
+    if not h:
+        return False
+    try:
+        code = ctypes.c_ulong()
+        return bool(ctypes.windll.kernel32.GetExitCodeProcess(h, ctypes.byref(code))) and code.value == 259
+    finally:
+        ctypes.windll.kernel32.CloseHandle(h)
+
+
 def chrome_bersama():
-    k = kunci('_bersama', 180, 'Chrome bersama sedang dimulai agen lain terlalu lama. Coba lagi.')
+    k = kunci('_bersama', 900, 'Chrome bersama sedang dimulai agen lain terlalu lama. Coba lagi.')
     try:
         reg = baca(FBR)
-        if reg.get('port') and hidup(reg['port']):
-            return reg['port']
+        if reg.get('port'):
+            for _ in range(8):
+                if hidup(reg['port']):
+                    return reg['port']
+                if not pid_hidup(reg.get('pid')):
+                    break
+                time.sleep(2)
+            else:
+                sys.exit('Chrome bersama (port %d) sedang sibuk dan belum menjawab. Coba lagi sebentar lagi.' % reg['port'])
         if not CHROME:
             sys.exit('chrome.exe tidak ditemukan')
         s = socket.socket(); s.bind(('127.0.0.1', 0)); port = s.getsockname()[1]; s.close()
