@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+
+    
+    
+    
+    
+    
+    
+
+    
+    <html lang="in">
+      <head>
+        <meta name="pageKey" content="d_org_guest_company_overview">
+          
+    <meta name="robots" content="max-image-preview:large, noarchive">
+    <meta name="bingbot" content="max-image-preview:large, archive">
+  
+<!---->          <meta name="linkedin:pageTag" content="noncanonical_subdomain=control">
+        <meta name="locale" content="in_ID">
+<!---->        <meta id="config" data-app-version="2.0.3337" data-call-tree-id="AAZji99cWw4NsgXrvcBtrQ==" data-multiproduct-name="organization-guest-frontend" data-service-name="organization-guest-frontend" data-browser-id="1e598072-d30f-4c9e-8e29-3412795b3d04" data-is-bot="false" data-enable-page-view-heartbeat-tracking data-page-instance="urn:li:page:d_org_guest_company_overview;r6MMya84SXidQu8TfNGZkQ==" data-disable-jsbeacon-pagekey-suffix="false" data-member-id="0" data-msafdf-lib="https://static.licdn.com/aero-v1/sc/h/80ndnja80f2uvg4l8sj2su82m" data-should-use-full-url-in-pve-path="true" data-dna-member-lix-treatment="enabled" data-human-member-lix-treatment="enabled" data-dfp-member-lix-treatment="control" data-sync-apfc-headers-lix-treatment="control" data-sync-apfc-cb-lix-treatment="control" data-recaptcha-v3-integration-lix-value="enabled" data-network-interceptor-lix-value="control" data-is-epd-audit-event-enabled="false" data-is-feed-sponsored-tracking-kill-switch-enabled="false" data-sequence-auto-redirect-before-request-enabled="true">
+
+        <link rel="canonical" href="https://id.linkedin.com/company/kreditpintar">
+          <link rel="alternate" hreflang="id" href="https://id.linkedin.com/company/kreditpintar">
+            <link rel="alternate" hreflang="x-default" href="https://id.linkedin.com/company/kreditpintar">
+
+<!---->
+<!---->
+          <meta property="al:android:url" content="https://id.linkedin.com/company/kreditpintar">
+          <meta property="al:android:package" content="com.linkedin.android">
+          <meta property="al:android:app_name" content="LinkedIn">
+          <meta property="al:ios:url" content="https://id.linkedin.com/company/kreditpintar">
+          <meta property="al:ios:app_store_id" content="288429040">
+          <meta property="al:ios:app_name" content="LinkedIn">
+
+          <link rel="manifest" href="/homepage-guest/manifest.json" crossorigin="use-credentials">
+
+          <link rel="icon" href="https://static.licdn.com/aero-v1/sc/h/al2o9zrvru7aqj8e1x2rzsrca">
+
+
+        <script>
+          function getDfd() {let yFn,nFn;const p=new Promise(function(y, n){yFn=y;nFn=n;});p.resolve=yFn;p.reject=nFn;return p;}
+          window.lazyloader = getDfd();
+          window.tracking = getDfd();
+          window.impressionTracking = getDfd();
+          window.ingraphTracking = getDfd();
+          window.appDetection = getDfd();
+          window.pemTracking = getDfd();
+          window.appRedirectCompleted = getDfd();
+        </script>
+
+<!---->
+        
+        
+    <title>Kredit Pintar | LinkedIn</title>
+    <meta name="description" content="Kredit Pintar | 37.842 pengikut di LinkedIn. Solusi Pintar untuk Berbagai Kebutuhan Finansial-mu! | Kredit Pintar is a Fintech (Financial Technology) company that has a mission to improve the quality of life of Indonesian people by providing various short-term loan options.
+
+To realize the mission as a Fintech Company that can advance the country, Kredit Pintar opens opportunities for those who want to contribute in improving the quality of life by investing in the form of providing loans to borrowers in Kredit Pintar.
+
+With various investment options, anyone can now participate safely because Kredit Pintar ensures the security and confidentiality of the data of the giver and the borrower.">
+
+    <meta property="og:title" content="Kredit Pintar | LinkedIn">
+    <meta property="og:description" content="Kredit Pintar | 37.842 pengikut di LinkedIn. Solusi Pintar untuk Berbagai Kebutuhan Finansial-mu! | Kredit Pintar is a Fintech (Financial Technology) company that has a mission to improve the quality of life of Indonesian people by providing various short-term loan options.
+
+To realize the mission as a Fintech Company that can advance the country, Kredit Pintar opens opportunities for those who want to contribute in improving the quality of life by investing in the form of providing loans to borrowers in Kredit Pintar.
+
+With various investment options, anyone can now participate safely because Kredit Pintar ensures the security and confidentiality of the data of the giver and the borrower.">
+    <meta property="og:image" content="https://media.licdn.com/dms/image/v2/C560BAQE9PRRVw7GrNQ/company-logo_200_200/company-logo_200_200/0/1636021601819/kreditpintar_logo?e=2147483647&amp;v=beta&amp;t=DQ-I4141-la4CLOTJKlaQKlCAgfIhLq20x5OVTz-D1Q">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://id.linkedin.com/company/kreditpintar">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@linkedin">
+    <meta name="twitter:title" content="Kredit Pintar | LinkedIn">
+    <meta name="twitter:description" content="Kredit Pintar | 37.842 pengikut di LinkedIn. Solusi Pintar untuk Berbagai Kebutuhan Finansial-mu! | Kredit Pintar is a Fintech (Financial Technology) company that has a mission to improve the quality of life of Indonesian people by providing various short-term loan options.
+
+To realize the mission as a Fintech Company that can advance the country, Kredit Pintar opens opportunities for those who want to contribute in improving the quality of life by investing in the form of providing loans to borrowers in Kredit Pintar.
+
+With various investment options, anyone can now participate safely because Kredit Pintar ensures the security and confidentiality of the data of the giver and the borrower.">
+    <meta name="twitter:image" content="https://media.licdn.com/dms/image/v2/C560BAQE9PRRVw7GrNQ/company-logo_200_200/company-logo_200_200/0/1636021601819/kreditpintar_logo?e=2147483647&amp;v=beta&amp;t=DQ-I4141-la4CLOTJKlaQKlCAgfIhLq20x5OVTz-D1Q">
+
+    <meta name="clientSideIngraphs" content="1" data-gauge-metric-endpoint="/organization-guest/api/ingraphs/gauge" data-counter-metric-endpoint="/organization-guest/api/ingraphs/counter">
+  
+        
+<!---->  
+
+        <link rel="stylesheet" href="https://static.licdn.com/aero-v1/sc/h/9so1z824r66tnjy1zxb1vlpv6">
+
+          
+    
+    <script type="application/ld+json">
+      {"@context":"http://schema.org","@graph":[{"@context":"http://schema.org","@type":"SocialMediaPosting","author":{"@type":"Organization","name":"Kredit Pintar","url":"https://id.linkedin.com/company/kreditpintar"},"datePublished":"2026-12-02T07:55:36.373Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":"http://schema.org/LikeAction","userInteractionCount":23},"mainEntityOfPage":"https://www.linkedin.com/posts/kreditpintar_temanaturuang-temanaturuang-kreditpintar-activity-7533801028186529793-F2Oo","text":"Beyond Financial Access\n\nKredit Pintar took part in Bulan Fintech Nasional (BFN) Fest 2026, organized by the Indonesian Fintech Association (AFTECH) on November 26–27 at Balai Kartini, Jakarta, bringing our #TemanAturUang campaign to promote responsible borrowing and better money management.\n\nOur survey of 474 visitors revealed that 51.39% had a neutral perception of online lending, while 31.05% would assess their repayment ability before borrowing.\n\nThese findings highlight the opportunity to further strengthen financial literacy in Indonesia. Through #TemanAturUang, we continue to encourage people to make more informed and responsible financial decisions.\n\n#KreditPintar #TemanAturUang #BFNFest2026 #AFTECH #FinancialLiteracy #FinancialInclusion","url":"https://www.linkedin.com/posts/kreditpintar_temanaturuang-temanaturuang-kreditpintar-activity-7533801028186529793-F2Oo"},{"@context":"http://schema.org","@type":"SocialMediaPosting","author":{"@type":"Organization","name":"Kredit Pintar","url":"https://id.linkedin.com/company/kreditpintar"},"datePublished":"2026-11-17T09:52:06.191Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":"http://schema.org/LikeAction","userInteractionCount":16},"mainEntityOfPage":"https://www.linkedin.com/posts/kreditpintar_temanaturuang-kreditpintar-finexpo2026-activity-7528394527628480512-IgFS","text":"Financial Literacy Can Be Fun and Engaging! \n\nKredit Pintar was proud to participate in FinExpo 2026 at Trans Studio Mall Bandung from October 29 to November 1, 2026. Through interactive quizzes and fun activities, we brought financial education closer to the public and showed that money management doesn't have to be complicated. \n\nThank you to OJK and everyone who visited our booth! Kredit Pintar remains committed to empowering communities and being a trusted financial companion through our #TemanAturUang initiative.\n\n#KreditPintar #FinExpo2026 #FinancialLiteracy #FinancialInclusion #TemanAturUang #OJK","url":"https://www.linkedin.com/posts/kreditpintar_temanaturuang-kreditpintar-finexpo2026-activity-7528394527628480512-IgFS"},{"@context":"http://schema.org","@type":"SocialMediaPosting","author":{"@type":"Organization","name":"Kredit Pintar","url":"https://id.linkedin.com/company/kreditpintar"},"datePublished":"2026-10-13T06:18:21.427Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":"http://schema.org/LikeAction","userInteractionCount":49},"mainEntityOfPage":"https://www.linkedin.com/posts/kreditpintar_kreditpintar-kreditpintarnaikkelas-leadership-activity-7515657161369280512-_gwa","text":"Growing stronger starts with a shared direction.\n\nThrough the Kredit Pintar Leaders Workshop, themed “Kredit Pintar Naik Kelas,” leaders from across divisions came together to shape our priorities for 2027 and explore how each team can contribute to the company’s growth.\n\nOur ambition advances when ideas become actions and collaboration becomes a shared responsibility. Together, we’re preparing Kredit Pintar for its next chapter—with a clear purpose: to grow and better serve our users.\n\n#KreditPintar #KreditPintarNaikKelas #Leadership #Collaboration #TemanAturUang","url":"https://www.linkedin.com/posts/kreditpintar_kreditpintar-kreditpintarnaikkelas-leadership-activity-7515657161369280512-_gwa"},{"@context":"http://schema.org","@type":"SocialMediaPosting","author":{"@type":"Organization","name":"Kredit Pintar","url":"https://id.linkedin.com/company/kreditpintar"},"datePublished":"2026-09-21T15:01:36.024Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":"http://schema.org/LikeAction","userInteractionCount":86},"mainEntityOfPage":"https://www.linkedin.com/posts/kreditpintar_kreditpintar-9yearstogether-yourfinancialhelper-activity-7507816306809733121-krUP","text":"9 Years of Kredit Pintar. \n\nNine remarkable years, made possible by the people behind our journey.\nA heartfelt thank you to our employees, customers, partners, and stakeholders for your trust and continued support.\n\nHere’s to growing together and continuing our journey as Your Financial Helper. \n\n#KreditPintar #9YearsTogether #YourFinancialHelper #TemanAturUang","url":"https://www.linkedin.com/posts/kreditpintar_kreditpintar-9yearstogether-yourfinancialhelper-activity-7507816306809733121-krUP"},{"@context":"http://schema.org","@type":"SocialMediaPosting","author":{"@type":"Organization","name":"Kredit Pintar","url":"https://id.linkedin.com/company/kreditpintar"},"datePublished":"2026-09-11T07:42:06.812Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":"http://schema.org/LikeAction","userInteractionCount":14},"mainEntityOfPage":"https://www.linkedin.com/posts/kreditpintar_for-the-second-year-in-a-row-kredit-pintar-activity-7504081827666513920-czK1","text":"For the second year in a row, Kredit Pintar has been nominated for the Financial Literacy Award by OJK. \n\nThis recognition shows that financial literacy can go beyond the classroom—through engaging activities, including music and entertainment.\n\nAs a Financial Helper, Kredit Pintar is committed to being your Teman Atur Uang—helping you make smarter financial decisions whenever financial needs arise.","url":"https://www.linkedin.com/posts/kreditpintar_for-the-second-year-in-a-row-kredit-pintar-activity-7504081827666513920-czK1"},{"@context":"http://schema.org","@type":"SocialMediaPosting","author":{"@type":"Organization","name":"Kredit Pintar","url":"https://id.linkedin.com/company/kreditpintar"},"datePublished":"2026-08-26T00:37:27.967Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":"http://schema.org/LikeAction","userInteractionCount":3},"mainEntityOfPage":"https://www.linkedin.com/posts/kreditpintar_kejar-pertumbuhan-berkualitas-kredit-pintar-activity-7498176755858432000-TLkH","text":"Kredit Pintar believes that expanding access to financing must go hand in hand with responsible lending. \n\nThrough its “Teman Atur Uang” approach, Kredit Pintar encourages customers to borrow based on their needs and financial capacity, helping them stay informed and in control throughout their borrowing journey.\n\nhttps://lnkd.in/gCpgZ93g","url":"https://www.linkedin.com/posts/kreditpintar_kejar-pertumbuhan-berkualitas-kredit-pintar-activity-7498176755858432000-TLkH"},{"@context":"http://schema.org","@type":"SocialMediaPosting","author":{"@type":"Organization","name":"Kredit Pintar","url":"https://id.linkedin.com/company/kreditpintar"},"datePublished":"2026-08-24T06:53:09.983Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":"http://schema.org/LikeAction","userInteractionCount":25},"mainEntityOfPage":"https://www.linkedin.com/posts/kreditpintar_kreditpintar-temanaturuang-fintechlendingdays2026-activity-7497546528203427840-tT66","text":"Kredit Pintar took part in Fintech Lending Days 2026 in Bali held by (AFPI) Asosiasi FinTech Pendanaan Bersama Indonesia, reinforcing our commitment to an industry that expands access to financing while encouraging more responsible financial decisions.\n\nThrough “Teman Atur Uang” (Your Financial Helper), we promote responsible borrowing by helping customers manage cash flow, choose financing based on their needs and capacity, and stay in control throughout their financial journey.\n\nDuring the event, Irgo Bachtiar, Head of Business and Operations at Kredit Pintar, also highlighted how data, technology, transparency, and responsible treatment can support healthier and more sustainable industry growth.\n\n#KreditPintar #TemanAturUang #FintechLendingDays2026 #ResponsibleBorrowing #FintechIndonesia","url":"https://www.linkedin.com/posts/kreditpintar_kreditpintar-temanaturuang-fintechlendingdays2026-activity-7497546528203427840-tT66"},{"@context":"http://schema.org","@type":"SocialMediaPosting","author":{"@type":"Organization","name":"Kredit Pintar","url":"https://id.linkedin.com/company/kreditpintar"},"datePublished":"2026-08-24T06:23:53.102Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":"http://schema.org/LikeAction","userInteractionCount":49},"mainEntityOfPage":"https://www.linkedin.com/posts/kreditpintar_this-is-how-we-at-atome-financial-celebrate-activity-7497539159298060288-xoC1","text":"This is how we at Atome Financial celebrate Indonesia’s 81st Independence Day.\n\nMore than a celebration, it’s a reflection of who we are: different backgrounds, cultures, traditions, and perspectives, coming together as one team.\n\nHere’s to the spirit of togetherness, collaboration, and making a difference together.\n\nDirgahayu Republik Indonesia!","url":"https://www.linkedin.com/posts/kreditpintar_this-is-how-we-at-atome-financial-celebrate-activity-7497539159298060288-xoC1"},{"@context":"http://schema.org","@type":"SocialMediaPosting","author":{"@type":"Organization","name":"Kredit Pintar","url":"https://id.linkedin.com/company/kreditpintar"},"datePublished":"2026-08-06T08:14:08.384Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":"http://schema.org/LikeAction","userInteractionCount":1},"mainEntityOfPage":"https://www.linkedin.com/posts/kreditpintar_kerja-kantoran-sambiljalanin-bisnis-sampingan-activity-7491043924233375744-ZF1n","text":"Buat kamu yang kerja kantoran tapi juga punya usaha sampingan, check this out! \nTernyata kebutuhan modal usaha itu beda-beda tergantung fase bisnismu.\n\nKenali dulu kamu ada di fase mana, biar keputusan ambil modal usaha nanti lebih tepat sasaran dan nggak bebani keuangan bulananmu.\n\n#KreditPintar #TemanAturUang","url":"https://www.linkedin.com/posts/kreditpintar_kerja-kantoran-sambiljalanin-bisnis-sampingan-activity-7491043924233375744-ZF1n"},{"@context":"http://schema.org","@type":"SocialMediaPosting","author":{"@type":"Organization","name":"Kredit Pintar","url":"https://id.linkedin.com/company/kreditpintar"},"datePublished":"2026-07-28T16:23:24.140Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":"http://schema.org/LikeAction","userInteractionCount":34},"mainEntityOfPage":"https://www.linkedin.com/posts/kreditpintar_kreditpintar-temanaturuang-yourfinancialhelper-activity-7487905560428994561--e-T","text":"We are proud to announce that Kredit Pintar Indonesia has received the Excellence in Consumer Lending Analytics Award at the Credit Risk Management Conference & Awards 2026. \n\nThis recognition shows we're committed to using data, technology, and risk management to deliver smarter, inclusive financial solutions. As your financial helper, we help millions of Indonesians access responsible financing and manage their financial journeys.\n\nOur leaders shared industry insights: Ary Mulyono discussed \"BNPL, Consumer Finance & Retail Credit Opportunities & Risks in 2026,\" while Revana Aryani joined the panel on \"The Legal Future of Collections: Compliance, Enforcement & Digital Transformation.\" Revana also received the Credit Risk Strategy & Modeling Champion Award.\n\nThank you to the organizers, judging panel, employees, partners, and customers for your trust and support. This recognition motivates us to keep innovating and providing responsible digital financial services that positively impact Indonesia.\n\n#KreditPintar #TemanAturUang #YourFinancialHelper #ConsumerLending #Fintech #FinancialInclusion #RiskManagement #DigitalLending","url":"https://www.linkedin.com/posts/kreditpintar_kreditpintar-temanaturuang-yourfinancialhelper-activity-7487905560428994561--e-T"},{"@context":"http://schema.org","@type":"Organization","name":"Kredit Pintar","url":"https://id.linkedin.com/company/kreditpintar","address":{"type":"PostalAddress","streetAddress":"Pasaraya Tower B, Jl. Iskandarsyah II No.2, Melawai, Kec. Kby. Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12160","addressLocality":"Jakarta Selatan","addressRegion":"DKI Jakarta","postalCode":"12160","addressCountry":"ID"},"description":"Kredit Pintar is a Fintech (Financial Technology) company that has a mission to improve the quality of life of Indonesian people by providing various short-term loan options.\n\nTo realize the mission as a Fintech Company that can advance the country, Kredit Pintar opens opportunities for those who want to contribute in improving the quality of life by investing in the form of providing loans to borrowers in Kredit Pintar.\n\nWith various investment options, anyone can now participate safely because Kredit Pintar ensures the security and confidentiality of the data of the giver and the borrower.","numberOfEmployees":{"value":417,"@type":"QuantitativeValue"},"logo":{"contentUrl":"https://media.licdn.com/dms/image/v2/C560BAQE9PRRVw7GrNQ/company-logo_200_200/company-logo_200_200/0/1636021601819/kreditpintar_logo?e=2147483647&v=beta&t=DQ-I4141-la4CLOTJKlaQKlCAgfIhLq20x5OVTz-D1Q","description":"Kredit Pintar","@type":"ImageObject"},"slogan":"Solusi Pintar untuk Berbagai Kebutuhan Finansial-mu!","sameAs":"https://www.kreditpintar.com"}]}
+    </script>
+  
+  
+      
+<!---->      </head>
+      <body dir="ltr">
+<!----><!----><!---->
+        
+          
+    
+    
+    
+    <form class="google-auth" action="https://www.linkedin.com/uas/login-submit" method="post">
+      <input name="loginCsrfParam" value="1e598072-d30f-4c9e-8e29-3412795b3d04" type="hidden">
+        <input name="session_redirect" value="https://id.linkedin.com/company/kreditpintar" type="hidden">
+      <input name="trk" value="organization_guest_google-one-tap-submit" type="hidden">
+        <div class="google-one-tap__module hidden fixed flex flex-col items-center top-[70px] right-[20px] z-[9999]">
+          <div class="google-auth__tnc-container hidden relative top-2 bg-color-background-container-tint pl-2 pr-1 pt-2 pb-3 w-[375px] rounded-md shadow-2xl">
+            <p class="text-md font-bold text-color-text">
+              Setuju & Gabung dengan LinkedIn
+            </p>
+            
+    
+    
+    
+    <p class="linkedin-tc__text text-color-text-low-emphasis text-xs pb-2 !text-sm !text-color-text" data-impression-id="organization_guest_one-tap-skip-tc-text">
+      Dengan mengklik Lanjutkan untuk bergabung atau login, Anda menyetujui <a href="/legal/user-agreement?trk=linkedin-tc_auth-button_user-agreement" target="_blank" data-tracking-control-name="linkedin-tc_auth-button_user-agreement" data-tracking-will-navigate="true">Perjanjian Pengguna</a>, <a href="/legal/privacy-policy?trk=linkedin-tc_auth-button_privacy-policy" target="_blank" data-tracking-control-name="linkedin-tc_auth-button_privacy-policy" data-tracking-will-navigate="true">Kebijakan Privasi</a>, dan <a href="/legal/cookie-policy?trk=linkedin-tc_auth-button_cookie-policy" target="_blank" data-tracking-control-name="linkedin-tc_auth-button_cookie-policy" data-tracking-will-navigate="true">Kebijakan Cookie</a> LinkedIn.
+    </p>
+  
+          </div>
+          <div data-tracking-control-name="organization_guest_google-one-tap" id="google-one-tap__container"></div>
+        </div>
+      
+    <div class="loader loader--full-screen">
+      <div class="loader__container mb-2 overflow-hidden">
+        <icon class="loader__icon inline-block loader__icon--default text-color-progress-loading" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/ddi43qwelxeqjxdd45pe3fvs1" data-svg-class-name="loader__icon-svg--large fill-currentColor h-[60px] min-h-[60px] w-[60px] min-w-[60px]"></icon>
+      </div>
+    </div>
+  
+    </form>
+      <script data-delayed-url="https://static.licdn.com/aero-v1/sc/h/29rdkxlvag0d3cpj96fiilbju" data-module-id="google-gsi-lib" data-track-latency></script>
+    <code id="isLinkedInAppWebView" style="display: none"><!--false--></code>
+    <code id="shouldRemoveUndefinedValues" style="display: none"><!--false--></code>
+    <code id="useDirectGoogleGsiLoad" style="display: none"><!--false--></code>
+    <code id="isItpSupportEnabled" style="display: none"><!--false--></code>
+    <code id="tncFlow" style="display: none"><!--"control"--></code>
+      <code id="isGoogleAuthButtonLocaleSupportEnabled" style="display: none"><!--true--></code>
+      <code id="gsiLocale" style="display: none"><!--"in_ID"--></code>
+  
+        
+<!---->
+    
+      
+    
+
+    <a href="#main-content" class="skip-link btn-md btn-primary absolute z-11 -top-[100vh] focus:top-0">
+      Langsung ke konten utama
+    </a>
+  
+    <header class="header base-detail-page__header px-mobile-container-padding bg-color-background-container global-alert-offset sticky-header">
+      
+        
+
+    
+    
+    
+    
+
+    
+
+    <nav class="nav pt-1.5 pb-2 flex items-center justify-between relative flex-nowrap babymamabear:py-1.5
+         nav--minified-mobile 
+        
+         babybear:flex-wrap " aria-label="Utama">
+
+      <a href="/?trk=organization_guest_nav-header-logo" class="nav__logo-link link-no-visited-state z-1 mr-auto min-h-[52px] flex items-center babybear:z-0 hover:no-underline focus:no-underline active:no-underline
+           babymamabear:mr-3" data-tracking-control-name="organization_guest_nav-header-logo" data-tracking-will-navigate>
+          
+              
+    
+    <span class="sr-only">LinkedIn</span>
+      <icon class="nav-logo--inbug flex text-color-brand
+          papabear:hidden mamabear:hidden" data-svg-class-name="h-[34px] w-[34px] babybear:h-[26px] babybear:w-[26px]" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/4zqr0f9jf98vi2nkijyc3bex2"></icon>
+      <icon class="block text-color-brand w-[102px] h-[26px] babybear:hidden" data-test-id="nav-logo" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8fkga714vy9b2wk5auqo5reeb"></icon>
+  
+          
+      </a>
+
+<!---->
+        
+    
+    
+    
+    
+    
+    
+    
+    
+    <ul class="top-nav-menu flex items-center babybear:w-full babybear:justify-between babybear:pt-1 justify-start w-max pt-0 overflow-x-auto
+        
+         nav__menu babybear:order-last order-3 ml-auto">
+        <li class>
+          
+    <a href="https://www.linkedin.com/top-content?trk=organization_guest_guest_nav_menu_topContent" data-tracking-control-name="organization_guest_guest_nav_menu_topContent" data-tracking-will-navigate class="top-nav-link flex justify-center items-center min-h-[52px] hover:text-color-text visited:hover:text-color-text hover:no-underline
+        min-w-8
+        flex-col mx-1 babybear:mx-0
+        text-color-text-secondary visited:text-color-text-secondary">
+      <icon class="top-nav-link__icon flex h-3 w-3 flex-shrink-0 justify-center " data-delayed-url="https://static.licdn.com/aero-v1/sc/h/5ofmdgombsj3cqmfn03qb7h60">
+      </icon>
+      <span class="top-nav-link__label-text font-sans text-xs leading-regular text-center
+          font-regular whitespace-nowrap">
+        Konten Teratas
+      </span>
+    </a>
+  
+        </li>
+        <li class>
+          
+    <a href="https://www.linkedin.com/pub/dir/+/+?trk=organization_guest_guest_nav_menu_people" data-tracking-control-name="organization_guest_guest_nav_menu_people" data-tracking-will-navigate class="top-nav-link flex justify-center items-center min-h-[52px] hover:text-color-text visited:hover:text-color-text hover:no-underline
+        min-w-8
+        flex-col mx-1 babybear:mx-0
+        text-color-text-secondary visited:text-color-text-secondary">
+      <icon class="top-nav-link__icon flex h-3 w-3 flex-shrink-0 justify-center " data-delayed-url="https://static.licdn.com/aero-v1/sc/h/7kb6sn3tm4cx918cx9a5jlb0">
+      </icon>
+      <span class="top-nav-link__label-text font-sans text-xs leading-regular text-center
+          font-regular whitespace-nowrap">
+        Orang
+      </span>
+    </a>
+  
+        </li>
+        <li class>
+          
+    <a href="https://www.linkedin.com/learning/search?trk=organization_guest_guest_nav_menu_learning" data-tracking-control-name="organization_guest_guest_nav_menu_learning" data-tracking-will-navigate class="top-nav-link flex justify-center items-center min-h-[52px] hover:text-color-text visited:hover:text-color-text hover:no-underline
+        min-w-8
+        flex-col mx-1 babybear:mx-0
+        text-color-text-secondary visited:text-color-text-secondary">
+      <icon class="top-nav-link__icon flex h-3 w-3 flex-shrink-0 justify-center " data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8wykgzgbqy0t3fnkgborvz54u">
+      </icon>
+      <span class="top-nav-link__label-text font-sans text-xs leading-regular text-center
+          font-regular whitespace-nowrap">
+        Learning
+      </span>
+    </a>
+  
+        </li>
+        <li class>
+          
+    <a href="https://www.linkedin.com/jobs/search?trk=organization_guest_guest_nav_menu_jobs" data-tracking-control-name="organization_guest_guest_nav_menu_jobs" data-tracking-will-navigate class="top-nav-link flex justify-center items-center min-h-[52px] hover:text-color-text visited:hover:text-color-text hover:no-underline
+        min-w-8
+        flex-col mx-1 babybear:mx-0
+        top-nav-link--selected text-color-text visited:text-color-text border-solid border-b-2 border-color-text" aria-current="page">
+      <icon class="top-nav-link__icon flex h-3 w-3 flex-shrink-0 justify-center " data-delayed-url="https://static.licdn.com/aero-v1/sc/h/92eb1xekc34eklevj0io6x4ki">
+      </icon>
+      <span class="top-nav-link__label-text font-sans text-xs leading-regular text-center
+          font-regular whitespace-nowrap">
+        Pekerjaan
+      </span>
+    </a>
+  
+        </li>
+        <li class>
+          
+    <a href="https://www.linkedin.com/games?trk=organization_guest_guest_nav_menu_games" data-tracking-control-name="organization_guest_guest_nav_menu_games" data-tracking-will-navigate class="top-nav-link flex justify-center items-center min-h-[52px] hover:text-color-text visited:hover:text-color-text hover:no-underline
+        min-w-8
+        flex-col mx-1 babybear:mx-0
+        text-color-text-secondary visited:text-color-text-secondary">
+      <icon class="top-nav-link__icon flex h-3 w-3 flex-shrink-0 justify-center " data-delayed-url="https://static.licdn.com/aero-v1/sc/h/29h8hsjuomfp50lam5ipnc3uh">
+      </icon>
+      <span class="top-nav-link__label-text font-sans text-xs leading-regular text-center
+          font-regular whitespace-nowrap">
+        Permainan
+      </span>
+    </a>
+  
+        </li>
+        <li class>
+          
+    <a href="ms-windows-store://pdp/?ProductId=9WZDNCRFJ4Q7&amp;mode=mini&amp;cid=guest_nav_upsell&amp;trk=organization_guest_guest_nav_menu_windows" data-tracking-control-name="organization_guest_guest_nav_menu_windows" data-tracking-will-navigate class="top-nav-link flex justify-center items-center min-h-[52px] hover:text-color-text visited:hover:text-color-text hover:no-underline
+        w-[96px] px-1 border-solid border-l-1 border-r-1 babybear:border-r-0 border-color-border-faint
+        flex-col mx-1 babybear:mx-0
+        text-color-text-secondary visited:text-color-text-secondary">
+      <icon class="top-nav-link__icon flex h-3 w-3 flex-shrink-0 justify-center " data-delayed-url="https://static.licdn.com/aero-v1/sc/h/admayac2rnonsqhz9v3rzwcyu">
+      </icon>
+      <span class="top-nav-link__label-text font-sans text-xs leading-regular text-center
+          font-regular whitespace-nowrap">
+        Dapatkan aplikasi
+      </span>
+    </a>
+  
+        </li>
+    </ul>
+  
+
+      <div class="nav__cta-container order-3 flex gap-x-1 justify-end min-w-[100px] flex-nowrap flex-shrink-0 babybear:flex-wrap flex-2
+           babymamabear:min-w-[50px] ">
+<!---->
+          
+    
+    <a class="nav__button-tertiary btn-tertiary ml-1 btn-md" href="https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Fcompany%2Fkreditpintar&amp;_l=in&amp;trk=organization_guest_nav-header-join" data-tracking-control-name="organization_guest_nav-header-join" data-test-live-nav-primary-cta data-tracking-will-navigate data-tracking-client-ingraph>
+      Bergabung sekarang
+<!---->    </a>
+
+
+<!---->
+          
+  
+  
+
+      
+      <a class="nav__button-secondary btn-secondary-emphasis btn-md" href="https://www.linkedin.com/login/in?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Fcompany%2Fkreditpintar&amp;fromSignIn=true&amp;trk=organization_guest_nav-header-signin" data-tracking-control-name="organization_guest_nav-header-signin" data-tracking-will-navigate data-tracking-client-ingraph>
+          Login
+      </a>
+
+
+          <a aria-label="Login" class="nav__link-person papabear:hidden mamabear:hidden" data-tracking-control-name="organization_guest_nav-header-signin" data-tracking-will-navigate href="https://www.linkedin.com/login/in?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Fcompany%2Fkreditpintar&amp;fromSignIn=true&amp;trk=organization_guest_nav-header-signin">
+            
+      <img class="inline-block relative hue-web-entity__image
+          rounded-[50%]
+          w-4 h-4
+          bg-color-entity-ghost-background" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2" data-ghost-classes="bg-color-entity-ghost-background" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2" alt>
+      
+          </a>
+      </div>
+
+<!---->
+<!---->    </nav>
+  
+      
+    </header>
+
+    
+<!---->      
+
+<!---->
+    <main class="main papabear:flex papabear:mx-auto papabear:pt-desktop-content-top-margin mamabear:pt-desktop-content-top-margin
+        " id="main-content" role="main">
+      <section class="core-rail mx-auto papabear:w-core-rail-width mamabear:max-w-[790px] babybear:max-w-[790px]">
+        
+        
+            
+    
+    
+    
+    
+    
+    
+
+    
+    <section class="top-card-layout container-lined overflow-hidden babybear:rounded-[0px]">
+        
+    <figure class="cover-img min-h-[87px] papbear:min-h-[100px] rounded-t-[2px] babybear:rounded-[0px] -z-1">
+<!---->      <div class="cover-img__image-frame relative w-full overflow-hidden pb-[calc((134/782)*100%)]">
+        <div class="cover-img__image-position absolute top-0 right-0 bottom-0 left-0
+            ">
+            <img class="cover-img__image relative w-full h-full object-cover" src="https://media.licdn.com/dms/image/v2/D563DAQFEy-3_yBPeyw/image-scale_191_1128/B56ZwxOMLBGUAc-/0/1770352332576/kreditpintar_cover?e=2147483647&amp;v=beta&amp;t=eEo6istoav5VLtECJW3PcfxnsInR9erzzNFVL2EvSFY" fetchpriority="auto" data-embed-id="cover-image" alt="Foto sampul Kredit Pintar">
+        </div>
+      </div>
+<!---->    </figure>
+  
+
+      <div class="top-card-layout__card relative p-2 papabear:p-details-container-padding">
+            <div class="top-card-layout__entity-image-container flex">
+              
+      <img class="inline-block relative hue-web-entity__image
+          
+          w-16 h-16
+           top-card-layout__entity-image shadow-color-shadow shadow-[0_4px_12px] border-2 border-solid border-color-surface mt-[-70px] mb-[14px] papabear:border-4 papabear:mt-[-100px] papabear:mb-[18px]" data-delayed-url="https://media.licdn.com/dms/image/v2/C560BAQE9PRRVw7GrNQ/company-logo_200_200/company-logo_200_200/0/1636021601819/kreditpintar_logo?e=2147483647&amp;v=beta&amp;t=DQ-I4141-la4CLOTJKlaQKlCAgfIhLq20x5OVTz-D1Q" data-ghost-classes="bg-color-entity-ghost-background" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/cs8pjfgyw96g44ln9r7tct85f" alt="Kredit Pintar">
+      
+            </div>
+
+          <div class="top-card-layout__entity-info-container flex flex-wrap papabear:flex-nowrap">
+            <div class="top-card-layout__entity-info flex-grow flex-shrink-0 basis-0 babybear:flex-none babybear:w-full babybear:flex-none babybear:w-full">
+                    <h1 class="top-card-layout__title font-sans text-lg papabear:text-xl font-bold leading-open text-color-text mb-0">
+                      Kredit Pintar
+                      
+                    </h1>
+                <h2 class="top-card-layout__headline break-words font-sans text-md leading-open text-color-text">
+                    Jasa Keuangan
+                </h2>
+
+                <h3 class="top-card-layout__first-subline font-sans text-md leading-open text-color-text-low-emphasis">
+                  
+        Jakarta Selatan, DKI Jakarta <span class="before:middot"></span> 37.842 pengikut
+      
+                </h3>
+
+                <h4 class="top-card-layout__second-subline font-sans text-sm leading-open text-color-text-low-emphasis mt-0.5">
+                  
+        <span class="line-clamp-2">Solusi Pintar untuk Berbagai Kebutuhan Finansial-mu!</span>
+      
+                </h4>
+
+              <div class="top-card-layout__cta-container flex flex-wrap mt-0.5 papabear:mt-0 ml-[-12px]">
+                    
+          <a class="top-card-layout__cta mt-2 ml-1.5 h-auto babybear:flex-auto top-card-layout__cta--primary btn-md btn-primary" href="https://www.linkedin.com/jobs/kredit-pintar-jobs-worldwide?f_C=13427342&amp;trk=top-card_top-card-primary-button-top-card-primary-cta" data-tracking-control-name="top-card_top-card-primary-button-top-card-primary-cta" data-tracking-will-navigate>
+            Lihat pekerjaan
+          </a>
+              
+
+                    
+          <a class="top-card-layout__cta mt-2 ml-1.5 h-auto babybear:flex-auto top-card-layout__cta--secondary btn-md btn-secondary" href="https://www.linkedin.com/login/in?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Fcompany%2Fkreditpintar&amp;fromSignIn=true&amp;trk=top-card_top-card-secondary-button-top-card-secondary-cta" data-tracking-control-name="top-card_top-card-secondary-button-top-card-secondary-cta" data-tracking-will-navigate>
+            Ikuti
+          </a>
+              
+              </div>
+            </div>
+
+                <div class="top-card-layout__entity-info flex-grow flex-shrink-0 basis-0 babybear:flex-none babybear:w-full
+                    top-card-layout__entity-info--right-column ml-details-container-padding max-w-[288px] babybear:my-2 babybear:ml-0">
+                  
+        
+    
+    
+    
+
+    <ul>
+<!---->
+        <li class="papabear:mb-1.5">
+          <span data-nosnippet="true" data-test-id="view-all-employees-cta">
+            
+    
+
+    
+      <a href="https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Fsearch%2Fresults%2Fpeople%2F%3FfacetCurrentCompany%3D%255B13427342%255D&amp;_l=in&amp;trk=org-employees_cta_face-pile-cta" target="_self" data-tracking-control-name="full-link" data-tracking-will-navigate class="face-pile flex !no-underline" data-tracking-client-ingraph>
+        
+      <div class="face-pile__images-container self-start flex-shrink-0 mr-1 leading-[1]">
+          
+      <img class="inline-block relative hue-web-entity__image
+          rounded-[50%]
+          w-4 h-4
+           face-pile__image border-1 border-solid border-color-transparent -ml-2 first:ml-0" data-delayed-url="https://media.licdn.com/dms/image/v2/D5603AQHX2EFY2OyWPg/profile-displayphoto-scale_100_100/B56aAdPIHhIEAc-/0/1787196900770?e=2147483647&amp;v=beta&amp;t=xLqAg2JjqbMAZildbUz2xbp6-G0p5RQT_R9_8FX1cc4" data-ghost-classes="bg-color-entity-ghost-background" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2" alt>
+      
+          
+      <img class="inline-block relative hue-web-entity__image
+          rounded-[50%]
+          w-4 h-4
+           face-pile__image border-1 border-solid border-color-transparent -ml-2 first:ml-0" data-delayed-url="https://media.licdn.com/dms/image/v2/C5603AQHUq6t-PEtT9g/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1610186933438?e=2147483647&amp;v=beta&amp;t=E6lkA657KYXDpLJEAk94txGq9BheYMENtqpXxyaiR5U" data-ghost-classes="bg-color-entity-ghost-background" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2" alt>
+      
+          
+      <img class="inline-block relative hue-web-entity__image
+          rounded-[50%]
+          w-4 h-4
+           face-pile__image border-1 border-solid border-color-transparent -ml-2 first:ml-0" data-delayed-url="https://media.licdn.com/dms/image/v2/D5603AQFEUT_y4hoB5w/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1721227591167?e=2147483647&amp;v=beta&amp;t=biY3YLUFTSoiB8qi09N-aTYi2F4suPn3tuNfVI09ssY" data-ghost-classes="bg-color-entity-ghost-background" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2" alt>
+      
+      </div>
+        <div class="face-pile__text-container self-center">
+          <p class="face-pile__text font-sans text-sm
+              link-styled hover:underline">
+            Lihat seluruh 417 karyawan
+          </p>
+<!---->        </div>
+          
+      </a>
+  
+  
+          </span>
+        </li>
+
+<!---->    </ul>
+  
+      
+                </div>
+          </div>
+
+          
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+      <div class="ellipsis-menu absolute right-0 top-0 top-card-layout__ellipsis-menu mr-1 papabear:mt-0.5 papabear:mr-2">
+        
+
+    
+
+    <div class="collapsible-dropdown flex items-center relative hyphens-auto">
+          
+            <button class="ellipsis-menu__trigger
+                collapsible-dropdown__button btn-md btn-tertiary cursor-pointer
+                !py-[6px] !px-1 flex items-center rounded-[50%]
+                
+                " aria-expanded="false" aria-label="Buka menu" data-tracking-control-name="top-card_ellipsis-menu-trigger" tabindex="0">
+              <icon class="ellipsis-menu__trigger-icon m-0 p-0 centered-icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/671xosfpvk4c0kqtyl87hashi"></icon>
+            </button>
+          
+
+        <ul class="collapsible-dropdown__list hidden container-raised absolute w-auto overflow-y-auto flex-col items-stretch z-[9999] bottom-auto top-[100%]" role="menu" tabindex="-1">
+          
+              
+
+                <li class="ellipsis-menu__item border-t-1 border-solid border-color-border-low-emphasis first-of-type:border-none flex" role="presentation">
+                  
+
+    
+    
+
+    
+
+    
+
+    <a href="https://www.linkedin.com/uas/login?fromSignIn=true&amp;session_redirect=https%3A%2F%2Fid.linkedin.com%2Fcompany%2Fkreditpintar&amp;trk=top-card_ellipsis-menu-semaphore-sign-in-redirect&amp;guestReportContentType=COMPANY&amp;_f=guest-reporting" data-tracking-control-name="top-card_ellipsis-menu-semaphore-sign-in-redirect" data-tracking-will-navigate data-item-type="semaphore" data-semaphore-content-type="COMPANY" data-semaphore-content-urn="urn:li:organization:13427342" data-semaphore-tracking-prefix="top-card_ellipsis-menu-semaphore" data-is-logged-in="false" data-modal="semaphore__toggle" class="semaphore__toggle visited:text-color-text-secondary ellipsis-menu__semaphore ellipsis-menu__item-button flex items-center w-full p-1 cursor-pointer font-sans text-sm font-bold link-styled focus:link-styled link:no-underline active:bg-color-background-container-tint focus:bg-color-background-container-tint hover:bg-color-background-container-tint outline-offset-[-2px]" role="menuitem">
+<!---->        
+                      <icon class="ellipsis-menu__item-icon text-color-text h-[24px] w-[24px] mr-1" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/iq0x9q37wj214o129ai1yjut">
+                      </icon>
+                      Laporkan perusahaan ini
+                    
+    </a>
+
+<!---->  
+                </li>
+<!---->          
+        </ul>
+
+<!---->    </div>
+  
+
+      </div>
+  
+
+<!---->      </div>
+    </section>
+  
+  
+          
+      
+
+        <div class="details mx-details-container-padding">
+          
+        
+            
+    
+
+<!---->  
+            
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+      
+    <section class="core-section-container
+        core-section-container--with-border border-b-1 border-solid border-color-border-faint py-4 text-color-text" data-test-id="about-us">
+<!---->
+          <h2 class="core-section-container__title section-title">
+            Tentang kami
+          </h2>
+
+<!---->
+      <div class="core-section-container__content break-words">
+        
+
+          <p class="break-words text-color-text" data-test-id="about-us__description">
+              Kredit Pintar is a Fintech (Financial Technology) company that has a mission to improve the quality of life of Indonesian people by providing various short-term loan options.
+
+To realize the mission as a Fintech Company that can advance the country, Kredit Pintar opens opportunities for those who want to contribute in improving the quality of life by investing in the form of providing loans to borrowers in Kredit Pintar.
+
+With various investment options, anyone can now participate safely because Kredit Pintar ensures the security and confidentiality of the data of the giver and the borrower.
+          </p>
+
+          <dl class="mt-6">
+              
+    <div class="mb-2 flex papabear:mr-3 mamabear:mr-3 babybear:flex-wrap" data-test-id="about-us__website">
+      <dt class="font-sans text-md font-bold text-color-text break-words w-40 papabear:flex-shrink-0 papabear:mr-3 mamabear:flex-shrink-0 mamabear:mr-3 babybear:mb-1">
+          Website
+      </dt>
+      <dd class="font-sans px-0.25 text-md text-color-text break-words overflow-hidden">
+        
+                  
+    <a class="link-no-visited-state hover:no-underline" data-tracking-control-name="about_website" href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Ekreditpintar%2Ecom&amp;urlhash=1-t4&amp;trk=about_website" target="_blank" rel="noopener" data-tracking-will-navigate aria-describedby="websiteLinkDescription">
+      https://www.kreditpintar.com
+      <icon class="align-middle" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/49229g4q0jsla5l1xojq1wob9" aria-hidden="true"></icon>
+    </a>
+  
+                  <p class="hidden" id="websiteLinkDescription">Link eksternal untuk Kredit Pintar</p>
+                
+      </dd>
+    </div>
+  
+              
+    <div class="mb-2 flex papabear:mr-3 mamabear:mr-3 babybear:flex-wrap" data-test-id="about-us__industry">
+      <dt class="font-sans text-md font-bold text-color-text break-words w-40 papabear:flex-shrink-0 papabear:mr-3 mamabear:flex-shrink-0 mamabear:mr-3 babybear:mb-1">
+          Industri
+      </dt>
+      <dd class="font-sans px-0.25 text-md text-color-text break-words overflow-hidden">
+        
+                  Jasa Keuangan
+                
+      </dd>
+    </div>
+  
+              
+    <div class="mb-2 flex papabear:mr-3 mamabear:mr-3 babybear:flex-wrap" data-test-id="about-us__size">
+      <dt class="font-sans text-md font-bold text-color-text break-words w-40 papabear:flex-shrink-0 papabear:mr-3 mamabear:flex-shrink-0 mamabear:mr-3 babybear:mb-1">
+          Ukuran perusahaan
+      </dt>
+      <dd class="font-sans px-0.25 text-md text-color-text break-words overflow-hidden">
+        
+                  
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+        201-500 karyawan
+  
+
+                
+      </dd>
+    </div>
+  
+              
+    <div class="mb-2 flex papabear:mr-3 mamabear:mr-3 babybear:flex-wrap" data-test-id="about-us__headquarters">
+      <dt class="font-sans text-md font-bold text-color-text break-words w-40 papabear:flex-shrink-0 papabear:mr-3 mamabear:flex-shrink-0 mamabear:mr-3 babybear:mb-1">
+          Kantor Pusat
+      </dt>
+      <dd class="font-sans px-0.25 text-md text-color-text break-words overflow-hidden">
+        
+                    Jakarta Selatan, DKI Jakarta
+                
+      </dd>
+    </div>
+  
+              
+    <div class="mb-2 flex papabear:mr-3 mamabear:mr-3 babybear:flex-wrap" data-test-id="about-us__organizationType">
+      <dt class="font-sans text-md font-bold text-color-text break-words w-40 papabear:flex-shrink-0 papabear:mr-3 mamabear:flex-shrink-0 mamabear:mr-3 babybear:mb-1">
+          Jenis
+      </dt>
+      <dd class="font-sans px-0.25 text-md text-color-text break-words overflow-hidden">
+        
+                  Perseroan Tertutup
+                
+      </dd>
+    </div>
+  
+              
+    <div class="mb-2 flex papabear:mr-3 mamabear:mr-3 babybear:flex-wrap" data-test-id="about-us__foundedOn">
+      <dt class="font-sans text-md font-bold text-color-text break-words w-40 papabear:flex-shrink-0 papabear:mr-3 mamabear:flex-shrink-0 mamabear:mr-3 babybear:mb-1">
+          Tahun Pendirian
+      </dt>
+      <dd class="font-sans px-0.25 text-md text-color-text break-words overflow-hidden">
+        
+                  2017
+                
+      </dd>
+    </div>
+  
+
+              
+    <div class="mb-2 flex papabear:mr-3 mamabear:mr-3 babybear:flex-wrap" data-test-id="about-us__specialties">
+      <dt class="font-sans text-md font-bold text-color-text break-words w-40 papabear:flex-shrink-0 papabear:mr-3 mamabear:flex-shrink-0 mamabear:mr-3 babybear:mb-1">
+          Spesialisasi
+      </dt>
+      <dd class="font-sans px-0.25 text-md text-color-text break-words overflow-hidden">
+        
+                  Peer-to-Peer Lending, Fintech, Loan, Investment, Machine Learning, Credit Scoring, Anti-Fraud System
+                
+      </dd>
+    </div>
+  
+          </dl>
+      
+      </div>
+    </section>
+  
+  
+            
+    
+    
+    
+
+<!---->  
+<!---->            
+    
+    
+
+    
+    
+
+      
+    <section class="core-section-container
+        core-section-container--with-border border-b-1 border-solid border-color-border-faint py-4" data-nosnippet="true" data-test-id="employees-at">
+<!---->
+          <h2 class="core-section-container__title section-title">
+            

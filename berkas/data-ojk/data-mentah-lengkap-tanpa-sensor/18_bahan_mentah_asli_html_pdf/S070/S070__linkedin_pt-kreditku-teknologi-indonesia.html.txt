@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+
+    
+    
+    
+    
+    
+    
+
+    
+    <html lang="in">
+      <head>
+        <meta name="pageKey" content="d_org_guest_company_overview">
+          
+    <meta name="robots" content="max-image-preview:large, noarchive">
+    <meta name="bingbot" content="max-image-preview:large, archive">
+  
+<!---->          <meta name="linkedin:pageTag" content="noncanonical_subdomain=control">
+        <meta name="locale" content="in_ID">
+<!---->        <meta id="config" data-app-version="2.0.3337" data-call-tree-id="AAZji0zzvQNi6RS6iVPNrw==" data-multiproduct-name="organization-guest-frontend" data-service-name="organization-guest-frontend" data-browser-id="4342b21f-5c9a-4232-82ce-49714136be69" data-is-bot="false" data-enable-page-view-heartbeat-tracking data-page-instance="urn:li:page:d_org_guest_company_overview;sI5I2o+rQEWI/Xlz02Dlcw==" data-disable-jsbeacon-pagekey-suffix="false" data-member-id="0" data-msafdf-lib="https://static.licdn.com/aero-v1/sc/h/80ndnja80f2uvg4l8sj2su82m" data-should-use-full-url-in-pve-path="true" data-dna-member-lix-treatment="enabled" data-human-member-lix-treatment="enabled" data-dfp-member-lix-treatment="control" data-sync-apfc-headers-lix-treatment="control" data-sync-apfc-cb-lix-treatment="control" data-recaptcha-v3-integration-lix-value="enabled" data-network-interceptor-lix-value="control" data-is-epd-audit-event-enabled="false" data-is-feed-sponsored-tracking-kill-switch-enabled="false" data-sequence-auto-redirect-before-request-enabled="true">
+
+        <link rel="canonical" href="https://id.linkedin.com/company/pt-kreditku-teknologi-indonesia">
+          <link rel="alternate" hreflang="id" href="https://id.linkedin.com/company/pt-kreditku-teknologi-indonesia">
+            <link rel="alternate" hreflang="x-default" href="https://id.linkedin.com/company/pt-kreditku-teknologi-indonesia">
+
+<!---->
+<!---->
+          <meta property="al:android:url" content="https://id.linkedin.com/company/pt-kreditku-teknologi-indonesia">
+          <meta property="al:android:package" content="com.linkedin.android">
+          <meta property="al:android:app_name" content="LinkedIn">
+          <meta property="al:ios:url" content="https://id.linkedin.com/company/pt-kreditku-teknologi-indonesia">
+          <meta property="al:ios:app_store_id" content="288429040">
+          <meta property="al:ios:app_name" content="LinkedIn">
+
+          <link rel="manifest" href="/homepage-guest/manifest.json" crossorigin="use-credentials">
+
+          <link rel="icon" href="https://static.licdn.com/aero-v1/sc/h/al2o9zrvru7aqj8e1x2rzsrca">
+
+
+        <script>
+          function getDfd() {let yFn,nFn;const p=new Promise(function(y, n){yFn=y;nFn=n;});p.resolve=yFn;p.reject=nFn;return p;}
+          window.lazyloader = getDfd();
+          window.tracking = getDfd();
+          window.impressionTracking = getDfd();
+          window.ingraphTracking = getDfd();
+          window.appDetection = getDfd();
+          window.pemTracking = getDfd();
+          window.appRedirectCompleted = getDfd();
+        </script>
+
+<!---->
+        
+        
+    <title>PT. KREDITKU TEKNOLOGI INDONESIA | LinkedIn</title>
+    <meta name="description" content="PT. KREDITKU TEKNOLOGI INDONESIA | 245 pengikut di LinkedIn. ">
+
+    <meta property="og:title" content="PT. KREDITKU TEKNOLOGI INDONESIA | LinkedIn">
+    <meta property="og:description" content="PT. KREDITKU TEKNOLOGI INDONESIA | 245 pengikut di LinkedIn. ">
+    <meta property="og:image" content="https://static.licdn.com/aero-v1/sc/h/cs8pjfgyw96g44ln9r7tct85f">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://id.linkedin.com/company/pt-kreditku-teknologi-indonesia">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@linkedin">
+    <meta name="twitter:title" content="PT. KREDITKU TEKNOLOGI INDONESIA | LinkedIn">
+    <meta name="twitter:description" content="PT. KREDITKU TEKNOLOGI INDONESIA | 245 pengikut di LinkedIn. ">
+    <meta name="twitter:image" content="https://static.licdn.com/aero-v1/sc/h/cs8pjfgyw96g44ln9r7tct85f">
+
+    <meta name="clientSideIngraphs" content="1" data-gauge-metric-endpoint="/organization-guest/api/ingraphs/gauge" data-counter-metric-endpoint="/organization-guest/api/ingraphs/counter">
+  
+        
+<!---->  
+
+        <link rel="stylesheet" href="https://static.licdn.com/aero-v1/sc/h/9so1z824r66tnjy1zxb1vlpv6">
+
+          
+    
+    <script type="application/ld+json">
+      {"@context":"http://schema.org","@graph":[{"@context":"http://schema.org","@type":"Organization","name":"PT. KREDITKU TEKNOLOGI INDONESIA","url":"https://id.linkedin.com/company/pt-kreditku-teknologi-indonesia","address":{"type":"PostalAddress","streetAddress":"Green Lake City","addressLocality":"Cipondoh","addressRegion":"Banten","addressCountry":"ID"},"numberOfEmployees":{"value":53,"@type":"QuantitativeValue"},"sameAs":"https://www.google.com/maps/place/PT.+Kreditku+Teknologi+Indonesia/@-6.1872358,106.7010631,17z/data=!3m1!4b1!4m5!3m4!1s0x2e69f97799132063:0xf45c84407c1a5bf3!8m2!3d-6.1872411!4d106.7032572"}]}
+    </script>
+  
+  
+      
+<!---->      </head>
+      <body dir="ltr">
+<!----><!----><!---->
+        
+<!---->        
+<!---->
+    
+      
+    
+
+    <a href="#main-content" class="skip-link btn-md btn-primary absolute z-11 -top-[100vh] focus:top-0">
+      Langsung ke konten utama
+    </a>
+  
+    <header class="header base-detail-page__header px-mobile-container-padding bg-color-background-container global-alert-offset sticky-header">
+      
+        
+
+    
+    
+    
+    
+
+    
+
+    <nav class="nav pt-1.5 pb-2 flex items-center justify-between relative flex-nowrap babymamabear:py-1.5
+         nav--minified-mobile 
+        
+         babybear:flex-wrap " aria-label="Utama">
+
+      <a href="/?trk=organization_guest_nav-header-logo" class="nav__logo-link link-no-visited-state z-1 mr-auto min-h-[52px] flex items-center babybear:z-0 hover:no-underline focus:no-underline active:no-underline
+           babymamabear:mr-3" data-tracking-control-name="organization_guest_nav-header-logo" data-tracking-will-navigate>
+          
+              
+    
+    <span class="sr-only">LinkedIn</span>
+      <icon class="nav-logo--inbug flex text-color-brand
+          papabear:hidden mamabear:hidden" data-svg-class-name="h-[34px] w-[34px] babybear:h-[26px] babybear:w-[26px]" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/4zqr0f9jf98vi2nkijyc3bex2"></icon>
+      <icon class="block text-color-brand w-[102px] h-[26px] babybear:hidden" data-test-id="nav-logo" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8fkga714vy9b2wk5auqo5reeb"></icon>
+  
+          
+      </a>
+
+<!---->
+        
+    
+    
+    
+    
+    
+    
+    
+    
+    <ul class="top-nav-menu flex items-center babybear:w-full babybear:justify-between babybear:pt-1 justify-start w-max pt-0 overflow-x-auto
+        
+         nav__menu babybear:order-last order-3 ml-auto">
+        <li class>
+          
+    <a href="https://www.linkedin.com/top-content?trk=organization_guest_guest_nav_menu_topContent" data-tracking-control-name="organization_guest_guest_nav_menu_topContent" data-tracking-will-navigate class="top-nav-link flex justify-center items-center min-h-[52px] hover:text-color-text visited:hover:text-color-text hover:no-underline
+        min-w-8
+        flex-col mx-1 babybear:mx-0
+        text-color-text-secondary visited:text-color-text-secondary">
+      <icon class="top-nav-link__icon flex h-3 w-3 flex-shrink-0 justify-center " data-delayed-url="https://static.licdn.com/aero-v1/sc/h/5ofmdgombsj3cqmfn03qb7h60">
+      </icon>
+      <span class="top-nav-link__label-text font-sans text-xs leading-regular text-center
+          font-regular whitespace-nowrap">
+        Konten Teratas
+      </span>
+    </a>
+  
+        </li>
+        <li class>
+          
+    <a href="https://www.linkedin.com/pub/dir/+/+?trk=organization_guest_guest_nav_menu_people" data-tracking-control-name="organization_guest_guest_nav_menu_people" data-tracking-will-navigate class="top-nav-link flex justify-center items-center min-h-[52px] hover:text-color-text visited:hover:text-color-text hover:no-underline
+        min-w-8
+        flex-col mx-1 babybear:mx-0
+        text-color-text-secondary visited:text-color-text-secondary">
+      <icon class="top-nav-link__icon flex h-3 w-3 flex-shrink-0 justify-center " data-delayed-url="https://static.licdn.com/aero-v1/sc/h/7kb6sn3tm4cx918cx9a5jlb0">
+      </icon>
+      <span class="top-nav-link__label-text font-sans text-xs leading-regular text-center
+          font-regular whitespace-nowrap">
+        Orang
+      </span>
+    </a>
+  
+        </li>
+        <li class>
+          
+    <a href="https://www.linkedin.com/learning/search?trk=organization_guest_guest_nav_menu_learning" data-tracking-control-name="organization_guest_guest_nav_menu_learning" data-tracking-will-navigate class="top-nav-link flex justify-center items-center min-h-[52px] hover:text-color-text visited:hover:text-color-text hover:no-underline
+        min-w-8
+        flex-col mx-1 babybear:mx-0
+        text-color-text-secondary visited:text-color-text-secondary">
+      <icon class="top-nav-link__icon flex h-3 w-3 flex-shrink-0 justify-center " data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8wykgzgbqy0t3fnkgborvz54u">
+      </icon>
+      <span class="top-nav-link__label-text font-sans text-xs leading-regular text-center
+          font-regular whitespace-nowrap">
+        Learning
+      </span>
+    </a>
+  
+        </li>
+        <li class>
+          
+    <a href="https://www.linkedin.com/jobs/search?trk=organization_guest_guest_nav_menu_jobs" data-tracking-control-name="organization_guest_guest_nav_menu_jobs" data-tracking-will-navigate class="top-nav-link flex justify-center items-center min-h-[52px] hover:text-color-text visited:hover:text-color-text hover:no-underline
+        min-w-8
+        flex-col mx-1 babybear:mx-0
+        top-nav-link--selected text-color-text visited:text-color-text border-solid border-b-2 border-color-text" aria-current="page">
+      <icon class="top-nav-link__icon flex h-3 w-3 flex-shrink-0 justify-center " data-delayed-url="https://static.licdn.com/aero-v1/sc/h/92eb1xekc34eklevj0io6x4ki">
+      </icon>
+      <span class="top-nav-link__label-text font-sans text-xs leading-regular text-center
+          font-regular whitespace-nowrap">
+        Pekerjaan
+      </span>
+    </a>
+  
+        </li>
+        <li class>
+          
+    <a href="https://www.linkedin.com/games?trk=organization_guest_guest_nav_menu_games" data-tracking-control-name="organization_guest_guest_nav_menu_games" data-tracking-will-navigate class="top-nav-link flex justify-center items-center min-h-[52px] hover:text-color-text visited:hover:text-color-text hover:no-underline
+        min-w-8
+        flex-col mx-1 babybear:mx-0
+        text-color-text-secondary visited:text-color-text-secondary">
+      <icon class="top-nav-link__icon flex h-3 w-3 flex-shrink-0 justify-center " data-delayed-url="https://static.licdn.com/aero-v1/sc/h/29h8hsjuomfp50lam5ipnc3uh">
+      </icon>
+      <span class="top-nav-link__label-text font-sans text-xs leading-regular text-center
+          font-regular whitespace-nowrap">
+        Permainan
+      </span>
+    </a>
+  
+        </li>
+        <li class>
+          
+    <a href="ms-windows-store://pdp/?ProductId=9WZDNCRFJ4Q7&amp;mode=mini&amp;cid=guest_nav_upsell&amp;trk=organization_guest_guest_nav_menu_windows" data-tracking-control-name="organization_guest_guest_nav_menu_windows" data-tracking-will-navigate class="top-nav-link flex justify-center items-center min-h-[52px] hover:text-color-text visited:hover:text-color-text hover:no-underline
+        w-[96px] px-1 border-solid border-l-1 border-r-1 babybear:border-r-0 border-color-border-faint
+        flex-col mx-1 babybear:mx-0
+        text-color-text-secondary visited:text-color-text-secondary">
+      <icon class="top-nav-link__icon flex h-3 w-3 flex-shrink-0 justify-center " data-delayed-url="https://static.licdn.com/aero-v1/sc/h/admayac2rnonsqhz9v3rzwcyu">
+      </icon>
+      <span class="top-nav-link__label-text font-sans text-xs leading-regular text-center
+          font-regular whitespace-nowrap">
+        Dapatkan aplikasi
+      </span>
+    </a>
+  
+        </li>
+    </ul>
+  
+
+      <div class="nav__cta-container order-3 flex gap-x-1 justify-end min-w-[100px] flex-nowrap flex-shrink-0 babybear:flex-wrap flex-2
+           babymamabear:min-w-[50px] ">
+          
+  
+  
+
+      
+      <a class="nav__button-secondary btn-secondary-emphasis ml-3 btn-md" href="https://www.linkedin.com/login/in?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Fcompany%2Fpt-kreditku-teknologi-indonesia&amp;fromSignIn=true&amp;trk=organization_guest_nav-header-signin" data-tracking-control-name="organization_guest_nav-header-signin" data-tracking-will-navigate data-tracking-client-ingraph>
+          Login
+      </a>
+
+
+          
+    
+    <a class="nav__button-tertiary btn-primary btn-md" href="https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Fcompany%2Fpt-kreditku-teknologi-indonesia&amp;_l=in&amp;trk=organization_guest_nav-header-join" data-tracking-control-name="organization_guest_nav-header-join" data-test-live-nav-primary-cta data-tracking-will-navigate data-tracking-client-ingraph>
+      Bergabung sekarang
+<!---->    </a>
+
+
+<!---->
+<!---->
+          <a aria-label="Login" class="nav__link-person papabear:hidden mamabear:hidden" data-tracking-control-name="organization_guest_nav-header-signin" data-tracking-will-navigate href="https://www.linkedin.com/login/in?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Fcompany%2Fpt-kreditku-teknologi-indonesia&amp;fromSignIn=true&amp;trk=organization_guest_nav-header-signin">
+            
+      <img class="inline-block relative hue-web-entity__image
+          rounded-[50%]
+          w-4 h-4
+          bg-color-entity-ghost-background" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2" data-ghost-classes="bg-color-entity-ghost-background" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2" alt>
+      
+          </a>
+      </div>
+
+<!---->
+<!---->    </nav>
+  
+      
+    </header>
+
+    
+<!---->      
+
+<!---->
+    <main class="main papabear:flex papabear:mx-auto papabear:pt-desktop-content-top-margin mamabear:pt-desktop-content-top-margin
+        " id="main-content" role="main">
+      <section class="core-rail mx-auto papabear:w-core-rail-width mamabear:max-w-[790px] babybear:max-w-[790px]">
+        
+        
+            
+    
+    
+    
+    
+    
+    
+
+    
+    <section class="top-card-layout container-lined overflow-hidden babybear:rounded-[0px]">
+        
+    <figure class="cover-img min-h-[87px] papbear:min-h-[100px] rounded-t-[2px] babybear:rounded-[0px] -z-1">
+        <code id="cover-image" style="display: none"><!--{"width":1140,"x":0,"y":77,"height":211}--></code>
+      <div class="cover-img__image-frame relative w-full overflow-hidden pb-[calc((134/782)*100%)]">
+        <div class="cover-img__image-position absolute top-0 right-0 bottom-0 left-0
+            ">
+            <img class="cover-img__image relative w-full h-full object-cover" src="https://media.licdn.com/dms/image/v2/C511BAQEIg0K0JhNI6w/company-background_10000/company-background_10000/0/1584474127688/pt_kreditku_teknologi_indonesia_cover?e=2147483647&amp;v=beta&amp;t=4XTkOnvd7NSJBJcjRguj4OE9hgg9r2P0reWgrydvZGY" fetchpriority="auto" data-embed-id="cover-image" alt="Foto sampul PT. KREDITKU TEKNOLOGI INDONESIA">
+        </div>
+      </div>
+<!---->    </figure>
+  
+
+      <div class="top-card-layout__card relative p-2 papabear:p-details-container-padding">
+            <div class="top-card-layout__entity-image-container flex">
+              
+      <img class="inline-block relative hue-web-entity__image
+          
+          w-16 h-16
+          bg-color-entity-ghost-background top-card-layout__entity-image shadow-color-shadow shadow-[0_4px_12px] border-2 border-solid border-color-surface mt-[-70px] mb-[14px] papabear:border-4 papabear:mt-[-100px] papabear:mb-[18px]" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/cs8pjfgyw96g44ln9r7tct85f" data-ghost-classes="bg-color-entity-ghost-background" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/cs8pjfgyw96g44ln9r7tct85f" alt="PT. KREDITKU TEKNOLOGI INDONESIA">
+      
+            </div>
+
+          <div class="top-card-layout__entity-info-container flex flex-wrap papabear:flex-nowrap">
+            <div class="top-card-layout__entity-info flex-grow flex-shrink-0 basis-0 babybear:flex-none babybear:w-full babybear:flex-none babybear:w-full">
+                    <h1 class="top-card-layout__title font-sans text-lg papabear:text-xl font-bold leading-open text-color-text mb-0">
+                      PT. KREDITKU TEKNOLOGI INDONESIA
+                      
+                    </h1>
+                <h2 class="top-card-layout__headline break-words font-sans text-md leading-open text-color-text">
+                    Perbankan
+                </h2>
+
+                <h3 class="top-card-layout__first-subline font-sans text-md leading-open text-color-text-low-emphasis">
+                  
+        Cipondoh, Banten <span class="before:middot"></span> 245 pengikut
+      
+                </h3>
+
+<!---->
+              <div class="top-card-layout__cta-container flex flex-wrap mt-0.5 papabear:mt-0 ml-[-12px]">
+                    
+<!---->      
+
+                    
+          <a class="top-card-layout__cta mt-2 ml-1.5 h-auto babybear:flex-auto top-card-layout__cta--secondary btn-md btn-secondary" href="https://www.linkedin.com/login/in?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Fcompany%2Fpt-kreditku-teknologi-indonesia&amp;fromSignIn=true&amp;trk=top-card_top-card-secondary-button-top-card-secondary-cta" data-tracking-control-name="top-card_top-card-secondary-button-top-card-secondary-cta" data-tracking-will-navigate>
+            Ikuti
+          </a>
+              
+              </div>
+            </div>
+
+                <div class="top-card-layout__entity-info flex-grow flex-shrink-0 basis-0 babybear:flex-none babybear:w-full
+                    top-card-layout__entity-info--right-column ml-details-container-padding max-w-[288px] babybear:my-2 babybear:ml-0">
+                  
+        
+    
+    
+    
+
+    <ul>
+<!---->
+        <li class="papabear:mb-1.5">
+          <span data-nosnippet="true" data-test-id="view-all-employees-cta">
+            
+    
+
+    
+      <a href="https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Fsearch%2Fresults%2Fpeople%2F%3FfacetCurrentCompany%3D%255B14452249%255D&amp;_l=in&amp;trk=org-employees_cta_face-pile-cta" target="_self" data-tracking-control-name="full-link" data-tracking-will-navigate class="face-pile flex !no-underline" data-tracking-client-ingraph>
+        
+      <div class="face-pile__images-container self-start flex-shrink-0 mr-1 leading-[1]">
+          
+      <img class="inline-block relative hue-web-entity__image
+          rounded-[50%]
+          w-4 h-4
+           face-pile__image border-1 border-solid border-color-transparent -ml-2 first:ml-0" data-delayed-url="https://media.licdn.com/dms/image/v2/C4D03AQFQ3R7Isd5xVw/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1657533920748?e=2147483647&amp;v=beta&amp;t=KlE52OzJZp14flR8UJ61FSnnO0GVzukELQqi2KmrBXM" data-ghost-classes="bg-color-entity-ghost-background" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2" alt>
+      
+          
+      <img class="inline-block relative hue-web-entity__image
+          rounded-[50%]
+          w-4 h-4
+           face-pile__image border-1 border-solid border-color-transparent -ml-2 first:ml-0" data-delayed-url="https://media.licdn.com/dms/image/v2/C5603AQEAvsHzJZjxiQ/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1623676162759?e=2147483647&amp;v=beta&amp;t=s531xG4_NHxtc-rUtTo8CiK6T0U5RUv3LC3_nzP0I8w" data-ghost-classes="bg-color-entity-ghost-background" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2" alt>
+      
+          
+      <img class="inline-block relative hue-web-entity__image
+          rounded-[50%]
+          w-4 h-4
+           face-pile__image border-1 border-solid border-color-transparent -ml-2 first:ml-0" data-delayed-url="https://media.licdn.com/dms/image/v2/C5103AQFsxyFmKJIGow/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1577800687567?e=2147483647&amp;v=beta&amp;t=bmxFgFAQBqxfg-qCR0ZMazQJqy3s3dAXvW3fMsiFwJg" data-ghost-classes="bg-color-entity-ghost-background" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2" alt>
+      
+      </div>
+        <div class="face-pile__text-container self-center">
+          <p class="face-pile__text font-sans text-sm
+              link-styled hover:underline">
+            Lihat seluruh 53 karyawan
+          </p>
+<!---->        </div>
+          
+      </a>
+  
+  
+          </span>
+        </li>
+
+<!---->    </ul>
+  
+      
+                </div>
+          </div>
+
+          
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+      <div class="ellipsis-menu absolute right-0 top-0 top-card-layout__ellipsis-menu mr-1 papabear:mt-0.5 papabear:mr-2">
+        
+
+    
+
+    <div class="collapsible-dropdown flex items-center relative hyphens-auto">
+          
+            <button class="ellipsis-menu__trigger
+                collapsible-dropdown__button btn-md btn-tertiary cursor-pointer
+                !py-[6px] !px-1 flex items-center rounded-[50%]
+                
+                " aria-expanded="false" aria-label="Buka menu" data-tracking-control-name="top-card_ellipsis-menu-trigger" tabindex="0">
+              <icon class="ellipsis-menu__trigger-icon m-0 p-0 centered-icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/671xosfpvk4c0kqtyl87hashi"></icon>
+            </button>
+          
+
+        <ul class="collapsible-dropdown__list hidden container-raised absolute w-auto overflow-y-auto flex-col items-stretch z-[9999] bottom-auto top-[100%]" role="menu" tabindex="-1">
+          
+              
+
+                <li class="ellipsis-menu__item border-t-1 border-solid border-color-border-low-emphasis first-of-type:border-none flex" role="presentation">
+                  
+
+    
+    
+
+    
+
+    
+
+    <a href="https://www.linkedin.com/uas/login?fromSignIn=true&amp;session_redirect=https%3A%2F%2Fid.linkedin.com%2Fcompany%2Fpt-kreditku-teknologi-indonesia&amp;trk=top-card_ellipsis-menu-semaphore-sign-in-redirect&amp;guestReportContentType=COMPANY&amp;_f=guest-reporting" data-tracking-control-name="top-card_ellipsis-menu-semaphore-sign-in-redirect" data-tracking-will-navigate data-item-type="semaphore" data-semaphore-content-type="COMPANY" data-semaphore-content-urn="urn:li:organization:14452249" data-semaphore-tracking-prefix="top-card_ellipsis-menu-semaphore" data-is-logged-in="false" data-modal="semaphore__toggle" class="semaphore__toggle visited:text-color-text-secondary ellipsis-menu__semaphore ellipsis-menu__item-button flex items-center w-full p-1 cursor-pointer font-sans text-sm font-bold link-styled focus:link-styled link:no-underline active:bg-color-background-container-tint focus:bg-color-background-container-tint hover:bg-color-background-container-tint outline-offset-[-2px]" role="menuitem">
+<!---->        
+                      <icon class="ellipsis-menu__item-icon text-color-text h-[24px] w-[24px] mr-1" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/iq0x9q37wj214o129ai1yjut">
+                      </icon>
+                      Laporkan perusahaan ini
+                    
+    </a>
+
+<!---->  
+                </li>
+<!---->          
+        </ul>
+
+<!---->    </div>
+  
+
+      </div>
+  
+
+<!---->      </div>
+    </section>
+  
+  
+          
+      
+
+        <div class="details mx-details-container-padding">
+          
+        
+            
+    
+
+<!---->  
+            
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+      
+    <section class="core-section-container
+        core-section-container--with-border border-b-1 border-solid border-color-border-faint py-4 text-color-text" data-test-id="about-us">
+<!---->
+          <h2 class="core-section-container__title section-title">
+            Tentang kami
+          </h2>
+
+<!---->
+      <div class="core-section-container__content break-words">
+        
+
+<!---->
+          <dl class="mt-6">
+              
+    <div class="mb-2 flex papabear:mr-3 mamabear:mr-3 babybear:flex-wrap" data-test-id="about-us__website">
+      <dt class="font-sans text-md font-bold text-color-text break-words w-40 papabear:flex-shrink-0 papabear:mr-3 mamabear:flex-shrink-0 mamabear:mr-3 babybear:mb-1">
+          Website
+      </dt>
+      <dd class="font-sans px-0.25 text-md text-color-text break-words overflow-hidden">
+        
+                  
+    <a class="link-no-visited-state hover:no-underline" data-tracking-control-name="about_website" href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Egoogle%2Ecom%2Fmaps%2Fplace%2FPT%2E%2BKreditku%2BTeknologi%2BIndonesia%2F%40-6%2E1872358%2C106%2E7010631%2C17z%2Fdata%3D%213m1%214b1%214m5%213m4%211s0x2e69f97799132063%3A0xf45c84407c1a5bf3%218m2%213d-6%2E1872411%214d106%2E7032572&amp;urlhash=CbnO&amp;trk=about_website" target="_blank" rel="noopener" data-tracking-will-navigate aria-describedby="websiteLinkDescription">
+      https://www.google.com/maps/place/PT.+Kreditku+Teknologi+Indonesia/@-6.1872358,106.7010631,17z/data=!3m1!4b1!4m5!3m4!1s0x2e69f97799132063:0xf45c84407c1a5bf3!8m2!3d-6.1872411!4d106.7032572
+      <icon class="align-middle" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/49229g4q0jsla5l1xojq1wob9" aria-hidden="true"></icon>
+    </a>
+  
+                  <p class="hidden" id="websiteLinkDescription">Link eksternal untuk PT. KREDITKU TEKNOLOGI INDONESIA</p>
+                
+      </dd>
+    </div>
+  
+              
+    <div class="mb-2 flex papabear:mr-3 mamabear:mr-3 babybear:flex-wrap" data-test-id="about-us__industry">
+      <dt class="font-sans text-md font-bold text-color-text break-words w-40 papabear:flex-shrink-0 papabear:mr-3 mamabear:flex-shrink-0 mamabear:mr-3 babybear:mb-1">
+          Industri
+      </dt>
+      <dd class="font-sans px-0.25 text-md text-color-text break-words overflow-hidden">
+        
+                  Perbankan
+                
+      </dd>
+    </div>
+  
+              
+    <div class="mb-2 flex papabear:mr-3 mamabear:mr-3 babybear:flex-wrap" data-test-id="about-us__size">
+      <dt class="font-sans text-md font-bold text-color-text break-words w-40 papabear:flex-shrink-0 papabear:mr-3 mamabear:flex-shrink-0 mamabear:mr-3 babybear:mb-1">
+          Ukuran perusahaan
+      </dt>
+      <dd class="font-sans px-0.25 text-md text-color-text break-words overflow-hidden">
+        
+                  
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+        201-500 karyawan
+  
+
+                
+      </dd>
+    </div>
+  
+              
+    <div class="mb-2 flex papabear:mr-3 mamabear:mr-3 babybear:flex-wrap" data-test-id="about-us__headquarters">
+      <dt class="font-sans text-md font-bold text-color-text break-words w-40 papabear:flex-shrink-0 papabear:mr-3 mamabear:flex-shrink-0 mamabear:mr-3 babybear:mb-1">
+          Kantor Pusat
+      </dt>
+      <dd class="font-sans px-0.25 text-md text-color-text break-words overflow-hidden">
+        
+                    Cipondoh, Banten
+                
+      </dd>
+    </div>
+  
+              
+    <div class="mb-2 flex papabear:mr-3 mamabear:mr-3 babybear:flex-wrap" data-test-id="about-us__organizationType">
+      <dt class="font-sans text-md font-bold text-color-text break-words w-40 papabear:flex-shrink-0 papabear:mr-3 mamabear:flex-shrink-0 mamabear:mr-3 babybear:mb-1">
+          Jenis
+      </dt>
+      <dd class="font-sans px-0.25 text-md text-color-text break-words overflow-hidden">
+        
+                  Perusahaan Publik
+                
+      </dd>
+    </div>
+  
+              
+    <div class="mb-2 flex papabear:mr-3 mamabear:mr-3 babybear:flex-wrap" data-test-id="about-us__foundedOn">
+      <dt class="font-sans text-md font-bold text-color-text break-words w-40 papabear:flex-shrink-0 papabear:mr-3 mamabear:flex-shrink-0 mamabear:mr-3 babybear:mb-1">
+          Tahun Pendirian
+      </dt>
+      <dd class="font-sans px-0.25 text-md text-color-text break-words overflow-hidden">
+        
+                  2018
+                
+      </dd>
+    </div>
+  
+
+<!---->          </dl>
+      
+      </div>
+    </section>
+  
+  
+            
+    
+    
+    
+
+<!---->  
+              
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+      
+    <section class="core-section-container
+        core-section-container--with-border border-b-1 border-solid border-color-border-faint py-4 locations">
+<!---->
+          <h2 class="core-section-container__title section-title">
+            Lokasi
+          </h2>
+
+<!---->
+      <div class="core-section-container__content break-words">
+        
+        
+    
+    
+
+      <ul class="show-more-less__list show-more-less__list--no-hidden-elems" data-impression-id="org-locations_show-more-less">
+        
+              <li class="mb-3 papabear:w-50% papabear:odd:mr-2 papabear:odd:w-[calc(50%-16px)]">
+                  <span class="tag-sm tag-enabled">
+                    Utama
+                  </span>
+                <div id="address-0">
+                    <p>
+                      Green Lake City
+                    </p>
+<!---->                    <p>
+                          Cipondoh, Banten, ID
+                    </p>
+                </div>
+                
+    <a class="link-no-visited-state hover:no-underline" data-tracking-control-name="org-locations_url" href="https://www.bing.com/maps?where=Green+Lake+City+Cipondoh+Banten+ID&amp;trk=org-locations_url" target="_blank" rel="noopener" data-tracking-will-navigate aria-describedby="address-0">
+      Dapatkan petunjuk arah
+      <icon class="align-middle" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/49229g4q0jsla5l1xojq1wob9" aria-hidden="true"></icon>
+    </a>
+  
+              </li>
+          
+      </ul>
+  
+      
+      </div>
+    </section>
+  
+  
+            
+    
+    
+
+    
+    
+
+      
+    <section class="core-section-container
+        core-section-container--with-border border-b-1 border-solid border-color-border-faint py-4" data-nosnippet="true" data-test-id="employees-at">
+<!---->
+          <h2 class="core-section-container__title section-title">
+            
