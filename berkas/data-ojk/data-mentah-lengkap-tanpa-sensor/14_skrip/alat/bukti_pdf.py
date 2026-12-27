@@ -60,7 +60,7 @@ for f in glob.glob(os.path.join(K, 'browser', 'log_situs_*.json')):
 for p in glob.glob(os.path.join(K, 'mentah', '*', '*.pdf')):
     asli.setdefault(os.path.splitext(os.path.basename(p))[0] + '.txt', p)
 # teks OCR: PDF asli tercatat di kepala berkas ("dari PDF asli: <path>")
-for p in glob.glob(os.path.join(K, 'sumber_halaman', '*_ocr.txt')):
+for p in glob.glob(os.path.join(K, 'sumber_halaman', '*_ocr*.txt')):
     if os.path.basename(p) in asli: continue
     try: h_ = open(p, encoding='utf-8', errors='ignore').read(1500)
     except Exception: continue
