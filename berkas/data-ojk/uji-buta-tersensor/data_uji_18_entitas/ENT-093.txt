@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-093
+
+Deskripsi singkat: Situs [platform]: PT [platform] Teknologi adalah LPBBTI atau P2P lending (Pindar) yang memulai perjalanan pada 2016 melalui akses [platform] kebutuhan pendidikan.
+
+Segmen pelanggan: Pemberi dana: investor institusi/retail; penerima dana: perusahaan (modal kerja) melalui rantai pasok (Supplier, Distributor, Reseller dari Anchor), menurut RIPLAY Nov 2024.
+
+Calon pelanggan awal: Mahasiswa Indonesia
+
+Produk: Dua produk menurut RIPLAY (Nov 2024): Supply Chain Financing dan Ecosystem Financing.
+
+Layanan: Daring melalui [platform]; kantor di [nama], Jakarta Selatan
+
+Saluran: Pendekatan berbasis teknologi dan kemitraan strategis (rincian kanal tidak disebut).
+
+Wilayah: Indonesia (layanan untuk mahasiswa Indonesia)
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Bunga atau biaya [platform]an uang kuliah sekitar 0,1% per hari atau 3% per bulan (simulasi Bisnis: tagihan Rp7 juta, tenor 6 bulan, uang muka Rp1,4 juta, akumulasi biaya Rp667.030)
+
+Struktur biaya: Biaya bagi pengguna menurut RIPLAY Nov 2024: biaya administrasi 0,5% per pencairan; platform fee 1%-1,5% per bulan; suku bunga 13%-18% per tahun (Supply Chain Financing).
+
+Tenor dan plafon: Jangka waktu pelunasan [platform]an 1 sampai 24 bulan, sesuai anggaran mahasiswa (plafon belum ditemukan di sumber yang dibuka)
+
+Penanganan gagal bayar: Analisis kredit memakai profil akademis mahasiswa dan beragam variabel lain
+
+Perlindungan data: Pemanfaatan data pribadi pengguna hanya dengan persetujuan pengguna (ketentuan P2P)
+
+SDM: Direktur: [nama], [nama], [nama]; Komisaris: [nama]
+
+Modal disetor (laporan keuangan): [kalimat tentang status regulator disamarkan]
+

@@ -1,0 +1,32 @@
+Ringkasan ide usaha POP-045
+
+Deskripsi singkat: [platform] ([platform].id) adalah platform keuangan internet untuk layanan pinjaman keuangan di Indonesia (situs arsip 2020).
+
+Segmen pelanggan: Sasaran: peminjam yang memenuhi syarat di Indonesia untuk kebutuhan perputaran modal, bisnis, pendidikan, kesehatan, produksi, dan konsumsi (situs 2020).
+
+Calon pelanggan awal: Syarat awal: cukup nomor telepon untuk registrasi dan sedikit profil; situs menyatakan tidak ada profil yang dibutuhkan dalam jumlah besar.
+
+Produk: Produk pinjaman tunai dari Rp 1 juta sampai Rp 5 juta untuk jangka 30 atau 60 hari (situs 2020).
+
+Layanan: Layanan online 24 jam sehari melalui aplikasi seluler dan pusat bantuan (situs 2020).
+
+Saluran: Saluran pendaftaran melalui aplikasi seluler; pembayaran melalui e-banking, mobile banking, ATM, dan minimarket (situs 2020).
+
+Wilayah: Syarat alamat tempat tinggal pemohon harus berada di wilayah DKI Jakarta (kebijakan privasi dan perjanjian arsip [platform]); situs 2020 menyebut peminjam di Indonesia.
+
+Jenis pendanaan: [kalimat tentang status regulator disamarkan]
+
+Sumber pendapatan: Sumber pendapatan: biaya layanan yang dibebankan perusahaan kepada peminjam atas layanan perusahaan (perjanjian arsip [platform]).
+
+Struktur biaya: Biaya bagi peminjam: bunga hanya 0,1% per hari (situs 2020); biaya administrasi meliputi biaya pemeliharaan, biaya risiko, biaya manajemen, dan biaya transfer (perjanjian arsip [platform]).
+
+Tenor dan plafon: Plafon pinjaman Rp 1 juta sampai Rp 5 juta dengan tenor 30 atau 60 hari, bunga 0,1% per hari (situs 2020).
+
+Penanganan gagal bayar: Rencana penagihan: penyedia mengawasi penagihan utang jumlah penuh saat jatuh tempo, termasuk surat peringatan, pesan teks, dan panggilan telepon kepada peminjam (perjanjian arsip [platform]).
+
+Perlindungan data: Perusahaan berjanji pengumpulan dan pengolahan data peminjam sesuai hukum dan peraturan yang berlaku di Indonesia (perjanjian arsip [platform]).
+
+SDM: Situs hanya menyebut anggota tim dengan pengalaman lebih dari 10 tahun di bidang keuangan; tidak ada rencana SDM rinci.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

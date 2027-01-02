@@ -1,0 +1,32 @@
+Ringkasan ide usaha POP-027
+
+Deskripsi singkat: [platform] menyediakan layanan online yang menghubungkan pendana dengan peminjam untuk modal usaha (situs [platform].net, arsip 2020).
+
+Segmen pelanggan: Pendana: siapa pun yang berusia di atas 18 tahun dan tinggal di Indonesia (FAQ pendana, arsip 2020).
+
+Calon pelanggan awal: Peminjam adalah pihak yang membutuhkan dana untuk modal usaha; calon peminjam dianalisis dengan skor kredit (arsip 2020 dan 2021).
+
+Produk: Menurut FAQ arsip 2020-03-22, [platform] menyediakan layanan online yang menghubungkan pendana dengan peminjam untuk modal usaha, termasuk pinjaman UMKM/IKM.
+
+Layanan: Analisis calon peminjam memakai sistem algoritma skor kredit dikombinasikan dengan analisis kredit standar perbankan (arsip 2021).
+
+Saluran: Layanan online berbasis situs [platform].net bagi pendana dan peminjam (arsip 2020).
+
+Wilayah: Menurut FAQ arsip 2020-03-22, dana pendana disalurkan kepada pengusaha UMKM/IKM yang potensial di wilayah Bali.
+
+Jenis pendanaan: [platform] produktif untuk modal usaha. Status syariah atau konvensional tidak disebut.
+
+Sumber pendapatan: Pendapatan platform berasal dari jasa pengelolaan [platform] 1,5 persen yang dipotong dari pengembalian pendana (FAQ pendana, arsip 2020).
+
+Struktur biaya: Pendaftaran pendana gratis. Jasa pengelolaan [platform] 1,5 persen dikenakan saat pendana menerima pengembalian setiap bulan (FAQ pendana, arsip 2020).
+
+Tenor dan plafon: Setiap pinjaman yang dipublikasikan diberi waktu 14 hari untuk pengumpulan dana. Plafon pinjaman tidak disebut.
+
+Penanganan gagal bayar: Mitigasi risiko: [platform] menganalisis calon peminjam secara ketat dengan sistem scoring dan metode analisis kredit (FAQ pendana, arsip 2020). Penagihan dan asuransi tidak disebut.
+
+Perlindungan data: [platform] menyetujui untuk merahasiakan semua data pribadi dan tidak menggunakannya untuk tujuan apa pun selain pemberian layanan [platform] (arsip Wayback 27 Maret 2020)
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

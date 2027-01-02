@@ -392,8 +392,20 @@ def simpan(c, s, kode, label):
         raw = (js(c, s, "(document.doctype?'<!DOCTYPE '+document.doctype.name+'>\\n':'')+document.documentElement.outerHTML", 60) or '').encode('utf-8')
         jenis, ext = 'html (tab Chrome agen %s)' % AID, '.html'
         cetak = cetak_pdf(c, s, fin, os.path.join(MENTAH, kode, nama + '__cetak_tab.pdf'))
+    # Putaran 18c: PDF pindaian (tanpa lapisan teks) tetap disimpan sebagai bahan mentah untuk OCR luring; teksnya diberi penanda.
+    if jenis == 'pdf' and (not teks or len(teks.strip()) < 100):
+        try:
+            import fitz
+            _d = fitz.open(stream=raw, filetype='pdf'); _hal = _d.page_count; _d.close()
+        except Exception:
+            _hal = 0
+        if _hal > 0:
+            teks = ('[PDF berupa gambar tanpa lapisan teks (%d halaman); perlu OCR luring. Isi belum bisa dikutip dari berkas ini '
+                    'sebelum OCR dijalankan oleh pemberi tugas.]' % _hal)
     if not teks or len(teks.strip()) < 100:
         sys.exit('KOSONG/terlalu pendek: %s (%d karakter)' % (fin, len(teks or '')))
+    if jenis == 'pdf' and b'%%EOF' not in raw[-2048:]:
+        print('PERINGATAN: PDF tidak diakhiri %%EOF (kemungkinan terpotong); catat di penelusuran.')
     open(os.path.join(MENTAH, kode, nama + ext), 'wb').write(raw)
     sha = hashlib.sha256(raw).hexdigest()
     tambahan = ('; cetak halaman: mentah/%s/%s' % (kode, os.path.basename(cetak))) if cetak else ''

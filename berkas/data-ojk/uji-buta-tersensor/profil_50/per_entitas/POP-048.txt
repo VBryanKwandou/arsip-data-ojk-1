@@ -1,0 +1,32 @@
+Ringkasan ide usaha POP-048
+
+Deskripsi singkat: [platform] adalah marketplace peer-to-peer lending yang mempertemukan lender dengan borrower (halaman depan arsip Desember [platform]).
+
+Segmen pelanggan: Mitra usaha kecil, seperti warung dan konter pulsa, dengan nilai pembiayaan contoh Rp10.000.000 (halaman depan arsip Desember [platform]).
+
+Calon pelanggan awal: (tidak ada data publik)
+
+Produk: Pinjaman P2P untuk mitra usaha kecil yang didanai lender, misalnya pembiayaan untuk warung sembako, warung kopi, konter pulsa, dan warung bakso (halaman depan arsip Desember [platform]).
+
+Layanan: Layanan credit scoring: peminjam mengisi data diri dan form credit score, lalu lender memberi penawaran (halaman depan arsip Desember [platform]).
+
+Saluran: Pendaftaran akun member di situs; verifikasi informasi dalam 1 x 24 jam oleh admin (halaman depan arsip Desember [platform]).
+
+Wilayah: Halaman tidak menyebut batas wilayah layanan. Yang tercantum hanya domisili kantor di Kota Jakarta Selatan, dan itu bukan batas wilayah layanan (arsip Wayback 12 November [platform]).
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: [platform] membebankan biaya administrasi sebesar 2% dari nominal peminjaman, dengan nilai minimum Rp.20.000,00-, yang dibebankan saat proses pengembalian dana oleh peminjam (arsip Wayback 12 November [platform]).
+
+Struktur biaya: Bunga per hari minimal 0.2% dan maksimal 0.5%; biaya administrasi 2% dari nominal peminjaman dengan nilai minimum Rp.20.000,00-; dan biaya keterlambatan 1% per hari bila peminjam terlambat membayar (arsip Wayback 12 November [platform]).
+
+Tenor dan plafon: Contoh tawaran pembiayaan di situs arsip [platform]: Rp10.000.000 per mitra usaha (contoh [nama]); tenor tidak tercantum.
+
+Penanganan gagal bayar: Mitigasi risiko dengan memanfaatkan teknologi dan data untuk membangun credit scoring (halaman depan arsip Desember [platform]). Penagihan dan asuransi tidak disebut.
+
+Perlindungan data: Penyelenggara dengan persetujuan pengguna mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi pengguna (disclaimer risiko, arsip Desember [platform]).
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

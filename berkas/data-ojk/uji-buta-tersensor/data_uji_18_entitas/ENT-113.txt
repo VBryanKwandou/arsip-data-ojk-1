@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-113
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Warga negara Indonesia berusia di atas 18 tahun yang memiliki penghasilan, KTP, smartphone, dan pekerjaan tetap dan/atau kemampuan membayar.
+
+Calon pelanggan awal: Warga negara Indonesia berusia di atas 18 tahun
+
+Produk: Layanan pinjam meminjam uang berbasis teknologi informasi (pinjaman daring peer to peer) melalui aplikasi [platform]
+
+Layanan: Daring melalui aplikasi; pembayaran lewat ATM dan m-banking ke [nama] atau di gerai Alfamart; kontak cs@[platform].id dan telepon 021 83782891/92
+
+Saluran: Aplikasi seluler (iOS dan Android): masuk dengan nomor ponsel, isi data dan unggah foto, verifikasi, lalu pencairan ke rekening bank
+
+Wilayah: Indonesia (tunduk pada hukum Indonesia, peminjam WNI)
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Biaya platform (platform fee) yang dibebankan per pinjaman, terpisah dari biaya [platform] untuk pemberi dana (lender fee). Contoh pada deskripsi aplikasi versi lama: pinjaman Rp1.000.000 tenor 61 hari, biaya platform Rp60.000, lender fee Rp184.000. Besaran pendapatan dari laporan keuangan tidak ditemukan. Sumber pihak ketiga menyebut biaya administrasi maksimal 5% dari total pinjaman sebelum PPN 11%.
+
+Struktur biaya: Contoh pada halaman aplikasi: pinjaman Rp2.000.000 tenor 120 hari dengan total bunga Rp192.000 (29,2% dibagi 365 dikali 120).
+
+Tenor dan plafon: Rentang tenor pinjaman 91 sampai 180 hari menurut halaman aplikasi [platform].
+
+Penanganan gagal bayar: Data penerima dana dialihkan ke PT [nama], PT [nama], dan PT Xing Hao Technology untuk penagihan tagihan pinjaman. Risiko gagal bayar ditanggung pemberi dana.
+
+Perlindungan data: Penyelenggara mengakses dan menyimpan data pribadi pengguna dengan persetujuan pengguna
+
+SDM: Halaman perusahaan LinkedIn "PT [platform]" (keadaan saat diakses 26 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): 13 karyawan tercantum di LinkedIn. Halaman ini memuat situs web [platform].id, sesuai aplikasi [platform]; ukuran perusahaan tidak diisi.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

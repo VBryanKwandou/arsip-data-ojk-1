@@ -1,0 +1,32 @@
+Ringkasan ide usaha POP-038
+
+Deskripsi singkat: [platform], layanan jasa keuangan digital yang didirikan di Jakarta pada [platform] melalui PT [platform] (snapshot Wayback 15 Agu 2020).
+
+Segmen pelanggan: Sasaran pinjaman usaha mikro dan kecil, perorangan maupun badan hukum, dengan fokus wilayah pinggiran kota dan pedesaan (snapshot Wayback 15 Agu 2020).
+
+Calon pelanggan awal: Menurut arsip situs [platform] (15 Agustus 2020), [platform] ditujukan untuk solusi [platform] usaha produktif UMKM, khususnya bagi wilayah pinggiran kota dan pedesaan.
+
+Produk: Layanan yang ditawarkan adalah pinjaman (pinjam meminjam uang berbasis teknologi informasi) untuk pembiayaan usaha produktif UMKM (snapshot Wayback 15 Agu 2020).
+
+Layanan: Halaman beranda [platform] (arsip 17 April 2021) menyebut layanan [platform] untuk usaha mikro.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Situs menyebut jaringan mitra di 25 kota yang dapat menjangkau lebih dari 150 kota/kabupaten, dengan fokus pinggiran kota dan pedesaan.
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: (tidak ada data publik)
+
+Struktur biaya: FAQ [platform] (arsip Wayback 15 Agustus 2020) hanya mengutip ketentuan kode etik AFPI: jumlah total biaya pinjaman tidak melebihi suku bunga rata 0,8% per hari. Besaran bunga atau biaya [platform] sendiri tidak disebut di FAQ ini.
+
+Tenor dan plafon: FAQ [platform] (arsip Wayback 15 Agustus 2020): jumlah yang dapat diberikan pemberi pinjaman untuk sekali pemberian pinjaman berkisar Rp600.000 sampai Rp3.000.000, dan pemberi pinjaman boleh memberi pinjaman lebih dari satu kali. Ini batas dari sisi pemberi pinjaman; tenor tidak disebut di jawaban ini.
+
+Penanganan gagal bayar: Tidak ada rencana penagihan, asuransi, atau dana mitigasi yang dinyatakan; syarat dan ketentuan (snapshot 15 Agu 2020) menyebut risiko gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman.
+
+Perlindungan data: Kebijakan privasi (snapshot 15 Agu 2020) mendefinisikan data log pengguna, yaitu data yang diperoleh ketika pengguna menggunakan layanan, termasuk alamat IP dan halaman yang dikunjungi.
+
+SDM: Direksi dan komisaris menurut situs (snapshot 15 Agu 2020): [nama] sebagai pendiri dan Direktur Utama; [nama] sebagai Komisaris. Situs juga menyebut [nama] sebagai Direktur, dan [nama] sebagai CTO.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

@@ -1,0 +1,32 @@
+Ringkasan ide usaha POP-002
+
+Deskripsi singkat: [platform] adalah platform keuangan berbasis digital di Indonesia yang menyediakan layanan pinjaman mikro untuk perorangan dan usaha kecil menengah (arsip situs 2021).
+
+Segmen pelanggan: Sasaran: orang yang belum mendapatkan layanan perbankan, perorangan, dan usaha kecil menengah (arsip situs 2021).
+
+Calon pelanggan awal: Syarat usia peminjam minimal 21 sampai 50 tahun (FAQ arsip Desember [platform]).
+
+Produk: Produk pinjaman personal dan pinjaman produktif (arsip situs 2021).
+
+Layanan: Layanan pengajuan pinjaman lewat aplikasi, kapan saja dan di mana saja hanya dengan kartu identitas (arsip situs 2021).
+
+Saluran: Saluran utama aplikasi [platform] yang diunduh dari Google Play Store (arsip situs 2021).
+
+Wilayah: Layanan keuangan berbasis digital di Indonesia (arsip situs 2021).
+
+Jenis pendanaan: [kalimat tentang status regulator disamarkan]
+
+Sumber pendapatan: Sumber pendapatan dari biaya layanan, yaitu biaya risiko dan biaya operasional yang digunakan perusahaan (FAQ arsip Desember [platform]).
+
+Struktur biaya: Biaya bagi peminjam: biaya layanan (biaya risiko dan operasional), dan biaya keterlambatan yang otomatis ditambahkan pada tagihan (FAQ arsip Desember [platform]).
+
+Tenor dan plafon: Simulasi di situs 2021: nominal pinjaman Rp 500.000 atau Rp 1.000.000 dengan tenor 60 atau 90 hari. FAQ [platform] menyebut nominal Rp 500.000 atau Rp 1.000.000 dengan tenor 7 atau 14 hari.
+
+Penanganan gagal bayar: Biaya keterlambatan otomatis ditambahkan pada tagihan jika pelanggan tidak melunasi kewajiban pada tanggal jatuh tempo (FAQ arsip [platform]). Tidak ada rencana penagihan atau asuransi yang diuraikan.
+
+Perlindungan data: Komitmen melindungi kerahasiaan dan keamanan informasi seluruh data pribadi pengguna (situs 2021).
+
+SDM: Pengurus yang disebut di situs 2021: Komisioner Utama Otto Satrya Djauhari, Direktur Utama Achmad Riyandi, dan [nama].
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

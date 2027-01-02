@@ -86,8 +86,19 @@ if not teks:
 if teks and len(teks) < 4000 and re.search(BLOK, teks, re.I):
     sys.exit("TERBLOKIR: %s menampilkan halaman proteksi/captcha (%d karakter); tidak disimpan. "
              "Captcha tidak boleh dilewati: catat di penelusuran, lalu coba arsip Wayback (arsip.py) atau sumber lain." % (url, len(teks)))
+# Putaran 18c: PDF pindaian (tanpa lapisan teks) tetap disimpan sebagai bahan mentah untuk OCR luring; teksnya diberi penanda.
+if jenis == "pdf" and raw[:5] == b"%PDF-" and (not teks or len(teks.strip()) < 100):
+    try:
+        _hal = pdf_teks(raw)[1]
+    except Exception:
+        _hal = 0
+    if _hal > 0:
+        teks = ("[PDF berupa gambar tanpa lapisan teks (%d halaman); perlu OCR luring. Isi belum bisa dikutip dari berkas ini "
+                "sebelum OCR dijalankan oleh pemberi tugas.]" % _hal)
 if not teks or len(teks.strip()) < 100:
     sys.exit("KOSONG/terlalu pendek: %s (%d karakter)" % (url, len(teks or "")))
+if jenis == "pdf" and b"%%EOF" not in raw[-2048:]:
+    print("PERINGATAN: PDF tidak diakhiri %%EOF (kemungkinan terpotong); catat di penelusuran.")
 os.makedirs(os.path.join(MENTAH, kode), exist_ok=True)
 nama = f"{kode}__p2_{label}"
 n = 1

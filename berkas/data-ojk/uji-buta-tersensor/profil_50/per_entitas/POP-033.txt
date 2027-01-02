@@ -1,0 +1,32 @@
+Ringkasan ide usaha POP-033
+
+Deskripsi singkat: [platform], layanan fintech peer to peer lending yang memakai saham dalam rekening efek borrower sebagai acuan risiko (situs arsip 2020).
+
+Segmen pelanggan: Sasaran: pemilik saham yang menjadi borrower dengan saham tercatat di Bursa Efek Indonesia (situs 2020).
+
+Calon pelanggan awal: Syarat awal: borrower harus memiliki akun terlebih dahulu di broker yang bekerja sama dengan [platform] (situs 2020).
+
+Produk: Tiga jenis pinjaman: S-Loan berdasarkan likuiditas portofolio saham, M+ untuk melunasi pembelian saham, dan Sell+ setelah penjualan saham (situs 2020).
+
+Layanan: Proses pinjaman cepat, memakai tanda tangan elektronik, tanpa tatap muka, dan sepenuhnya daring (situs 2020).
+
+Saluran: Saluran pinjaman melalui broker mitra, yaitu [nama] dan [nama], serta situs dan aplikasi (situs 2020).
+
+Wilayah: Layanan P2P lending pertama di Indonesia, berkantor di Jakarta (situs 2020).
+
+Jenis pendanaan: [kalimat tentang status regulator disamarkan]
+
+Sumber pendapatan: Situs hanya menyebut suku bunga terbaik dan transparan; sumber pendapatan tidak dirinci.
+
+Struktur biaya: Situs menyebut biaya yang transparan dan murah; besaran biaya tidak dirinci.
+
+Tenor dan plafon: Pinjaman minimal Rp 1.000.000 dan maksimal Rp 2.000.000.000 (situs 2020); jangka waktu tidak disebut.
+
+Penanganan gagal bayar: Jika borrower tidak dapat melunasi pinjaman, sistem broker yang memiliki fitur [nama] menjual saham sesuai persetujuan awal borrower (situs 2020).
+
+Perlindungan data: Penyelenggara mengakses dan mengelola data pribadi pengguna dengan persetujuan masing-masing pengguna (situs 2020).
+
+SDM: Pengurus yang tercantum di situs 2020: [nama] (Direktur Utama), Johannes C. Leuwol (Direktur), [nama] (Komisaris Utama), dan [nama] (Komisaris).
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-044
+
+Deskripsi singkat: [platform] adalah platform peer-to-peer lending di Indonesia yang menghubungkan pelaku UMKM yang membutuhkan pembiayaan dengan kumpulan pemberi pembiayaan (situs resmi, halaman kontak).
+
+Segmen pelanggan: Sasaran pasar pelaku UMKM: pembiayaan bisnis UMKM dengan menggunakan aset dan inventori usaha sebagai jaminan (situs resmi).
+
+Calon pelanggan awal: Pelaku UMKM yang membutuhkan pembiayaan untuk mengembangkan usaha, dengan pemberi pembiayaan sebagai mitra dana.
+
+Produk: Produk [platform] P2P konvensional, tipe berbasis stok dagang (inventory financing) atau berbasis invoice/purchase order (supply chain financing), tenor 1 sampai 12 bulan (RIPLAY versi umum, arsip Wayback 2026-05-13).
+
+Layanan: Layanan [platform] P2P dilakukan melalui sistem terintegrasi berupa website yang dapat diakses pemberi [platform] (RIPLAY versi umum).
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Halaman Tentang Kami [platform] (arsip Wayback 16 April 2024) menyatakan ekosistem [platform] melibatkan mitra penyedia teknologi dan pusat pergudangan di seluruh Indonesia.
+
+Jenis pendanaan: Produktif (pembiayaan untuk usaha berbasis inventori).
+
+Sumber pendapatan: Pendapatan PT [platform] Indonesia tahun 2020 sebesar Rp1.922.207.420 (laporan keuangan audit tahun 2020; tahun [platform] Rp332.578.000). Platform memungut biaya layanan platform dalam skema pembiayaan.
+
+Struktur biaya: Ringkasan informasi produk RIPLAY borrower ([platform], diakses 19 Desember 2026): biaya layanan platform 1% s.d. 3%; biaya administrasi 0,1% s.d. 0,2% per bulan; keterangan sesuai ketentuan yang berlaku.
+
+Tenor dan plafon: Tenor 1 sampai 24 bulan (simulasi pembiayaan). Plafon maksimal tidak tercantum; pembiayaan di luar Jabodetabek, Banten, dan Bandung harus di atas Rp200 juta.
+
+Penanganan gagal bayar: Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pembiayaan, dan tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar (disclaimer risiko situs resmi).
+
+Perlindungan data: Penyelenggara mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi pengguna dengan persetujuan masing-masing pengguna, setelah memberitahukan tujuan, batasan dan mekanisme pemanfaatan data (situs resmi).
+
+SDM: [nama]: [nama] (Direktur Utama/CEO), [nama] (Chief Sales Officer), [nama] (Chief Risk Officer). Dewan Komisaris dicantumkan di laman tim.
+
+Modal disetor (laporan keuangan): Dalam laporan keuangan PDF arsip (judul: untuk tahun yang berakhir pada 31 Desember 2020), modal saham disetor penuh 5.000 saham senilai Rp5.000.000.000 pada kolom pertama dan Rp2.500.000.000 pada kolom pembanding. Urutan kolom diasumsikan dari judul, belum diverifikasi.
+

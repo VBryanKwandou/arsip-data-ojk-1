@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-012
+
+Deskripsi singkat: [platform] adalah LPBBTI menurut beranda situs resmi.
+
+Segmen pelanggan: UMKM pelaku e-commerce
+
+Calon pelanggan awal: Untuk terdaftar atau mengajukan pinjaman, pengguna harus berusia 18 sampai 65 tahun (syarat dan ketentuan situs).
+
+Produk: Pinjaman konsumen dan bisnis (sebelumnya [produk])
+
+Layanan: Beranda: [platform] hanya menawarkan pinjaman dan dapat digunakan melalui platform mitra kami, yaitu Grab.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Beranda menyatakan layanan telah terjangkau 300+ kota.
+
+Jenis pendanaan: campuran (konsumen dan bisnis)
+
+Sumber pendapatan: Laporan keuangan per 31 Desember 2025 (dalam ribuan rupiah) mencatat pendapatan Rp184.058.805 ribu (sekitar Rp184 miliar). Rincian sumber pendapatan tidak tersedia.
+
+Struktur biaya: Beban operasional tahun 2025 tercatat -Rp109.198.532 (dalam ribuan rupiah, sekitar Rp109 miliar) pada laporan keuangan per 31 Desember 2025.
+
+Tenor dan plafon: Pembiayaan UMKM [produk] (berita Bareksa 2020): sampai dengan Rp500 juta, proses 2 sampai 5 hari kerja, tenor sampai dengan 12 bulan. Data ini 2020 dan belum tentu berlaku sekarang.
+
+Penanganan gagal bayar: Skor kredit memakai riwayat aktivitas pengguna di OVO dan Grab, data biro kredit, dan histori transaksi QRIS (saat ini)
+
+Perlindungan data: Penyelenggara, dengan persetujuan tiap Pengguna, berhak mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan data pribadi Pengguna (syarat dan ketentuan).
+
+SDM: Direktur Utama [produk]: [nama] (anggota direksi lain tidak disebut)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

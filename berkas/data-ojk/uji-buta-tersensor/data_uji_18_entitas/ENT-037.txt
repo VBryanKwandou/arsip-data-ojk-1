@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-037
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Pelaku usaha (penerima pinjaman untuk usaha produktif)
+
+Calon pelanggan awal: Pelaku usaha penerima pinjaman modal kerja mulai Rp500.000; sisi pemberi dana pada produk [platform] kepada reseller pulsa
+
+Produk: Pinjaman modal kerja (sisi peminjam); [platform] kepada reseller pulsa (sisi pemberi)
+
+Layanan: Daring: unduh aplikasi [platform] dan web; kantor pusat Jakarta Pusat, kantor operasional Jakarta Barat
+
+Saluran: Aplikasi [platform] (unduh gratis) dan situs web
+
+Wilayah: Halaman Perusahaan [platform] (diakses 19 Desember 2026) menyatakan jangkauan layanan diperluas bagi pelaku usaha di seluruh Indonesia.
+
+Jenis pendanaan: produktif (pinjaman modal kerja)
+
+Sumber pendapatan: Laporan keuangan PT [platform] memuat pos pendapatan usaha 'Pendapatan jasa layanan' (nilai per tahun tidak dikutip karena kolom tahun pada berkas tidak terbaca jelas).
+
+Struktur biaya: Beban umum dan administrasi tahun 2017 sebesar Rp845.980.236 (kolom pertama laporan laba rugi pada hasil ekstraksi PDF)
+
+Tenor dan plafon: Tenor 1 minggu sampai 1 tahun; plafon mulai Rp500.000 (batas atas tidak disebut)
+
+Penanganan gagal bayar: [platform] menyatakan akan menyampaikan prosedur penyelesaian dan penagihan kepada pemberi dan penerima dana jika penerima dana wanprestasi.
+
+Perlindungan data: Pemrosesan data pribadi setelah persetujuan pengguna; merujuk UU No. 27 Tahun 2022
+
+SDM: Dewan Komisaris: Komisaris Utama [nama] [nama] dan Komisaris [nama] [nama]. Direksi: Direktur Utama [nama] [nama], Direktur [nama] [nama], dan Direktur [nama] [nama]. Karyawan 19 orang per 31 Desember 2017
+
+Modal disetor (laporan keuangan): Modal ditempatkan dan disetor penuh Rp7.501.000.000 (7.501 saham) per 31 Desember 2025 (laporan keuangan tahun buku 2025); tambahan modal disetor Rp702.749.000.000.
+

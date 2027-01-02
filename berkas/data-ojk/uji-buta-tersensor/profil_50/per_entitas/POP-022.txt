@@ -1,0 +1,32 @@
+Ringkasan ide usaha POP-022
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Peminjam UMKM: usaha aktif minimal 3 bulan dengan melampirkan rekening koran; pinjaman tanpa jaminan (laman arsip 10 Mei 2021).
+
+Calon pelanggan awal: Syarat pinjaman [platform]: Warga Negara Indonesia minimal berusia 18 tahun, memiliki rekening bank lokal, dan pendapatan stabil (halaman pinjaman, arsip 2020).
+
+Produk: Produk pinjaman [platform] pada 2021: Pinjaman Multiguna dan Pinjaman UMKM, di samping menu [platform] (laman Pinjaman UMKM, arsip 10 Mei 2021).
+
+Layanan: Layanan [platform] (penempatan dana oleh pendana) di platform [platform]; setoran minimal Rp 50.000.000 dan periode [platform] 30 hari (laman arsip 10 Mei 2021).
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Syarat pinjaman di halaman Pinjaman [platform] (arsip Wayback 14 Agustus 2020): Warga Negara Indonesia (WNI) berusia minimum 18 tahun dan memiliki KTP. Ini syarat kewarganegaraan, bukan batas wilayah layanan. Catatan nama: halaman ini menulis PT Teknologi Indonesia Sejahtera sebagai pemilik dan pengelola platform [platform], berbeda satu kata dari nama entitas (PT [platform]).
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Pendapatan tahun 2020 Rp53.700.419.800 pada laporan keuangan yang belum diaudit (kolom 2020 dari laporan laba-rugi).
+
+Struktur biaya: Bunga 0,035 persen sampai 0,060 persen per hari; biaya admin sekali di awal 0,11 persen sampai 0,76 persen; biaya admin per cicilan 0,59 persen sampai 0,62 persen per hari (halaman pinjaman, arsip 2020).
+
+Tenor dan plafon: Tenor pinjaman 30, 61, dan 90 hari; pilihan jumlah pinjaman Rp1.000.000 sampai Rp2.800.000 (halaman pinjaman, arsip 2020).
+
+Penanganan gagal bayar: Menurut ketentuan di halaman Pinjaman UMKM [platform] (arsip Wayback 10 Mei 2021): bila peminjam gagal bayar, peringatan diberikan dalam jangka waktu 7 hari kerja; peminjam yang gagal membayar kembali dinyatakan wanprestasi, lalu dilakukan restrukturisasi skema pembayaran kembali dan dapat ditempuh tindakan hukum. Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman. Catatan nama: halaman ini menulis PT Teknologi Indonesia [nama] sebagai pemilik dan pengelola platform [platform], berbeda satu kata dari nama entitas (PT [platform]).
+
+Perlindungan data: Menurut beranda [platform] (arsip Wayback 18 Maret [platform]), penyelenggara, dengan persetujuan masing-masing pengguna (pemberi pinjaman dan/atau penerima pinjaman), mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi pengguna. Catatan nama: halaman ini menulis PT Teknologi Indonesia [nama] sebagai pemilik dan pengelola platform [platform], berbeda satu kata dari nama entitas (PT [platform]).
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): Modal saham ditempatkan dan disetor penuh Rp6.250.000.000 pada 31 Desember 2020 ([platform]: Rp2.500.000.000), dari LK yang tertulis Unaudited.
+

@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en" dir="">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <link rel="profile" href="http://gmpg.org/xfn/11" />
+  <link rel="shortcut icon" href="https://www.afpi.or.id/assets/favicon.ico" />
+  <link rel="canonical" href="https://www.afpi.or.id/" />
+    <meta property="fb:app_id" content="2872768996328261" />
+  <meta name="keywords" content="financial technology, peer to peer lending, pinjaman online, p2p lending, pinjaman dana, pinjam uang, pinjaman tanpa jaminan, fintech pendanaan, pinjol, pinjaman online, pendanaan untuk kebaikan, fintech pendanaan bersama, peminjaman dana, fintech indonesia" />
+  <title>AFPI | Asosiasi Fintech Pendanaan Bersama Indonesia</title><meta name="description" content="Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) merupakan organisasi yang mewadahi pelaku usaha Fintech Peer to Peer (P2P) Lending atau Fintech Pendanaan Online di Indonesia. AFPI ditunjuk Otoritas Jasa Keuangan (OJK) sebagai asosiasi resmi penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi di Indonesia, berdasarkan surat No. S-5/D.05/2019." />    <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/@toast-ui/[surel disamarkan]/dist/toastui-calendar.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/[surel disamarkan]/dist/flatpickr.min.css" rel="stylesheet" />
+
+  <!-- CSS Implementing -->
+  <link rel="stylesheet" href="https://www.afpi.or.id/public/assets/vendor/bootstrap-icons/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="https://www.afpi.or.id/public/assets/vendor/hs-mega-menu/dist/hs-mega-menu.min.css" />
+  <link rel="stylesheet" href="https://www.afpi.or.id/public/assets/vendor/aos/dist/aos.css" />
+  <link rel="stylesheet" href="https://www.afpi.or.id/public/assets/vendor/swiper/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://www.afpi.or.id/public/assets/css/theme.min.css" />
+  <link rel="stylesheet" href="https://www.afpi.or.id/public/assets/vendor/tom-select/dist/css/tom-select.bootstrap5.css" />
+  <link rel="stylesheet" href="https://www.afpi.or.id/assets/css/additional_style.css" />
+
+  <!-- CSS AFPI Themes-->
+  <link rel="stylesheet" href="https://www.afpi.or.id/public/assets/css/theme.min.css" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://www.afpi.or.id/sitemap.xml" />
+  <script>
+    (function(w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({
+        'gtm.start': new Date().getTime(),
+        event: 'gtm.js'
+      });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s),
+        dl = l != 'dataLayer' ? '&l=' + l : '';
+      j.async = true;
+      j.src =
+        'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-NSSSSJJ');
+  </script>
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+  </script>
+  <style>
+    .swiper-pagination {
+      width: 24rem !important;
+    }
+
+    .container-member-card {
+      display: flex;
+      align-items: center;
+    }
+
+    .iframe-container {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      overflow: hidden;
+    }
+
+    .iframe-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+
+<body>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NSSSSJJ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- ========== HEADER ========== -->
+  <header id="header" class="navbar navbar-expand-lg navbar-end navbar-absolute-top navbar-light navbar-show-hide" data-hs-header-options='{
+            "fixMoment": 1000,
+            "fixEffect": "slide"
+          }'>
+    <!-- Topbar -->
+    <div class="container navbar-topbar d-none d-sm-none d-md-none d-lg-block">
+      <ul class="navbar-nav mb-1">
+                  <li class="list-inline-item">
+            <button type="button" class="btn btn-soft-secondary btn-xs" onclick="window.location.href='https://www.afpi.or.id/maintenance'">
+              <i class="bi-person-lines-fill"></i>
+              Login Member
+            </button>
+          <li class="list-inline-item">
+          
+          <!-- Button Group -->
+          <!-- <div class="btn-group">
+          <button type="button" class="btn btn-soft-secondary btn-xs dropdown-toggle" id="footerSelectLanguage"
+            data-bs-toggle="dropdown" aria-expanded="false" data-bs-dropdown-animation="">
+            <span class="d-flex align-items-center">
+              <img class="avatar avatar-xss avatar-circle me-2" src="https://www.afpi.or.id/public/assets/vendor/flag-icon-css/flags/1x1/id.svg"
+                alt="Image description" width="16">
+              <span>Bahasa</span>
+            </span>
+          </button>
+                    <div class="dropdown-menu" aria-labelledby="footerSelectLanguage" style="opacity: 1;">
+            <a class="dropdown-item d-flex align-items-center active" href="https://www.afpi.or.id/maintenance">
+              <img class="avatar avatar-xss avatar-circle me-2" src="https://www.afpi.or.id/public/assets/vendor/flag-icon-css/flags/1x1/id.svg"
+                alt="Image description" width="16">
+              <span>Bahasa</span>
+            </a>
+            <a class="dropdown-item d-flex align-items-center " href="https://www.afpi.or.id/maintenance">
+              <img class="avatar avatar-xss avatar-circle me-2" src="https://www.afpi.or.id/public/assets/vendor/flag-icon-css/flags/1x1/us.svg"
+                alt="Image description" width="16">
+              <span>English</span>
+            </a>
+          </div>
+        </div> -->
+          <!-- End Button Group -->
+          </li>
+          <li class="list-inline-item">
+            <a class="btn btn-soft-secondary btn-xs btn-icon " href="https://www.facebook.com/afpiofficial.id/" target="_blank">
+              <i class="bi-facebook"></i>
+            </a>
+          </li>
+          <li class="list-inline-item">
+            <a class="btn btn-soft-secondary btn-xs btn-icon " href="https://www.instagram.com/afpiofficial.id/" target="_blank">
+              <i class="bi-instagram"></i>
+            </a>
+          </li>
+          <li class="list-inline-item">
+            <a class="btn btn-soft-secondary btn-xs btn-icon " href="https://twitter.com/officialafpi" target="_blank">
+              <i class="bi-twitter"></i>
+            </a>
+          </li>
+          <li class="list-inline-item">
+            <a class="btn btn-soft-secondary btn-xs btn-icon " href="https://id.linkedin.com/company/asosiasi-fintech-pendanaan-bersama-indonesia" target="_blank">
+              <i class="bi-linkedin"></i>
+            </a>
+          </li>
+      </ul>
+    </div>
+    <!-- End Topbar -->
+    <!-- Navigation -->
+    <div class="container">
+      <nav class="js-mega-menu navbar-nav-wrap">
+        <!-- Default Logo -->
+        <a class="navbar-brand" href="https://www.afpi.or.id/" aria-label="AFPI">
+          <img class="navbar-brand-logo" src="https://afpi.or.id/assets/images/AFPI%20Final%20Logo%20with%20Abbreviation.png" alt="Logo">
+        </a>
+        <!-- End Default Logo -->
+        <!-- Toggler -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-default">
+            <i class="bi-list"></i>
+          </span>
+          <span class="navbar-toggler-toggled">
+            <i class="bi-x"></i>
+          </span>
+        </button>
+        <!-- End Toggler -->
+        <!-- Collapse -->
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <div class="navbar-absolute-top-scroller">
+            <ul class="navbar-nav">
+              <!-- Homepages -->
+              <li class="nav-item">
+                <a class="nav-link " href="https://www.afpi.or.id/">Home</a>
+              </li>
+              <!-- About -->
+              <li class="hs-has-sub-menu nav-item">
+                <a id="companyMegaMenu" class="hs-mega-menu-invoker nav-link dropdown-toggle " href="#" role="button" aria-expanded="false">Tentang Kami</a>
+                <!-- Dropdown Menu -->
+                <div class="hs-sub-menu dropdown-menu" aria-labelledby="companyMegaMenu" style="min-width: 14rem;">
+                  <a class="dropdown-item " href="https://www.afpi.or.id/about">Tentang AFPI</a>
+                  <a class="dropdown-item " href="https://www.afpi.or.id/about/fintech-funding-landscape">Lanskap Pendanaan Fintech</a>
+                  <a class="dropdown-item " href="https://www.afpi.or.id/about/organizational-structure">Susunan Pengurus</a>
+                  <a class="dropdown-item " href="https://www.afpi.or.id/about/ethics-committee">Komite Etik</a>
+                  <a class="dropdown-item " href="https://www.afpi.or.id/about/code-of-ethics">Pedoman Prilaku</a>
+                </div>
+                <!-- End Dropdown Menu -->
+              </li>
+              <!-- End About -->
+              <!-- Anggota AFPI -->
+              <li class="hs-has-sub-menu nav-item">
+                <a id="companyMegaMenu" class="hs-mega-menu-invoker nav-link dropdown-toggle " href="#" role="button" aria-expanded="false">Anggota AFPI</a>
+                <!-- Dropdown Menu -->
+                <div class="hs-sub-menu dropdown-menu" aria-labelledby="companyMegaMenu" style="min-width: 14rem;">
+                  <a class="dropdown-item long-text-break" href="https://www.afpi.or.id/members">Penyelenggara Fintech Pendanaan Bersama</a>
+                  <a class="dropdown-item " href="https://www.afpi.or.id/members-support">Pendukung Ekosistem Fintech</a>
+                </div>
+                <!-- End Dropdown Menu -->
+              </li>
+              <!-- End Anggota AFPI -->
+              <!-- Informasi -->
+              <li class="hs-has-sub-menu nav-item">
+                <a id="companyMegaMenu" class="hs-mega-menu-invoker nav-link dropdown-toggle " href="#" role="button" aria-expanded="false">Informasi</a>
+                <!-- Dropdown Menu -->
+                <div class="hs-sub-menu dropdown-menu" aria-labelledby="companyMegaMenu" style="min-width: 14rem;">
+                  <a class="dropdown-item long-text-break" href="https://www.ojk.go.id/id/kanal/iknb/financial-technology/Default.aspx">Penyelenggara Fintech Pendanaan Bersama Terdaftar & Berizin OJK</a>
+                  <a class="dropdown-item " href="https://www.afpi.or.id/articles">Berita Terkini</a>
+                  <a class="dropdown-item " href="https://www.afpi.or.id/events">Agenda</a>
+                </div>
+                <!-- End Dropdown Menu -->
+              </li>
+              <!-- End Informasi -->
+              <!-- LSPFI -->
+              <li class="nav-item">
+                <a class="nav-link " href="https://www.afpi.or.id/coming_soon">LSPFI</a>
+              </li>
+              <!-- End LSPFI -->
+              <!-- Pengaduan -->
+              <li class="nav-item">
+                <a class="nav-link " href="https://www.afpi.or.id/pengaduan">Pengaduan</a>
+              </li>
+              <!-- End Pengaduan -->
+              <!-- Pengaduan -->
+              <!-- <li class="nav-item d-none d-lg-block">
+                <a class="btn btn-teal btn-transition" href="#" target="_blank">Pengaduan</a>
+              </li> -->
+              <!-- End Pengaduan -->
+            </ul>
+          </div>
+        </div>
+        <!-- End Collapse -->
+      </nav>
+      <!-- End Navigation -->
+    </div>
+  </header>
+
+  <script>
+    function adjustTextLayout() {
+      var elm = document.getElementsByClassName("long-text-break");
+
+      Array.prototype.forEach.call(elm, function(element) {
+        if (window.innerWidth < 768) {
+          element.classList.add("text-wrap");
+        } else {
+          element.classList.remove("text-wrap");
+        }
+      });
+    }
+
+    window.addEventListener("resize", adjustTextLayout);
+    adjustTextLayout();
+  </script>
+  <!-- ========== END HEADER ========== --><!-- ========== MAIN CONTENT ========== -->
+<main id="content" role="main">
+  <!-- Page Header -->
+  <div class="container content-space-t-2 content-space-t-md-3 content-space-t-lg-3  pt-4">
+    <div class="page-header">
+      <!-- Profile Cover -->
+      <div class="profile-cover">
+        <div class="profile-cover-img-wrapper">
+          <img class="profile-cover-img" src="https://www.afpi.or.id/assets/template/frontend/images/img-cover-afpi-1.jpeg">
+        </div>
+      </div>
+      <!-- End Profile Cover -->
+
+      
+      <!-- Media -->
+      <div class="d-sm-flex align-items-lg-center pt-1 px-3">
+        <div class="flex-shrink-0 mb-2 mb-sm-0 me-0 me-md-4 me-lg-4 ">
+
+          <img class="d-none d-md-block w-100 avatar avatar-xl profile-cover-avatar shadow-sm" src="https://afpi.or.id/fm/WhatsApp-Image-2020-12-14-at-11.08.46.jpg">
+          <img class="w-100 h-100 d-sm-block d-md-none avatar avatar-xl profile-cover-avatar shadow-sm" src="https://afpi.or.id/fm/WhatsApp-Image-2020-12-14-at-11.08.46.jpg">
+        </div>
+
+        <div class="flex-grow-1">
+          <div class="row">
+            <div class="col-md text-center text-md-start text-lg-start text-xl-start">
+              <h2 class="mt-2 mb-1">Indosaku <img class="avatar avatar-sm" src="https://www.afpi.or.id/assets/template/frontend/images/Badge_AFPI.png" alt="Verified by AFPI" data-bs-toggle="tooltip" data-bs-placement="top" title="Verified by AFPI"></h1>
+                                  <div class="d-inline-flex">
+                    <p class="small">Berizin dan Diawasi oleh
+                      <img class="mt-n2" width="50px;" src="https://staging.afpi.or.id/assets/img/imgnews/logo_ojk.png" class="logo___ojk">
+                    </p>
+                  </div>
+                                <!-- Rating -->
+            </div>
+            <!-- End Col -->
+
+            <div class="col-md-auto mt-3">
+              <div class="d-grid d-sm-flex gap-2">
+                <a class="btn btn-primary" href="https://https://indosaku.id/" target="_blank">Kunjungi Situs</a>
+              </div>
+            </div>
+            <!-- End Col -->
+          </div>
+          <!-- End Row -->
+        </div>
+      </div>
+      <!-- End Media -->
+
+      <!-- Nav Scroller -->
+      <div id="pageHeaderTabParent">
+        <!-- note:  -->
+        <div class="js-nav-scroller js-sticky-block  bg-white zi-999" data-hs-sticky-block-options='{
+                "parentSelector": "#pageHeaderTabParent",
+                "breakpoint": "lg",
+                "startPoint": "#pageHeaderTabParent",
+                "endPoint": "#pageHeaderTabEndPoint",
+                "stickyOffsetTop": 120
+             }'>
+
+
+          <!-- Nav -->
+          <ul class="js-scroll-nav nav nav-tabs page-header-tabs bg-white" id="pageHeaderTab" role="tablist" data-hs-scroll-nav-options='{
+                "customOffsetTop": 410
+              }'>
+            <li class="nav-item active">
+              <a class="nav-link" href="#about-section">Tentang</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#jobs-section">Informasi</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#reviews-section">Kontak </a>
+            </li>
+          </ul>
+          <!-- End Nav -->
+        </div>
+      </div>
+      <!-- End Nav Scroller -->
+    </div>
+  </div>
+  <!-- End Page Header -->
+
+  <!-- Content -->
+  <div id="about-section" class="container content-space-t-1">
+    <h3>Tentang Perusahaan</h3>
+
+    <div class="row mb-5">
+      <div class="col-md-9">
+        <div class="mb-5">
+                    <p class="text-justify"></p>
+
+          <div class="collapse" id="employerOverviewDescriptionCollapse">
+            <p></p>
+          </div>
+
+          <a class="link link-collapse" data-bs-toggle="collapse" href="#employerOverviewDescriptionCollapse" role="button" aria-expanded="false" aria-controls="employerOverviewDescriptionCollapse">
+            <span class="link-collapse-default">Baca Lebih Lanjut</span>
+            <span class="link-collapse-active">Tutup</span>
+          </a>
+        </div>
+
+
+      </div>
+      <div class="col-md-3 order-md-2 mb-3 mb-md-0">
+        <div class="ps-md-4">
+          <!-- List -->
+          <ul class="list-unstyled list-py-2">
+            <li>
+              <h5>Didirikan</h5>
+              <p class="small mb-0">20 December 2019</p>
+            </li>
+            <li>
+              <h5>Shareholder</h5>
+                            <p class="small mb-0">-</p>
+            </li>
+            <li>
+              <h5>Komisaris</h5>
+                            <p class="small mb-0">-</p>
+            </li>
+            <li>
+              <h5>Direksi</h5>
+                            <p class="small mb-0">-</p>
+            </li>
+            <li>
+              <h5>CEO</h5>
+              <p class="small mb-0">-</p>
+            </li>
+          </ul>
+          <!-- End List -->
+        </div>
+      </div>
+      <!-- End Col -->
+
+
+      <!-- End Col -->
+    </div>
+    <!-- End Row -->
+  </div>
+  <!-- Content -->
+
+  
+    <!-- Divider -->
+    <div class="container">
+      <hr class="my-10">
+    </div>
+    <!-- End Divider -->
+
+    <!-- Card Grid -->
+    <div id="jobs-section" class="container">
+      <div class="mb-4">
+        <h3>Video </h3>
+        <p></p>
+      </div>
+
+      <!-- Video Block -->
+      <div id="youTubeVideoPlayer" class="video-player video-player-inline-btn">
+
+        <img class="img-fluid video-player-preview" src="https://img.youtube.com/vi//0.jpg" alt="Image">
+
+        <!-- Play Button -->
+        <a class="js-inline-video-player video-player-btn video-player-centered" href="javascript:;" data-hs-video-player-options='{
+          "videoId": "",
+          "parentSelector": "#youTubeVideoPlayer",
+          "targetSelector": "#youTubeVideoIframe",
+          "isAutoplay": true
+        }'>
+          <span class="video-player-icon shadow-sm">
+            <i class="bi-play-fill"></i>
+          </span>
+        </a>
+        <!-- End Play Button -->
+
+        <!-- Video Iframe -->
+        <div class="ratio ratio-16x9">
+          <div id="youTubeVideoIframe"></div>
+        </div>
+        <!-- End Video Iframe -->
+      </div>
+      <!-- End Video Block -->
+    
+
+    </div>
+    <!-- Card Grid -->
+
+    
+    <!-- Divider -->
+    <div class="container">
+      <hr class="my-10">
+    </div>
+    <!-- End Divider -->
+
+    <!-- Reviews -->
+    <div id="reviews-section" class="container">
+      <div class="mb-4">
+        <h3>Kontak & Lokasi</h3>
+      </div>
+      <div class="row">
+        <div class="col-md-8 mb-7 mb-md-0">
+          <div class="row mb-6">
+            <div class="col-sm-6 mb-3 mb-sm-0">
+              <!-- Google Map -->
+                              <p>Lokasi tidak tersedia.</p>
+                            <!-- End Google Map -->
+            </div>
+            <!-- End Col -->
+          </div>
+          <div class="row">
+            <div class="col-sm-6">
+              <h5 class="mb-1">Hubungi Kami:</h5>
+              <p>[telepon disamarkan]</p>
+            </div>
+            <!-- End Col -->
+
+            <div class="col-sm-6">
+              <h5 class="mb-1">Email Kami:</h5>
+              <p>[surel disamarkan]</p>
+            </div>
+            <!-- End Col -->
+
+            <div class="col-sm-6">
+              <h5 class="mb-1">Alamat:</h5>
+              <p>-</p>
+            </div>
+            <!-- End Col -->
+          </div>
+          <!-- End Row -->
+
+          <!-- Sticky Block End Point -->
+          <div id="stickyBlockEndPoint"></div>
+        </div>
+        <!-- End Col -->
+
+        <div class="col-md-4">
+          <div class="ps-md-4">
+            <!-- Sticky Block -->
+            <div id="stickyBlockStartPoint">
+              <div class="js-sticky-block" data-hs-sticky-block-options='{
+                     "parentSelector": "#stickyBlockStartPoint",
+                     "breakpoint": "md",
+                     "startPoint": "#stickyBlockStartPoint",
+                     "endPoint": "#stickyBlockEndPoint",
+                     "stickyOffsetTop": 120,
+                     "stickyOffsetBottom": 20
+                   }'>
+                <!-- Card -->
+                <div class="card card-bordered">
+                  <div class="card-body">
+                    <div class="mb-2">
+                      <h3 class="card-title">Official Social Media Accounts</h3>
+                      <div class="d-flex align-items-center">
+                        <a class="btn btn-ghost-secondary btn-sm btn-icon rounded-circle me-2" href="#" target="_blank">
+                          <i class="bi-facebook"></i>
+                        </a>
+                        <a class="btn btn-ghost-secondary btn-sm btn-icon rounded-circle me-2" href="#" target="_blank">
+                          <i class="bi-linkedin"></i>
+                        </a>
+                        <a class="btn btn-ghost-secondary btn-sm btn-icon rounded-circle me-2" href="https://www.instagram.com/indosaku/" target="_blank">
+                          <i class="bi-instagram"></i>
+                        </a>
+                      </div>
+                    </div>
+                    <!-- Divider -->
+                    <span class="divider-center h6">Atau</span>
+                    <!-- End Divider -->
+                    <div class="d-grid mb-5">
+                      <a class="btn btn-primary btn-sm mt-2" href="https://https://indosaku.id/" target="_blank">Kunjungi Situs</a>
+                    </div>
+
+                    <img class="card-img-bottom" src="https://www.afpi.or.id/public/assets/svg/illustrations/oc-chatting.svg" alt="Image Description">
+                  </div>
+                </div>
+                <!-- End Card -->
+              </div>
+            </div>
+            <!-- End Sticky Block -->
+          </div>
+        </div>
+        <!-- End Col -->
+      </div>
+      <!-- End Row -->
+    </div>
+    <!-- Reviews -->
+
+    <!-- Divider -->
+    <div class="container">
+      <hr class="my-10">
+    </div>
+    <!-- End Divider -->
+
+</main>
+<!-- ========== END MAIN CONTENT ========== -->
+
+
+ <!-- ========== FOOTER ========== -->
+ <footer class="bg-primary">
+    <div class="container pb-1 pb-lg-5">
+      <div class="row content-space-t-2">
+        <div class="col-lg-4 mb-7 mb-lg-0">
+          <!-- Logo -->
+          <div class="mb-5">
+            <a class="navbar-brand" href="https://www.afpi.or.id/" aria-label="Space">
+              <img class="navbar-brand-logo"
+                src="https://afpi.or.id/assets/images/AFPI%20Final%20Logo%20with%20Abbreviation%20copy_white.png"
+                alt="Image Description">
+            </a>
+          </div>
+          <!-- End Logo -->
+          <!-- List -->
+          <ul class="list-unstyled list-py-1">
+            <li><a class="link-sm link-light" href="https://www.afpi.or.id/maintenance"><i class="bi-geo-alt-fill me-1"></i> Centennial Tower lvl 29, Jl
+                Gatot Subroto Kav 24-25, Setiabudi , Jakarta Selatan 12950</a></li>
+            <li><a class="link-sm link-light" href="mailto:info@afpi.or.id"><i class="bi bi-envelope-fill me-1"></i>
+                info@afpi.or.id</a></li>
+          </ul>
+          <ul class="list-inline mb-0">
+            <li class="list-inline-item">
+              <a class="btn btn-soft-light btn-xs btn-icon rounded-pill"
+                href="https://www.facebook.com/afpiofficial.id/" target="_blank">
+                <i class="bi-facebook"></i>
+              </a>
+            </li>
+            <li class="list-inline-item">
+              <a class="btn btn-soft-light btn-xs btn-icon rounded-pill"
+                href="https://www.instagram.com/afpiofficial.id/" target="_blank">
+                <i class="bi-instagram"></i>
+              </a>
+            </li>
+            <li class="list-inline-item">
+              <a class="btn btn-soft-light btn-xs btn-icon rounded-pill" href="https://twitter.com/officialafpi"
+                target="_blank">
+                <i class="bi-twitter"></i>
+              </a>
+            </li>
+            <li class="list-inline-item">
+              <a class="btn btn-soft-light btn-xs btn-icon rounded-pill"
+                href="https://id.linkedin.com/company/asosiasi-fintech-pendanaan-bersama-indonesia" target="_blank">
+                <i class="bi-linkedin"></i>
+              </a>
+            </li>
+          </ul>
+          <div class="mb-2 mt-7">
+                  <h5 class="text-white">Keamanan</h5>
+                  <a href="https://verifeyedirectory.bsigroup.com/Profile/ASOSIA-0047817600-000" target="_blank">
+                    <img src="https://afpi.or.id/assets/images/bsi-iso-white.webp" style="width: 155px;">
+                  </a>
+          </div>
+          <!-- End List -->
+        </div>
+        <!-- End Col -->
+        <div class="col-lg-2 col-sm-6 mb-7 mb-sm-0">
+          <h5 class="text-white mb-3">Tentang Kami</h5>
+          <!-- List -->
+          <ul class="list-unstyled list-py-1 mb-0">
+            <li><a class="link-sm link-light" href="https://www.afpi.or.id/about">Tentang
+                AFPI</a></li>
+            <li><a class="link-sm link-light"
+                href="https://www.afpi.or.id/about/fintech-funding-landscape">Lanskap Pendanaan Fintech
+                <span class="badge bg-teal text-primary rounded-pill ms-1">New</span></a></li>
+            <li><a class="link-sm link-light" href="https://www.afpi.or.id/about/organizational-structure">Susunan
+                Pengurus</a></li>
+            <li><a class="link-sm link-light" href="https://www.afpi.or.id/about/ethics-committee">Komite
+                Etik</a></li>
+            <li><a class="link-sm link-light" href="https://www.afpi.or.id/about/code-of-ethics">Pedoman
+                Prilaku</a></li>
+            <li><a class="link-sm link-light" href="https://www.afpi.or.id/fdc">FDC</a></li>
+          </ul>
+          <!-- End List -->
+        </div>
+        <!-- End Col -->
+        <div class="col-lg-2 col-sm-6 mb-7 mb-sm-0">
+          <h5 class="text-white mb-3">Anggota AFPI</h5>
+          <!-- List -->
+          <ul class="list-unstyled list-py-1 mb-0">
+            <li><a class="link-sm link-light" href="https://www.afpi.or.id/members">Penyelenggara
+                Fintech Pendanaan
+                Bersama</a></li>
+            <li><a class="link-sm link-light" href="https://www.afpi.or.id/members-support">Pendukung Ekosistem
+                Fintech</a>
+            </li>
+          </ul>
+          <!-- End List -->
+        </div>
+        <!-- End Col -->
+        <div class="col-lg-2 col-sm-6 mb-7">
+          <h5 class="text-white mb-3">Informasi</h5>
+          <!-- List -->
+          <ul class="list-unstyled list-py-1 mb-0">
+            <li><a class="link-sm link-light"
+                href="https://www.ojk.go.id/id/kanal/iknb/financial-technology/Default.aspx">Penyelenggara Fintech
+                Pendanaan
+                Bersama Terdaftar &amp; Berizin OJK</a></li>
+            <li><a class="link-sm link-light" href="https://www.afpi.or.id/articles">Berita Terkini</a></li>
+            <li><a class="link-sm link-light" href="https://www.afpi.or.id/events">Agenda</a></li>
+            <li><a class="link-sm link-light" href="https://www.afpi.or.id/coming_soon">LSPFI<span
+                  class="badge bg-teal text-primary rounded-pill ms-1">New</span></a></li>
+          </ul>
+          <!-- End List -->
+        </div>
+        <!-- End Col -->
+        <div class="col-lg-2 col-sm-6">
+          <h5 class="text-white mb-3">Layanan</h5>
+          <!-- List -->
+          <ul class="list-unstyled list-py-1 mb-5">
+                        <li><a class="link-sm link-light" href="https://www.afpi.or.id/maintenance"><i
+                  class="bi-person-circle me-1"></i>Login Member</a></li>
+            <li><a class="link-sm link-light" href="https://www.afpi.or.id/maintenance"><i class="bi-pencil-square me-1"></i>
+                Hubungi Kami</a></li>
+            <li><a class="link-sm link-light" href="https://www.afpi.or.id/faq"><i class="bi-question-circle-fill me-1"></i>
+                FAQ</a></li>
+          </ul>
+          <!-- End List -->
+        </div>
+        <!-- End Col -->
+      </div>
+      <!-- End Row -->
+      <div class="border-top border-white-10 my-7"></div>
+      <div class="row mb-0 mb-md-7 mb-lg-7 ">
+        <div class="col-sm mb-3 mb-sm-0">
+          <!-- Socials -->
+          <ul class="list-inline list-separator list-separator-light mb-0">
+            <li class="list-inline-item">
+              <a class="link-sm link-light" href="https://www.afpi.or.id/privacy-policy">Privacy &amp; Policy</a>
+            </li>
+            <li class="list-inline-item">
+              <a class="link-sm link-light" href="https://www.afpi.or.id/maintenance">Terms</a>
+            </li>
+            <li class="list-inline-item">
+              <a class="link-sm link-light" href="https://www.afpi.or.id/maintenance">Site Map</a>
+            </li>
+          </ul>
+          <!-- End Socials -->
+        </div>
+      </div>
+      <!-- Copyright -->
+      <div class="w-md-85 text-lg-center mx-lg-auto">
+        <p class="text-white-50 small">© AFPI 2023. All rights reserved.</p>
+      </div>
+      <!-- End Copyright -->
+    </div>
+  </footer>
+  <!-- ========== END FOOTER ========== -->
+
+  <!-- ========== SECONDARY CONTENTS ========== -->
+  <!-- Go To -->
+  <a class="js-go-to go-to position-fixed" href="javascript:;" style="visibility: hidden;" data-hs-go-to-options='{
+       "offsetTop": 700,
+       "position": {
+         "init": {
+           "right": "2rem"
+         },
+         "show": {
+           "bottom": "2rem"
+         },
+         "hide": {
+           "bottom": "-2rem"
+         }
+       }
+     }'>
+    <i class="bi-chevron-up"></i>
+  </a>
+  <!-- ========== END SECONDARY CONTENTS ========== -->
+  
+  <!-- JS Global Compulsory  -->
+  <script src="https://www.afpi.or.id/public/assets/vendor/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/[surel disamarkan]/moment.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@toast-ui/[surel disamarkan]/dist/toastui-calendar.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/[surel disamarkan]/dist/flatpickr.min.js"></script>
+
+  <!-- JS Implementing Plugins -->
+  <script src="https://www.afpi.or.id/public/assets/vendor/hs-header/dist/hs-header.min.js"></script>
+  <script src="https://www.afpi.or.id/public/assets/vendor/hs-mega-menu/dist/hs-mega-menu.min.js"></script>
+  <script src="https://www.afpi.or.id/public/assets/vendor/hs-show-animation/dist/hs-show-animation.min.js"></script>
+  <script src="https://www.afpi.or.id/public/assets/vendor/hs-go-to/dist/hs-go-to.min.js"></script>
+  <script src="https://www.afpi.or.id/public/assets/vendor/aos/dist/aos.js"></script>
+  <script src="https://www.afpi.or.id/public/assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="https://www.afpi.or.id/assets/vendor/jquery/dist/jquery.min.js"></script>
+
+
+  <!-- JS AFPI Theme -->
+  <script src="https://www.afpi.or.id/public/assets/js/theme.min.js"></script>
+
+  <!-- JS Plugins Init. -->
+  <script>
+    (function () {
+      // INITIALIZATION OF HEADER
+      // =======================================================
+      new HSHeader('#header').init()
+
+
+      // INITIALIZATION OF MEGA MENU
+      // =======================================================
+      new HSMegaMenu('.js-mega-menu', {
+        desktop: {
+          position: 'left'
+        }
+      })
+
+
+      // INITIALIZATION OF SHOW ANIMATIONS
+      // =======================================================
+      new HSShowAnimation('.js-animation-link')
+
+
+      // // INITIALIZATION OF BOOTSTRAP VALIDATION
+      // // =======================================================
+      // HSBsValidation.init('.js-validate', {
+      //   onSubmit: data => {
+      //     data.event.preventDefault()
+      //     alert('Submited')
+      //   }
+      // })
+
+
+      // INITIALIZATION OF BOOTSTRAP DROPDOWN
+      // =======================================================
+      HSBsDropdown.init()
+
+
+      // INITIALIZATION OF GO TO
+      // =======================================================
+      new HSGoTo('.js-go-to')
+
+
+      // INITIALIZATION OF AOS
+      // =======================================================
+      AOS.init({
+        duration: 650,
+        once: true
+      });
+
+
+      // INITIALIZATION OF SWIPER
+      var swiper = new Swiper('.js-swiper-card-blocks', {
+        slidesPerView: 1,
+        pagination: {
+          el: '.js-swiper-card-blocks-pagination',
+          dynamicBullets: true,
+          clickable: true,
+        },
+        breakpoints: {
+          620: {
+            slidesPerView: 2,
+            spaceBetween: 15,
+          },
+          1024: {
+            slidesPerView: 3,
+            spaceBetween: 15,
+          },
+        },
+      });
+
+
+    })()
+  </script>
+
+</body>
+
+</html>
+
+<!-- ========== SECONDARY CONTENTS ========== -->
+<!-- Go To -->
+<a class="js-go-to go-to position-fixed" href="javascript:;" style="visibility: hidden;" data-hs-go-to-options='{
+       "offsetTop": 700,
+       "position": {
+         "init": {
+           "right": "2rem"
+         },
+         "show": {
+           "bottom": "2rem"
+         },
+         "hide": {
+           "bottom": "-2rem"
+         }
+       }
+     }'>
+  <i class="bi-chevron-up"></i>
+</a>
+<!-- ========== END SECONDARY CONTENTS ========== -->
+
+<!-- JS Implementing Plugins -->
+<script src="https://www.afpi.or.id/public/assets/vendor/hs-nav-scroller/dist/hs-nav-scroller.min.js"></script>
+<script src="https://www.afpi.or.id/public/assets/vendor/hs-sticky-block/dist/hs-sticky-block.min.js"></script>
+<script src="https://www.afpi.or.id/public/assets/vendor/hs-scrollspy/dist/hs-scrollspy.min.js"></script>
+<script src="https://www.afpi.or.id/public/assets/vendor/fslightbox/index.js"></script>
+<script src="https://www.afpi.or.id/public/assets/vendor/hs-video-player/dist/hs-video-player.min.js"></script>
+<!-- JS Plugins Init. -->
+<script>
+  (function() {
+    // INITIALIZATION OF VIDEO PLAYER
+    // =======================================================
+    new HSVideoPlayer('.js-inline-video-player')
+  })()
+</script>
+<script>
+  (function() {
+    // INITIALIZATION OF NAV SCROLLER
+    // =======================================================
+    new HsNavScroller('.js-nav-scroller')
+
+
+    // INITIALIZATION OF STICKY BLOCKS
+    // =======================================================
+    new HSStickyBlock('.js-sticky-block', {
+      targetSelector: document.getElementById('header').classList.contains('navbar-fixed') ? '#header' : null
+    })
+
+
+    // INITIALIZATION OF SCROLLSPY
+    // =======================================================
+    new bootstrap.ScrollSpy(document.body, {
+      target: '#pageHeaderTab',
+      offset: 90
+    })
+
+    new HSScrollspy('#pageHeaderTab', {
+      scrollOffset: -20
+    })
+
+
+    // INITIALIZATION OF SWIPER
+    // =======================================================
+    var swiper = new Swiper('.js-swiper-employer-jobs', {
+      slidesPerView: 1,
+      navigation: {
+        nextEl: '.js-swiper-employer-jobs-button-next',
+        prevEl: '.js-swiper-employer-jobs-button-prev',
+      },
+      breakpoints: {
+        480: {
+          slidesPerView: 2,
+          spaceBetween: 15,
+        },
+        768: {
+          slidesPerView: 3,
+          spaceBetween: 15,
+        },
+      }
+    });
+  })()
+</script>
+</body>
+
+</html>

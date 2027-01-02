@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-050
+
+Deskripsi singkat: RIPLAY [platform] versi umum borrower (arsip Wayback 2026): pinjaman dana tanpa jaminan melalui aplikasi [platform].
+
+Segmen pelanggan: Pengguna smartphone Android; masyarakat yang tidak memiliki rekening bank atau ditolak bank; pengusaha mikro (program UNCDF [platform])
+
+Calon pelanggan awal: Masyarakat yang tidak memiliki rekening bank, tidak memiliki sejarah kredit, atau ditolak bank, dengan pengguna awal smartphone Android
+
+Produk: [nama] (KTA): [platform] Cicil dan [platform] Mini
+
+Layanan: Daring: pengajuan dan pencairan lewat aplikasi smartphone; keputusan dan pencairan 1-2 hari kerja
+
+Saluran: Aplikasi smartphone Android
+
+Wilayah: Seluruh Indonesia (berbasis di Jakarta)
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Biaya provisi 5% dari pinjaman, dikenakan di awal sebelum dana cair
+
+Struktur biaya: RIPLAY [platform] (simulasi pokok Rp 1.000.000): biaya administrasi 7% (Rp 78.000, +11% pajak) dan biaya tanda tangan digital Rp 2.000.
+
+Tenor dan plafon: Pinjaman 1,9 juta sampai 4 juta dengan durasi 3-6 bulan (program UNCDF [platform])
+
+Penanganan gagal bayar: Limit dihitung algoritma berbasis big data dan machine learning; bunga bergantung skor kredit. Risiko gagal bayar ditanggung Pemberi Pinjaman
+
+Perlindungan data: Klaim sertifikasi ISO 27001:2022 dan ISO 27701:[platform]
+
+SDM: [nama] (Presiden Direktur, bergabung 2023 sebagai CRO dan menjadi Presdir 2024), [nama] (Direktur, sejak 2017), [nama] (Komisaris).
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

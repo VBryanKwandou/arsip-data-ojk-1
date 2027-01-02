@@ -1,0 +1,32 @@
+Ringkasan ide usaha POP-044
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Sasaran utama pendana (pemberi dana) yang ingin mengembangkan aset, dengan modal awal mulai Rp100.000 (snapshot Wayback 24 Sep 2023).
+
+Calon pelanggan awal: Calon peminjam harus lolos penilaian kredit yang ketat dengan standar Empat C perbankan; penilaian dibagi dari grade A sampai E (snapshot Wayback 24 Sep 2023).
+
+Produk: Produk P2P lending [platform] sisi pendana: imbal hasil mulai 18% bunga efektif per tahun, mulai mendanai dari Rp100.000 (snapshot Wayback 24 Sep 2023).
+
+Layanan: Perlindungan asuransi: setiap pinjaman disertakan asuransi bila peminjam meninggal dunia (100%) atau cacat permanen (snapshot Wayback 24 Sep 2023).
+
+Saluran: Layanan diakses lewat aplikasi Super App Finansial [produk], tersedia gratis di Play Store dan App Store (snapshot Wayback 24 Sep 2023).
+
+Wilayah: Layanan disebut beroperasi di Indonesia (situs: Pionir Platform P2P Lending di Indonesia).
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Pendapatan usaha Rp160.571.066.410 pada tahun 2023 dan Rp130.287.038.045 pada tahun 2022, dalam Rupiah, menurut laporan keuangan 2023 yang memuat laporan auditor independen (arsip Wayback 10 Oktober 2024)
+
+Struktur biaya: Situs menyatakan tidak ada biaya komisi pembelian, penjualan, dan potongan imbal hasil untuk setiap transaksi pendana (snapshot Wayback 24 Sep 2023).
+
+Tenor dan plafon: Syarat dan ketentuan: tenor pengembalian pinjaman beserta bunga ditentukan pada deskripsi masing-masing target pinjaman; plafon tidak disebut di salinan ini (snapshot Wayback 4 Agu 2020).
+
+Penanganan gagal bayar: Mitigasi gagal bayar: [nama] dipakai bila peminjam gagal bayar sesuai ketentuan, untuk meminimalisir kerugian pendana (snapshot Wayback 24 Sep 2023).
+
+Perlindungan data: Kebijakan privasi (snapshot 4 Agu 2020) menyebut kode etik perusahaan mengatur pengamanan informasi rahasia, termasuk informasi pelanggan, dan membatasi akses pegawai.
+
+SDM: Direktur Utama PT [platform] Teknologi tercantum sebagai [nama] pada surat pernyataan direksi laporan keuangan 2023. Jumlah karyawan tidak tercantum di sumber ini.
+
+Modal disetor (laporan keuangan): Modal ditempatkan dan disetor penuh per 31 Desember 2023 sebesar Rp225.901.088.645 (laporan keuangan 2023 yang diaudit).
+

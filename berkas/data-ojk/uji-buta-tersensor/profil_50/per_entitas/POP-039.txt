@@ -1,0 +1,32 @@
+Ringkasan ide usaha POP-039
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Sasaran UKM Indonesia dan masyarakat; lebih dari 50% pinjaman disalurkan kepada perempuan (ibu rumah tangga, karyawan, pemilik usaha kecil).
+
+Calon pelanggan awal: Masyarakat yang membutuhkan dana; mendaftar lewat aplikasi [platform], pinjaman uang tunai tanpa jaminan dan hanya memerlukan identitas diri.
+
+Produk: Pinjaman uang tunai tanpa jaminan (halaman Pinjaman, arsip 6 Des [platform]).
+
+Layanan: Verifikasi otomatis oleh sistem dengan pencairan langsung ke rekening peminjam; proses dapat dipantau di aplikasi ponsel.
+
+Saluran: Aplikasi ponsel [platform]: peminjam mengunduh dan mendaftar di aplikasi, dana masuk ke rekening bank yang didaftarkan di aplikasi.
+
+Wilayah: [platform] telah menghubungkan pendana dengan peminjam di 34 provinsi seluruh Indonesia (halaman Tentang Kami, arsip 6 Des [platform]).
+
+Jenis pendanaan: Kredit produktif (pinjaman uang tunai). Halaman arsip tidak menyebut skema syariah.
+
+Sumber pendapatan: (tidak ada data publik)
+
+Struktur biaya: Bunga pinjaman 0,64% per hari (halaman Pinjaman, arsip 6 Des [platform]). Tenor 30 sampai 90 hari.
+
+Tenor dan plafon: Nilai pinjaman Rp 1.200.000 sampai Rp 6.000.000; tenor 30 sampai 90 hari (halaman Pinjaman, arsip 6 Des [platform]).
+
+Penanganan gagal bayar: [platform] masih memiliki hak tagih atas pengembalian, pembayaran, dan pelunasan piutang; penagihan dapat dilakukan oleh agen penagihan atau pihak ketiga yang terikat kerahasiaan.
+
+Perlindungan data: [platform] memiliki Prosedur Manajemen Data Pribadi (PMDP) dan berhak meminta, mengumpulkan, mengolah, menyimpan, dan menggunakan data pribadi pengguna.
+
+SDM: Direktur Utama Winston Lays, Komisaris Yenny Lukito, Direktur dan pemegang saham Kadi [nama] (halaman Tentang Kami, arsip 6 Des [platform]). Jumlah karyawan tidak disebut.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

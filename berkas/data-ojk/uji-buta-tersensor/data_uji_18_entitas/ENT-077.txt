@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-077
+
+Deskripsi singkat: PT [platform] Indonesia adalah penyelenggara pinjaman daring berbasis aplikasi. Produknya pinjaman tunai Rp500.000 hingga Rp15 juta dengan tenor 91 sampai 180 hari.
+
+Segmen pelanggan: FAQ [platform] (arsip 14 Agustus 2020): pengguna layanan pinjaman adalah nasabah berumur 22 tahun sampai 60 tahun, yang bertempat tinggal dan bekerja di Indonesia.
+
+Calon pelanggan awal: Pelanggan baru pinjaman pertama (promo [nama]).
+
+Produk: Pinjaman online tunai melalui aplikasi [platform], dengan promo [nama] bagi pelanggan baru.
+
+Layanan: Produk utama pada informasi laporan tahunan 2020 situs [platform] adalah pinjaman dana tunai.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Area jangkauan produk pinjaman [platform] mencakup seluruh wilayah Indonesia (arsip 2020).
+
+Jenis pendanaan: Konsumtif (pinjaman dana tunai untuk perorangan)
+
+Sumber pendapatan: Biaya platform 3% per bulan (dipotong dari dana pemberi pinjaman), menurut halaman [platform] tahun 2020
+
+Struktur biaya: Contoh perhitungan pada arsip blog [platform]: bunga 15% dikali 3 bulan untuk pinjaman IDR 500.000 menghasilkan total bayar IDR 727.000.
+
+Tenor dan plafon: Kisaran pinjaman Rp500.000 sampai Rp15.000.000 dengan periode pinjaman 91 hari sampai 180 hari (arsip 2020).
+
+Penanganan gagal bayar: Penyaringan usia 22 sampai 60 tahun dan penghasilan minimal per bulan; penagihan online; data kredit dan agen penagihan
+
+Perlindungan data: Keamanan data memakai firewall, enkripsi data, dan kontrol akses; transfer data dienkripsi
+
+SDM: Jumlah karyawan 51-100 orang
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

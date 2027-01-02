@@ -1,0 +1,32 @@
+Ringkasan ide usaha POP-011
+
+Deskripsi singkat: PT [platform] Fintek adalah penyedia layanan pinjaman gotong royong online (P2P lending) di Indonesia, menurut halaman beranda [platform] (arsip 13 Agustus 2020).
+
+Segmen pelanggan: Target segment[platform]dalah masyarakat yang membutuhkan layanan keuangan untuk kegiatan usaha (productive loan) dan kebutuhan dana yang bersifat mendadak.
+
+Calon pelanggan awal: (tidak ada data publik)
+
+Produk: Produk pinjaman tanpa jaminan dengan pilihan pinjaman cicilan dan pinjam cepat (judul beranda, arsip 13 Agustus 2020).
+
+Layanan: Layanan simulasi [platform]; hasil simulasi bergantung pada credit risk rating sheet masing-masing peminjam dan tidak mutlak.
+
+Saluran: Pengajuan pinjaman melalui aplikasi yang dapat diunduh (langkah [nama] lalu Mengajukan Pinjaman).
+
+Wilayah: Layanan dinyatakan sebagai layanan pinjam meminjam uang berbasis teknologi informasi di Indonesia; halaman tidak merinci provinsi.
+
+Jenis pendanaan: Pinjaman produktif (productive loan) untuk kegiatan usaha, serta dana mendadak.
+
+Sumber pendapatan: Penyelenggara memperoleh komisi 1% yang dipotong dari jumlah yang diperoleh pemberi pinjaman.
+
+Struktur biaya: Biaya admin maksimal 5% dikenakan kepada peminjam; suku bunga per bulan 3,00% sampai 7,00% (simul[platform]rsip 13 Agustus 2020).
+
+Tenor dan plafon: Plafon pinjaman mulai dari Rp 3.000.000 sampai Rp 10.000.000; pilihan durasi peminjaman tersedia di simul[platform]rsip 13 Agustus 2020).
+
+Penanganan gagal bayar: Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman; tidak ada lembaga negara yang menanggung. Penagihan atau mitigasi oleh penyelenggara tidak dirinci.
+
+Perlindungan data: Penyelenggara mengakses, memperoleh, menyimpan, mengelola, dan menggunakan data pribadi pengguna dengan persetujuan masing-masing pengguna (disclaimer situs).
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

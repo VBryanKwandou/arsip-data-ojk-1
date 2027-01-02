@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-016
+
+Deskripsi singkat: [platform] adalah platform P2P lending milik PT [platform] yang menyediakan pinjaman tunai multiguna tanpa agunan bagi konsumen ritel. Rencananya, [platform] memperluas ke pinjaman produktif dimulai dari ekosistem [nama].
+
+Segmen pelanggan: Konsumen ritel (pinjaman tunai tanpa agunan). Rencana segmen produktif: ekosistem [nama]
+
+Calon pelanggan awal: [nama]: karyawan Astra (aplikasi menyediakan tombol khusus untuk karyawan Astra) dan jaringan cabang [nama] sebagai jalur luring penyaluran kredit
+
+Produk: Pinjaman multiguna (tunai tanpa agunan); rencana ekspansi ke pinjaman produktif dimulai dari ekosistem [nama]
+
+Layanan: Daring (aplikasi) dengan kantor di [gedung] lt 16, Jl. TB [nama] 15, Jakarta Selatan, halaman arsip Oktober [platform]
+
+Saluran: Layanan telepon Halo [platform] 1500-396 dan email halo@[platform].id; pengaduan melalui telepon dan media lain (halaman Bantuan, [platform])
+
+Wilayah: Jabodetabek, Denpasar, Surabaya, Yogyakarta, Semarang, Solo, Bandung, Balikpapan, Samarinda, Medan, Malang, Makassar, Cilegon; target seluruh Indonesia
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Total biaya kepada peminjam mulai dari 0,1% per hari, tergantung jenis produk dan risiko peminjam
+
+Struktur biaya: Laporan keuangan PT [platform] (diaudit KAP [nama], [nama], [nama] & Rekan, dalam jutaan Rupiah): beban pokok pendapatan dan beban usaha 2021 Rp234.424 juta, 2022 Rp496.400 juta (pendapatan 306.461), 2023 Rp141.477 juta (pendapatan 52.648), 2024 Rp45.585 juta (pendapatan 49.077). Hanya satu baris gabungan, tanpa rincian gaji/pemasaran/teknologi.
+
+Tenor dan plafon: Limit pinjaman tunai hingga Rp 12.500.000 dengan cicilan hingga 12 bulan
+
+Penanganan gagal bayar: Perlindungan asuransi jiwa bagi peminjam melalui kode promo (uang pertanggungan Rp10.000.000, masa perlindungan 1 bulan), tercantum di arsip laman [platform] 2021
+
+Perlindungan data: Data pengguna bersifat rahasia dan hanya digunakan untuk pemrosesan pengajuan pinjaman
+
+SDM: Presiden Direktur [nama] [nama] (ditulis [nama] Apriana di badan artikel)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+
